@@ -1,0 +1,29 @@
+.env
+
+# Node.js
+node_modules/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain-types/
+
+
+data/*
+!data/.gitkeep
+
+oracle/state.json
+.ipfs/
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
