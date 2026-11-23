@@ -1,0 +1,237 @@
+{
+  "label": "after",
+  "rows": [
+    {
+      "contract": "EquipmentPassport",
+      "function": "розгортання",
+      "scenario": "constructor",
+      "gas": 1605389
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "розгортання",
+      "scenario": "constructor",
+      "gas": 2138181
+    },
+    {
+      "contract": "WarrantyAgreement",
+      "function": "розгортання",
+      "scenario": "constructor",
+      "gas": 1297512
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "grantRole",
+      "scenario": "призначення ролі",
+      "gas": 51491
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "revokeRole",
+      "scenario": "відкликання ролі",
+      "gas": 29593
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "mintPassport",
+      "scenario": "перший випуск",
+      "gas": 189915
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "approve",
+      "scenario": "дозвіл на токен",
+      "gas": 48663
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "setApprovalForAll",
+      "scenario": "дозвіл оператору",
+      "gas": 46273
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "transferFrom",
+      "scenario": "передача власнику",
+      "gas": 60147
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "safeTransferFrom",
+      "scenario": "передача власнику",
+      "gas": 47808
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "addRepairRecord",
+      "scenario": "перший запис в історії",
+      "gas": 119866
+    },
+    {
+      "contract": "WarrantyAgreement",
+      "function": "createAgreement",
+      "scenario": "створення угоди з депозитом",
+      "gas": 106474
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "publishPrediction",
+      "scenario": "перший прогноз агрегата, з створенням першого наряду",
+      "gas": 185868
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "publishPrediction",
+      "scenario": "перший прогноз агрегата, без наряду",
+      "gas": 108102
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "publishPrediction",
+      "scenario": "наступний прогноз, без наряду",
+      "gas": 54145
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "publishPrediction",
+      "scenario": "наступний прогноз, з створенням наряду",
+      "gas": 131911
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "expireOrder",
+      "scenario": "строк фінансування минув",
+      "gas": 30831
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "fundOrder",
+      "scenario": "внесення оплати",
+      "gas": 39015
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "acceptOrder",
+      "scenario": "прийняття підрядником",
+      "gas": 38148
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "markDone",
+      "scenario": "здача роботи",
+      "gas": 58755
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "confirmWork",
+      "scenario": "підтвердження власником",
+      "gas": 160715
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "withdraw",
+      "scenario": "виведення оплати підрядником",
+      "gas": 32434
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "cancelOrder",
+      "scenario": "скасування профінансованого наряду",
+      "gas": 61683
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "withdraw",
+      "scenario": "виведення повернення власником",
+      "gas": 32434
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "claimPayment",
+      "scenario": "підрядник сам після строку",
+      "gas": 142602
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "markFailed",
+      "scenario": "пряме позначення відмови",
+      "gas": 49589
+    },
+    {
+      "contract": "WarrantyAgreement",
+      "function": "recordFailure",
+      "scenario": "з гарантійною виплатою",
+      "gas": 154329
+    },
+    {
+      "contract": "WarrantyAgreement",
+      "function": "recordFailure",
+      "scenario": "без угоди",
+      "gas": 119136
+    },
+    {
+      "contract": "WarrantyAgreement",
+      "function": "withdraw",
+      "scenario": "виведення виплати власником",
+      "gas": 32411
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "setParameters",
+      "scenario": "зміна параметрів",
+      "gas": 36959
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "replaceOracle",
+      "scenario": "заміна оракула",
+      "gas": 53988
+    },
+    {
+      "contract": "WarrantyAgreement",
+      "function": "replaceOracle",
+      "scenario": "заміна оракула",
+      "gas": 54009
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "pause",
+      "scenario": "аварійна зупинка",
+      "gas": 47048
+    },
+    {
+      "contract": "EquipmentPassport",
+      "function": "unpause",
+      "scenario": "зняття зупинки",
+      "gas": 25169
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "pause",
+      "scenario": "аварійна зупинка",
+      "gas": 29919
+    },
+    {
+      "contract": "MaintenanceOrders",
+      "function": "unpause",
+      "scenario": "зняття зупинки",
+      "gas": 29966
+    },
+    {
+      "contract": "WarrantyAgreement",
+      "function": "pause",
+      "scenario": "аварійна зупинка",
+      "gas": 47085
+    },
+    {
+      "contract": "WarrantyAgreement",
+      "function": "unpause",
+      "scenario": "зняття зупинки",
+      "gas": 25143
+    }
+  ],
+  "deployGas": 5041082,
+  "scenarioGas": "1168921",
+  "scenarioTransactions": 13,
+  "costs": null
+}

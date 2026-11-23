@@ -1,0 +1,201 @@
+--- до/contracts/MaintenanceOrders.sol	2026-11-21 07:56:48.381023798 +0000
++++ після/contracts/MaintenanceOrders.sol	2026-11-21 08:05:42.505386926 +0000
+@@ -3,6 +3,7 @@
+ 
+ import {AccessControl} from "@openzeppelin/contracts/access/AccessControl.sol";
+ import {Pausable} from "@openzeppelin/contracts/utils/Pausable.sol";
++import {SafeCast} from "@openzeppelin/contracts/utils/math/SafeCast.sol";
+ import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
+ import {IEquipmentPassport} from "./interfaces/IEquipmentPassport.sol";
+ 
+@@ -30,13 +31,15 @@
+     }
+ 
+     /// @notice Наряд на обслуговування.
++    /// @dev Поля впорядковано так, щоб структура займала 3 слоти сховища замість 5:
++    ///      слот 1 — tokenId, обидва строки й стан; слот 2 — вартість і підрядник; слот 3 — хеш звіту.
+     struct Order {
+-        uint256 tokenId;
+-        uint256 cost;
+-        OrderState state;
+-        address contractor;
++        uint64 tokenId;
+         uint64 fundingDeadline;
+         uint64 confirmDeadline;
++        OrderState state;
++        uint96 cost;
++        address contractor;
+         bytes32 reportHash;
+     }
+ 
+@@ -58,10 +61,11 @@
+     uint64 public fundingPeriod = 3 days;
+     /// @notice Строк підтвердження роботи власником, секунд.
+     uint64 public confirmPeriod = 7 days;
+-    /// @notice Вартість нового наряду, wei.
++    /// @dev Лічильник нарядів стоїть після строків і ділить з ними один слот (4 + 8 + 8 + 8 байтів).
++    uint64 private _orderCount;
++    /// @notice Вартість нового наряду, wei (не більша за найбільше значення uint96).
+     uint256 public serviceCost;
+ 
+-    uint256 private _orderCount;
+     mapping(uint256 orderId => Order) private _orders;
+     mapping(uint256 tokenId => uint256 orderId) private _latestOrder;
+     mapping(uint256 tokenId => Prediction) private _predictions;
+@@ -141,7 +145,9 @@
+     /// @param passport_ Адреса контракту EquipmentPassport.
+     /// @param serviceCost_ Початкова вартість наряду, wei (більша за нуль).
+     constructor(address admin, address passport_, uint256 serviceCost_) {
+-        if (admin == address(0) || passport_ == address(0) || serviceCost_ == 0) revert InvalidParameters();
++        if (admin == address(0) || passport_ == address(0) || serviceCost_ == 0 || serviceCost_ > type(uint96).max) {
++            revert InvalidParameters();
++        }
+         passport = IEquipmentPassport(passport_);
+         serviceCost = serviceCost_;
+         _grantRole(DEFAULT_ADMIN_ROLE, admin);
+@@ -324,14 +330,17 @@
+     /// @param newMaintenanceThreshold Поріг залишкового ресурсу, циклів.
+     /// @param newFundingPeriod Строк фінансування, секунд.
+     /// @param newConfirmPeriod Строк підтвердження, секунд.
+-    /// @param newServiceCost Вартість наряду, wei.
++    /// @param newServiceCost Вартість наряду, wei (не більша за найбільше значення uint96).
+     function setParameters(
+         uint32 newMaintenanceThreshold,
+         uint64 newFundingPeriod,
+         uint64 newConfirmPeriod,
+         uint256 newServiceCost
+     ) external onlyRole(DEFAULT_ADMIN_ROLE) {
+-        if (newMaintenanceThreshold == 0 || newFundingPeriod == 0 || newConfirmPeriod == 0 || newServiceCost == 0) {
++        if (
++            newMaintenanceThreshold == 0 || newFundingPeriod == 0 || newConfirmPeriod == 0 || newServiceCost == 0
++                || newServiceCost > type(uint96).max
++        ) {
+             revert InvalidParameters();
+         }
+         maintenanceThreshold = newMaintenanceThreshold;
+@@ -457,12 +466,12 @@
+         uint256 orderId = ++_orderCount;
+         uint64 deadline = uint64(block.timestamp) + fundingPeriod;
+         _orders[orderId] = Order({
+-            tokenId: tokenId,
+-            cost: serviceCost,
+-            state: OrderState.Created,
+-            contractor: address(0),
++            tokenId: SafeCast.toUint64(tokenId),
+             fundingDeadline: deadline,
+             confirmDeadline: 0,
++            state: OrderState.Created,
++            cost: SafeCast.toUint96(serviceCost), // значення гарантовано вміщується: перевіряється в конструкторі й setParameters
++            contractor: address(0),
+             reportHash: bytes32(0)
+         });
+         _latestOrder[tokenId] = orderId;
+--- до/contracts/WarrantyAgreement.sol	2026-11-21 07:56:48.380964192 +0000
++++ після/contracts/WarrantyAgreement.sol	2026-11-21 08:05:53.245216482 +0000
+@@ -34,12 +34,14 @@
+     }
+ 
+     /// @notice Гарантійна угода.
++    /// @dev Поля впорядковано так, щоб структура займала 3 слоти сховища замість 5:
++    ///      слот 1 — виробник, допуск і статус; слот 2 — сума виплати; слот 3 — версія моделі.
+     struct Agreement {
+         address manufacturer;
+-        uint256 payoutAmount;
+         uint32 toleranceCycles;
+-        bytes32 modelVersion;
+         AgreementStatus status;
++        uint256 payoutAmount;
++        bytes32 modelVersion;
+     }
+ 
+     /// @notice Контракт паспортів (власник токена, виробник-випускач).
+@@ -131,36 +133,41 @@
+ 
+     /// @notice Фіксує відмову агрегата й, якщо є активна угода, визначає гарантійну виплату (FR-11, FR-12).
+     /// @dev Тільки ORACLE_ROLE. Відмову можна зафіксувати один раз; цикл відмови не менший за цикл чинного прогнозу.
+-    ///      Викликає markFailed у MaintenanceOrders, після чого нові прогнози для агрегата відхиляються.
++    ///      Наприкінці викликає markFailed у MaintenanceOrders, після чого нові прогнози для агрегата відхиляються.
+     /// @param tokenId Номер паспорта агрегата.
+     /// @param failureCycle Номер циклу, на якому настала відмова.
+     function recordFailure(uint256 tokenId, uint32 failureCycle) external onlyRole(ORACLE_ROLE) whenNotPaused {
+         address tokenOwner = passport.ownerOf(tokenId); // реверт ERC721NonexistentToken, якщо паспорта немає
+         if (_failureRecorded[tokenId]) revert FailureAlreadyRecorded(tokenId);
+ 
+-        (bool exists, uint32 lastCycle,,,) = orders.latestPrediction(tokenId);
++        // чинний прогноз читається один раз і передається в _evaluateClaim (без другого зовнішнього виклику)
++        (bool exists, uint32 lastCycle, uint32 remainingCycles, bytes32 predictionModel,) =
++            orders.latestPrediction(tokenId);
+         if (exists && failureCycle < lastCycle) revert FailureBeforeLastPrediction(tokenId, lastCycle, failureCycle);
+ 
+         _failureRecorded[tokenId] = true;
+         _failureCycle[tokenId] = failureCycle;
+         emit FailureRecorded(tokenId, failureCycle);
+ 
+-        orders.markFailed(tokenId);
+-
+         Agreement storage agreement = _agreements[tokenId];
+-        if (agreement.status != AgreementStatus.Active) return;
+-
+-        (bool paid, ClaimReason reason) = _evaluateClaim(tokenId, agreement, failureCycle);
+-        uint256 amount = agreement.payoutAmount;
+-        if (paid) {
+-            agreement.status = AgreementStatus.Paid;
+-            _pending[tokenOwner] += amount;
+-            emit ClaimPaid(tokenId, tokenOwner, amount, reason);
+-        } else {
+-            agreement.status = AgreementStatus.ClosedNoPayout;
+-            _pending[agreement.manufacturer] += amount;
+-            emit ClaimRejected(tokenId, agreement.manufacturer, amount, reason);
++        if (agreement.status == AgreementStatus.Active) {
++            (bool paid, ClaimReason reason) = _evaluateClaim(
++                tokenId, agreement, failureCycle, exists, uint256(lastCycle) + remainingCycles, predictionModel
++            );
++            uint256 amount = agreement.payoutAmount;
++            if (paid) {
++                agreement.status = AgreementStatus.Paid;
++                _pending[tokenOwner] += amount;
++                emit ClaimPaid(tokenId, tokenOwner, amount, reason);
++            } else {
++                agreement.status = AgreementStatus.ClosedNoPayout;
++                _pending[agreement.manufacturer] += amount;
++                emit ClaimRejected(tokenId, agreement.manufacturer, amount, reason);
++            }
+         }
++
++        // зовнішній виклик — останнім, після всіх змін стану (порядок «перевірки — ефекти — взаємодія»)
++        orders.markFailed(tokenId);
+     }
+ 
+     /// @notice Виводить зараховану суму викликачу.
+@@ -224,19 +231,21 @@
+         return _pending[account];
+     }
+ 
+-    /// @dev Правила таблиці 5.12; перевіряються в наведеному порядку, перша, що спрацювала, визначає результат.
++    /// @dev Правила таблиці 5.12 (вхідні дані прогнозу передає recordFailure); перевіряються в наведеному порядку, перша, що спрацювала, визначає результат.
+     ///      Порівняння «цикл відмови < прогнозований цикл відмови − допуск» записано як
+     ///      «цикл відмови + допуск < прогнозований цикл відмови», щоб уникнути від'ємного результату віднімання.
+-    function _evaluateClaim(uint256 tokenId, Agreement storage agreement, uint32 failureCycle)
+-        private
+-        view
+-        returns (bool paid, ClaimReason reason)
+-    {
+-        (bool exists, uint32 cycle, uint32 remainingCycles, bytes32 modelVersion,) = orders.latestPrediction(tokenId);
+-        if (!exists) return (false, ClaimReason.NoPrediction);
++    function _evaluateClaim(
++        uint256 tokenId,
++        Agreement storage agreement,
++        uint32 failureCycle,
++        bool predictionExists,
++        uint256 predictedFailureCycle,
++        bytes32 predictionModel
++    ) private view returns (bool paid, ClaimReason reason) {
++        if (!predictionExists) return (false, ClaimReason.NoPrediction);
+         if (orders.isLastOrderIgnored(tokenId)) return (false, ClaimReason.OwnerIgnoredMaintenance);
+-        if (modelVersion != agreement.modelVersion) return (true, ClaimReason.ModelMismatch);
+-        if (uint256(failureCycle) + agreement.toleranceCycles < uint256(cycle) + remainingCycles) {
++        if (predictionModel != agreement.modelVersion) return (true, ClaimReason.ModelMismatch);
++        if (uint256(failureCycle) + agreement.toleranceCycles < predictedFailureCycle) {
+             return (true, ClaimReason.EarlierThanPrediction);
+         }
+         return (false, ClaimReason.WithinTolerance);

@@ -1,0 +1,91 @@
+Slither: висновки лише по власних контрактах (contracts/); залежності OpenZeppelin і тестовий контракт contracts/mocks/ не показано.
+Усього висновків у власних контрактах: 13; у всіх файлах (разом із OpenZeppelin): 88.
+
+[Medium / Medium] unused-return  (contracts/MaintenanceOrders.sol)
+    MaintenanceOrders.publishPrediction(uint256,uint32,uint32,bytes32,bytes32,string) (contracts/MaintenanceOrders.sol#169-195) ignores return value by passport.ownerOf(tokenId) (contracts/MaintenanceOrders.sol#177)
+
+[Medium / Medium] unused-return  (contracts/WarrantyAgreement.sol)
+    WarrantyAgreement.recordFailure(uint256,uint32) (contracts/WarrantyAgreement.sol#139-171) ignores return value by (exists,lastCycle,remainingCycles,predictionModel,None) = orders.latestPrediction(tokenId) (contracts/WarrantyAgreement.sol#144-145)
+
+[Low / Medium] timestamp  (contracts/MaintenanceOrders.sol)
+    MaintenanceOrders.expireOrder(uint256) (contracts/MaintenanceOrders.sol#299-308) uses timestamp for comparisons
+    	Dangerous comparisons:
+    	- block.timestamp <= order.fundingDeadline (contracts/MaintenanceOrders.sol#302)
+
+[Low / Medium] timestamp  (contracts/MaintenanceOrders.sol)
+    MaintenanceOrders.claimPayment(uint256) (contracts/MaintenanceOrders.sol#284-290) uses timestamp for comparisons
+    	Dangerous comparisons:
+    	- block.timestamp <= order.confirmDeadline (contracts/MaintenanceOrders.sol#288)
+
+[Low / Medium] timestamp  (contracts/MaintenanceOrders.sol)
+    MaintenanceOrders.isLastOrderIgnored(uint256) (contracts/MaintenanceOrders.sol#422-428) uses timestamp for comparisons
+    	Dangerous comparisons:
+    	- order.state == OrderState.Created && block.timestamp > order.fundingDeadline (contracts/MaintenanceOrders.sol#427)
+
+[Low / Medium] timestamp  (contracts/MaintenanceOrders.sol)
+    MaintenanceOrders._hasOpenOrder(uint256) (contracts/MaintenanceOrders.sol#459-463) uses timestamp for comparisons
+    	Dangerous comparisons:
+    	- _orders[orderId].state < OrderState.Closed (contracts/MaintenanceOrders.sol#462)
+
+[Low / Medium] timestamp  (contracts/MaintenanceOrders.sol)
+    MaintenanceOrders.publishPrediction(uint256,uint32,uint32,bytes32,bytes32,string) (contracts/MaintenanceOrders.sol#169-195) uses timestamp for comparisons
+    	Dangerous comparisons:
+    	- remainingCycles <= maintenanceThreshold && ! _hasOpenOrder(tokenId) (contracts/MaintenanceOrders.sol#192)
+
+[Low / Medium] timestamp  (contracts/MaintenanceOrders.sol)
+    MaintenanceOrders.fundOrder(uint256) (contracts/MaintenanceOrders.sol#213-222) uses timestamp for comparisons
+    	Dangerous comparisons:
+    	- block.timestamp > order.fundingDeadline (contracts/MaintenanceOrders.sol#217)
+
+[Informational / High] low-level-calls  (contracts/WarrantyAgreement.sol)
+    Low level call in WarrantyAgreement.withdraw() (contracts/WarrantyAgreement.sol#176-185):
+    	- (ok,None) = msg.sender.call{value: amount}() (contracts/WarrantyAgreement.sol#183)
+
+[Informational / High] low-level-calls  (contracts/MaintenanceOrders.sol)
+    Low level call in MaintenanceOrders.withdraw() (contracts/MaintenanceOrders.sol#313-322):
+    	- (ok,None) = msg.sender.call{value: amount}() (contracts/MaintenanceOrders.sol#320)
+
+[Informational / High] missing-inheritance  (contracts/EquipmentPassport.sol, contracts/interfaces/IEquipmentPassport.sol)
+    EquipmentPassport (contracts/EquipmentPassport.sol#11-153) should inherit from IEquipmentPassport (contracts/interfaces/IEquipmentPassport.sol#8-19)
+
+[Informational / High] missing-inheritance  (contracts/MaintenanceOrders.sol, contracts/interfaces/IMaintenanceOrders.sol)
+    MaintenanceOrders (contracts/MaintenanceOrders.sol#14-489) should inherit from IMaintenanceOrders (contracts/interfaces/IMaintenanceOrders.sol#6-27)
+
+[Informational / High] pragma  (contracts/EquipmentPassport.sol, contracts/MaintenanceOrders.sol, contracts/WarrantyAgreement.sol, contracts/interfaces/IEquipmentPassport.sol, contracts/interfaces/IMaintenanceOrders.sol)
+    7 different versions of Solidity are used:
+    	- Version constraint 0.8.38 is used by:
+    		-0.8.38 (contracts/EquipmentPassport.sol#2)
+    		-0.8.38 (contracts/MaintenanceOrders.sol#2)
+    		-0.8.38 (contracts/WarrantyAgreement.sol#2)
+    		-0.8.38 (contracts/interfaces/IEquipmentPassport.sol#2)
+    		-0.8.38 (contracts/interfaces/IMaintenanceOrders.sol#2)
+    		-0.8.38 (contracts/mocks/TestReceiver.sol#2)
+    	- Version constraint ^0.8.20 is used by:
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/access/AccessControl.sol#4)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/token/ERC721/utils/ERC721Utils.sol#4)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/Context.sol#4)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/Panic.sol#4)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/Pausable.sol#4)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/ReentrancyGuard.sol#4)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/StorageSlot.sol#5)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/introspection/ERC165.sol#4)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/math/Math.sol#4)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/math/SafeCast.sol#5)
+    		-^0.8.20 (npm/@openzeppelin/contracts@5.6.1/utils/math/SignedMath.sol#4)
+    	- Version constraint >=0.8.4 is used by:
+    		->=0.8.4 (npm/@openzeppelin/contracts@5.6.1/access/IAccessControl.sol#4)
+    		->=0.8.4 (npm/@openzeppelin/contracts@5.6.1/interfaces/draft-IERC6093.sol#4)
+    	- Version constraint ^0.8.24 is used by:
+    		-^0.8.24 (npm/@openzeppelin/contracts@5.6.1/token/ERC721/ERC721.sol#4)
+    		-^0.8.24 (npm/@openzeppelin/contracts@5.6.1/token/ERC721/extensions/ERC721Pausable.sol#4)
+    		-^0.8.24 (npm/@openzeppelin/contracts@5.6.1/utils/Bytes.sol#4)
+    		-^0.8.24 (npm/@openzeppelin/contracts@5.6.1/utils/Strings.sol#4)
+    	- Version constraint >=0.6.2 is used by:
+    		->=0.6.2 (npm/@openzeppelin/contracts@5.6.1/token/ERC721/IERC721.sol#4)
+    		->=0.6.2 (npm/@openzeppelin/contracts@5.6.1/token/ERC721/extensions/IERC721Metadata.sol#4)
+    	- Version constraint >=0.5.0 is used by:
+    		->=0.5.0 (npm/@openzeppelin/contracts@5.6.1/token/ERC721/IERC721Receiver.sol#4)
+    	- Version constraint >=0.4.16 is used by:
+    		->=0.4.16 (npm/@openzeppelin/contracts@5.6.1/utils/introspection/IERC165.sol#4)
+
+Підсумок за рівнем: Medium: 2, Low: 6, Informational: 5

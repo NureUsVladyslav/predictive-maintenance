@@ -1,0 +1,37 @@
+# Автоматична перевірка на кожен коміт: компіляція, Slither, тести, покриття
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Встановлення залежностей
+        run: npm ci
+      - name: Компіляція
+        run: npm run compile
+      - name: Статичний аналіз (Slither)
+        run: |
+          pip install slither-analyzer solc-select
+          solc-select install 0.8.38
+          solc-select use 0.8.38
+          npm run slither
+      - name: Тести
+        run: npm test
+      - name: Покриття
+        run: npm run coverage
+      - name: Збереження звітів
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: reports/

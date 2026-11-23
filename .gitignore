@@ -27,3 +27,11 @@ oracle/state.json
 Thumbs.db
 .vscode/
 .idea/
+
+# Hardhat 3 / TypeScript
+types/
+dist/
+
+# Лабораторна 2: локальні сховища файлів
+offchain-storage/
+offchain-storage-gas/

@@ -1,0 +1,24 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployedAt": "2026-11-22T11:43:36.876Z",
+  "admin": "0xA1B3DF43FA77b396a1eb266C33513602D02591DB",
+  "serviceCost": "1000000000000000",
+  "contracts": {
+    "EquipmentPassport": {
+      "address": "0x28955401d787C6bB8057eB44b238F9C866C5619d",
+      "txHash": "0x703ebf508dfa875e790d2cebeb7307c73ef0cf59b855c794b52dee54799b857f",
+      "blockNumber": 12188533
+    },
+    "MaintenanceOrders": {
+      "address": "0x9ed6460558a6fAfE1072265e4485E25d6AA4C504",
+      "txHash": "0xb1d35315394ce2a10eeb0a1b2368b2e93598d153d6ee32608859da7af9dd501a",
+      "blockNumber": 12188534
+    },
+    "WarrantyAgreement": {
+      "address": "0xd1a900f567d026a150df9E650991352A9085c0f8",
+      "txHash": "0x83e7361f2c08118d8edba4891df8d632ca6345ef538c6aaf95f191f802f90777",
+      "blockNumber": 12188535
+    }
+  }
+}
