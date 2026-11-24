@@ -22,7 +22,8 @@
     "verify-integrity:sepolia": "hardhat run scripts/verify-integrity.ts --network sepolia",
     "gas": "hardhat run scripts/gas-report.ts",
     "gas:chart": "python3 scripts/gas-chart.py",
-    "slither": "python3 scripts/run-slither.py"
+    "slither": "python3 scripts/run-slither.py",
+    "test:fuzz": "hardhat test solidity"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox-mocha-ethers": "4.0.0",
@@ -33,6 +34,7 @@
     "chai": "^6.3.0",
     "dotenv": "^18.0.10",
     "ethers": "6.17.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.7",
     "hardhat": "3.21.2",
     "mocha": "^12.0.3",
     "typescript": "~6.0.3"
