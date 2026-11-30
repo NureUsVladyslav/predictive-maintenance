@@ -1,0 +1,18 @@
+{
+  "name": "predictive-maintenance-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API для читання стану системи предиктивного обслуговування (ЛР 3). Ключів не зберігає, транзакції не підписує.",
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test test/api.test.ts test/logScanner.test.ts test/runtimePassports.test.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.0.0",
+    "@fastify/swagger": "^9.5.0",
+    "@fastify/swagger-ui": "^5.2.0",
+    "ethers": "6.17.0",
+    "fastify": "^5.8.0"
+  }
+}

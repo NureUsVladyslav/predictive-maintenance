@@ -1,0 +1,103 @@
+{
+  "network": "default",
+  "tokenId": "1",
+  "orderId": "1",
+  "files": [
+    {
+      "kind": "documentation",
+      "id": "local-6f2877124987a8aa90ac4ce97a300c63a4c27c9e009020bd2f72ed9b785f8eb2",
+      "hash": "0x6f2877124987a8aa90ac4ce97a300c63a4c27c9e009020bd2f72ed9b785f8eb2"
+    },
+    {
+      "kind": "repair-report",
+      "id": "local-55b11e7bbb42ff8448baccdc325ae4c35428d85c5aebe7806a250178808450ab",
+      "hash": "0x55b11e7bbb42ff8448baccdc325ae4c35428d85c5aebe7806a250178808450ab"
+    },
+    {
+      "kind": "prediction-input",
+      "id": "local-51d797960cc29a4eda751f04083d02134ec88a0bd2ea5954129c435a02e79095",
+      "hash": "0x51d797960cc29a4eda751f04083d02134ec88a0bd2ea5954129c435a02e79095"
+    }
+  ],
+  "totalGas": "1168909",
+  "transactions": [
+    {
+      "step": "Виробник випускає паспорт",
+      "method": "mintPassport",
+      "gasUsed": "190425",
+      "txHash": "0xf0d2bfca4ee000ef42915a7f1174cc0cb4e8b443d56bf4fc6dbf6483c8f60754"
+    },
+    {
+      "step": "Виробник передає паспорт власнику",
+      "method": "transferFrom",
+      "gasUsed": "57347",
+      "txHash": "0x84d84c7e1ebd60c2171d7edca857c32982222a410fa1850b3dc96e32140aae18"
+    },
+    {
+      "step": "Виробник створює гарантійну угоду",
+      "method": "createAgreement",
+      "gasUsed": "106474",
+      "txHash": "0x913704bae271278c409c32d2a53d9df771cf61b5b0f79b919dbc243e68fddd99"
+    },
+    {
+      "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+      "method": "publishPrediction",
+      "gasUsed": "108624",
+      "txHash": "0xdcf1b610712cd08ed7d3da04c07a30a248711c40cb015c37477765583a3433d7"
+    },
+    {
+      "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+      "method": "publishPrediction",
+      "gasUsed": "54667",
+      "txHash": "0x20cf682050000d60b8128e49c439bcff0c0780f9c094d4b1d21fe8a145d18f43"
+    },
+    {
+      "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+      "method": "publishPrediction",
+      "gasUsed": "132433",
+      "txHash": "0x853b219f363a10946026c445bd727a531970d990de6c236d1e10412c2876406f"
+    },
+    {
+      "step": "Власник фінансує наряд",
+      "method": "fundOrder",
+      "gasUsed": "39015",
+      "txHash": "0x2cbae27a7e0edb89fff3484e63e22326121aba26302966aa187b93f9ad9f91a8"
+    },
+    {
+      "step": "Підрядник приймає наряд",
+      "method": "acceptOrder",
+      "gasUsed": "38148",
+      "txHash": "0xd39cae8f01af6675973bc43394fdce37d90409c37e1cb4229fc920f73f655247"
+    },
+    {
+      "step": "Підрядник здає роботу",
+      "method": "markDone",
+      "gasUsed": "59289",
+      "txHash": "0x45197a844a0c4b718162f8f166791b84009cbf1e77cf5d158de6f205ea557fc0"
+    },
+    {
+      "step": "Власник підтверджує роботу",
+      "method": "confirmWork",
+      "gasUsed": "160715",
+      "txHash": "0x4e08074298fbfa283e87c4729a2e9f9e441b008916ebfe0ed64c307969c22869"
+    },
+    {
+      "step": "Підрядник виводить оплату",
+      "method": "withdraw",
+      "gasUsed": "32434",
+      "txHash": "0x2e019de5a36d344beb4f17570cf8c32f68ff060673881ff482797185ac4e85d5"
+    },
+    {
+      "step": "Оракул: відмова агрегата на циклі 135",
+      "method": "recordFailure",
+      "gasUsed": "156927",
+      "txHash": "0xc633cb97788b3bd1129f6b36d64e4d195175f01832035c11a6ce272c0ec13e08"
+    },
+    {
+      "step": "Власник виводить гарантійну виплату",
+      "method": "withdraw",
+      "gasUsed": "32411",
+      "txHash": "0x606f75d63e801402ff47d45551840e25d6adca2e162616c0bc0a52debf886bd1"
+    }
+  ]
+}

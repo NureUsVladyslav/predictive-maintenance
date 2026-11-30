@@ -31,7 +31,7 @@ export default defineConfig({
     localhost: {
       type: "http",
       chainType: "l1",
-      url: "http://127.0.0.1:8545",
+      url: process.env.LOCAL_RPC_URL ?? "http://127.0.0.1:8545", // у Docker вузол живе в окремому контейнері
     },
     sepolia: {
       type: "http",

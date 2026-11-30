@@ -35,3 +35,20 @@ dist/
 # Лабораторна 2: локальні сховища файлів
 offchain-storage/
 offchain-storage-gas/
+
+
+!ml/artifacts/
+ml/mlflow.db
+ml/mlruns/
+ml/artifacts_fast/
+ml/MODEL_CARD_fast.md
+ml/mlflow_fast.db
+ml/mlruns_fast/
+figures/ml_fast/
+data/runtime/
+deployments/localhost.json
+web/dist/
+api/node_modules/
+web/node_modules/
+oracle/node_modules/
+reports/e2e/*.tmp
