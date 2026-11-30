@@ -1,0 +1,28 @@
+{
+  "units": [
+    81,
+    20,
+    57
+  ],
+  "details": [
+    {
+      "unit": 81,
+      "last_cycle": 213,
+      "true_rul": 8,
+      "predicted_rul": 8
+    },
+    {
+      "unit": 20,
+      "last_cycle": 184,
+      "true_rul": 16,
+      "predicted_rul": 15
+    },
+    {
+      "unit": 57,
+      "last_cycle": 160,
+      "true_rul": 103,
+      "predicted_rul": 104
+    }
+  ],
+  "note": "Двигуни підібрані для демонстрації сценарію за мітками тестової вибірки; це не оцінка якості моделі."
+}

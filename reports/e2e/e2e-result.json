@@ -1,0 +1,66 @@
+{
+  "userTransactions": [
+    {
+      "step": "Виробник: createAgreement (депозит)",
+      "txHash": "0x127db25fc8918071c0dedb6ca000662181750c4d42706997320b8bb78620731f"
+    },
+    {
+      "step": "Власник: fundOrder",
+      "txHash": "0x26db855eb8d9a0c097d3e63ffd9eaf70c1763010d7554a57473bda27314dc8d4"
+    },
+    {
+      "step": "Підрядник: acceptOrder",
+      "txHash": "0x0a2768ad3d2e105d151b1823aecd6dff810c8e370cb143e5a4b0d89924a87632"
+    },
+    {
+      "step": "Підрядник: markDone",
+      "txHash": "0xd88e1845160d83558e7cd76778ac6ef83b4b7280a74e9b6dc2cadd4b3f288480"
+    },
+    {
+      "step": "Власник: confirmWork",
+      "txHash": "0x0341ebdf34e07148919b76793c93a23004bf93272f5a1bf7b621f79d1564abaf"
+    },
+    {
+      "step": "Підрядник: withdraw (оплата наряду)",
+      "txHash": "0x685706a9b3a1cb9795ab7998fa1e1864c4a5a6a11feed32f894e9eb3b6b46a22"
+    }
+  ],
+  "oracleTransactions": [
+    {
+      "step": "Оракул: прогноз №1 цикл 163",
+      "txHash": "0x6accf7ba7f1e7758f84b61c0ce28f670cfb47b5fe0e636ba2d3f4d27ad79b9cb"
+    },
+    {
+      "step": "Оракул: прогноз №2 цикл 134",
+      "txHash": "0x29abcf24c999989dec795c2350eb403904fd570b688f804266569ac5a04a7459"
+    },
+    {
+      "step": "Оракул: прогноз №3 цикл 110",
+      "txHash": "0xd92da96cd86b487b0e136aad0610e2e17cabf3630c85647cdbcf28efe0944c76"
+    },
+    {
+      "step": "Оракул: прогноз №1 цикл 163",
+      "txHash": "0x13982d195d914ba1e6ba99881db5f7f328926f9c9a5f5da69927192c0d93e55f"
+    },
+    {
+      "step": "Оракул: прогноз №2 цикл 134",
+      "txHash": "0x486042b554ab9e58e97751faf1d0e96acb5671a21184755f7426cf6b2fca87d4"
+    },
+    {
+      "step": "Оракул: прогноз №3 цикл 110",
+      "txHash": "0x04522046e91c42433d2a5943f44be3535014d71b32bd1e08360622b0976f91be"
+    },
+    {
+      "step": "Оракул: прогноз №1 цикл 193",
+      "txHash": "0xb6e9a63c2958e9fdbbbd40b6fac98a964ecf2fbe0758fcb1de603465187597d0"
+    },
+    {
+      "step": "Оракул: прогноз №1 цикл 213",
+      "txHash": "0x8c81cc48c604964a6d353bcf752b9b28440682e1830548e1e99083b06031f2b5"
+    },
+    {
+      "step": "Оракул: відмова №1 цикл 221",
+      "txHash": "0xe459488b0462bdba902dcfdd793a64a19937ae3d28a4257339cf1d42f56f1775"
+    }
+  ]
+}

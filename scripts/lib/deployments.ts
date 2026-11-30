@@ -17,7 +17,18 @@ export interface Deployment {
     EquipmentPassport: ContractRecord;
     MaintenanceOrders: ContractRecord;
     WarrantyAgreement: ContractRecord;
+    /** Додано в ЛР 3: реєстр версій моделі (контракти ЛР 2 не змінювались). */
+    ModelRegistry?: ContractRecord;
   };
+  /** Додано в ЛР 3: паспорти агрегатів і двигуни FD001, яким вони відповідають. */
+  passports?: PassportRecord[];
+}
+
+export interface PassportRecord {
+  tokenId: number;
+  /** Номер двигуна в наборі C-MAPSS FD001 (тестова вибірка), дані якого подає імітатор. */
+  unit: number;
+  serial: string;
 }
 
 const fileFor = (networkName: string) => path.resolve("deployments", `${networkName}.json`);

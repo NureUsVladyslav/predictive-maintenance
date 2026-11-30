@@ -19,6 +19,28 @@
       "address": "0xd1a900f567d026a150df9E650991352A9085c0f8",
       "txHash": "0x83e7361f2c08118d8edba4891df8d632ca6345ef538c6aaf95f191f802f90777",
       "blockNumber": 12188535
+    },
+    "ModelRegistry": {
+      "address": "0x4969606090B24D73597fEb958226D5F9FDdb3fc7",
+      "txHash": "0x4774d787302ac3fe3e8f0bd71bcf4b9085ad50d9bbaa73e161faa1ea59b84026",
+      "blockNumber": 12216617
     }
-  }
+  },
+  "passports": [
+    {
+      "tokenId": 10,
+      "unit": 81,
+      "serial": "ENG-FD001-081-mwxk1don"
+    },
+    {
+      "tokenId": 11,
+      "unit": 20,
+      "serial": "ENG-FD001-020-mwxk1y0k"
+    },
+    {
+      "tokenId": 12,
+      "unit": 57,
+      "serial": "ENG-FD001-057-mwxk2z77"
+    }
+  ]
 }

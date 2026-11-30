@@ -17,7 +17,12 @@ export interface FileStore {
 /** Локальне сховище у каталозі (для розробки без вузла IPFS): файл лежить у файловій системі, ідентифікатор — local-<sha256>. */
 export class LocalFileStore implements FileStore {
   readonly kind = "local" as const;
-  constructor(private readonly dir: string = path.resolve("offchain-storage")) {}
+  private readonly dir: string;
+
+  // Поле оголошено явно (без «параметра-властивості»), щоб файл запускався Node.js напряму: оракул і API імпортують його без Hardhat.
+  constructor(dir: string = path.resolve("offchain-storage")) {
+    this.dir = dir;
+  }
 
   async put(data: Uint8Array): Promise<string> {
     await mkdir(this.dir, { recursive: true });

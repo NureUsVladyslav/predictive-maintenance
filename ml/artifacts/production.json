@@ -1,0 +1,7 @@
+{
+  "name": "rf",
+  "title": "Random Forest",
+  "file": "random_forest.joblib",
+  "sha256": "8f40e12d354c7d6254c9e5c430da556c89abc8eff59b824bf8e6f1a0f879a45c",
+  "selected_by": "найнижчий середній RMSE у перехресній перевірці"
+}

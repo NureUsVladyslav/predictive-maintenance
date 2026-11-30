@@ -1,0 +1,115 @@
+# Запуск усієї системи ЛР 3 однією командою.
+#   Локальна мережа:  docker compose --env-file docker/local.env --profile local up --build
+#   Вимкнути:         docker compose --profile local down
+# Перед першим запуском на хості мають існувати data/processed (python -m ml.data) і ml/artifacts (python -m ml.run_all).
+name: predictive-maintenance
+
+x-python: &python
+  build: { context: ., dockerfile: docker/python.Dockerfile }
+  restart: unless-stopped
+
+x-node: &node
+  build: { context: ., dockerfile: docker/node.Dockerfile }
+  restart: unless-stopped
+
+services:
+  # --- блокчейн (лише в профілі local; для Sepolia не потрібні) ---
+  chain:
+    profiles: [local]
+    build: { context: ., dockerfile: docker/hardhat.Dockerfile }
+    command: npx hardhat node --hostname 0.0.0.0
+    ports: ["8545:8545"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8545',{method:'POST',headers:{'content-type':'application/json'},body:'{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_chainId\",\"params\":[]}'}).then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 3s
+      retries: 20
+
+  deployer:
+    profiles: [local]
+    build: { context: ., dockerfile: docker/hardhat.Dockerfile }
+    depends_on: { chain: { condition: service_healthy } }
+    environment:
+      LOCAL_RPC_URL: http://chain:8545
+    volumes:
+      - ./deployments:/app/deployments
+      - ./ml/artifacts:/app/ml/artifacts:ro
+      - ./ml/MODEL_CARD.md:/app/ml/MODEL_CARD.md:ro
+      - ./offchain-storage:/app/offchain-storage
+    command: sh -c "npx hardhat run --no-compile scripts/deploy.ts --network localhost && npx hardhat run --no-compile scripts/setup-lr3.ts --network localhost"
+
+  # --- ML ---
+  model-service:
+    <<: *python
+    command: python -m uvicorn app:app --app-dir model-service --host 0.0.0.0 --port 8000
+    volumes:
+      - ./ml/artifacts:/app/ml/artifacts:ro
+    ports: ["8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health').status==200 else 1)"]
+      interval: 5s
+      retries: 30
+
+  simulator:
+    <<: *python
+    command: python -m uvicorn app:app --app-dir simulator --host 0.0.0.0 --port 8100
+    environment:
+      DATA_DIR: /app/data/processed
+      SIMULATOR_STATE: /app/data/runtime/simulator_state.json
+    volumes:
+      - ./data/processed:/app/data/processed:ro
+      - ./data/runtime:/app/data/runtime
+    ports: ["8100:8100"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8100/health').status==200 else 1)"]
+      interval: 5s
+      retries: 30
+
+  # --- оракул і API ---
+  oracle:
+    <<: *node
+    command: node oracle/src/main.ts
+    depends_on:
+      model-service: { condition: service_healthy }
+      simulator: { condition: service_healthy }
+      deployer: { condition: service_completed_successfully, required: false }  # в профілі local чекаємо на розгортання контрактів
+    environment:
+      NETWORK: ${NETWORK:-localhost}
+      RPC_URL: ${RPC_URL:-http://chain:8545}
+      ORACLE_PRIVATE_KEY: ${ORACLE_PRIVATE_KEY:?задайте ORACLE_PRIVATE_KEY у середовищі або в --env-file}
+      MODEL_SERVICE_URL: http://model-service:8000
+      SIMULATOR_URL: http://simulator:8100
+      JOURNAL_FILE: /app/data/runtime/oracle-journal.jsonl
+      PASSPORTS_FILE: /app/data/runtime/passports.json  # паспорти, додані з інтерфейсу; перечитується на кожному проході
+      POLL_INTERVAL_MS: ${POLL_INTERVAL_MS:-5000}
+    volumes:
+      - ./deployments:/app/deployments:ro
+      - ./data/runtime:/app/data/runtime
+      - ./offchain-storage:/app/offchain-storage
+
+  api:
+    <<: *node
+    command: node api/src/server.ts
+    depends_on:
+      model-service: { condition: service_healthy }
+      simulator: { condition: service_healthy }
+      deployer: { condition: service_completed_successfully, required: false }  # в профілі local чекаємо на розгортання контрактів
+    environment:
+      NETWORK: ${NETWORK:-localhost}
+      RPC_URL: ${RPC_URL:-http://chain:8545}
+      LOGS_RPC_URL: ${LOGS_RPC_URL:-}  # вузол з повною історією журналів (Sepolia); порожньо — журнали читаються через RPC_URL
+      PUBLIC_RPC_URL: ${PUBLIC_RPC_URL:-http://127.0.0.1:8545}
+      MODEL_SERVICE_URL: http://model-service:8000
+      SIMULATOR_URL: http://simulator:8100
+      JOURNAL_FILE: /app/data/runtime/oracle-journal.jsonl
+      PASSPORTS_FILE: /app/data/runtime/passports.json  # сюди API дописує паспорти, додані з інтерфейсу
+    volumes:
+      - ./deployments:/app/deployments:ro
+      - ./data/runtime:/app/data/runtime
+      - ./offchain-storage:/app/offchain-storage
+    ports: ["3000:3000"]
+
+  web:
+    build: { context: ., dockerfile: docker/web.Dockerfile }
+    restart: unless-stopped
+    depends_on: [api]
+    ports: ["8080:80"]

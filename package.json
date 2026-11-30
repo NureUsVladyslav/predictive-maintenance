@@ -23,7 +23,15 @@
     "gas": "hardhat run scripts/gas-report.ts",
     "gas:chart": "python3 scripts/gas-chart.py",
     "slither": "python3 scripts/run-slither.py",
-    "test:fuzz": "hardhat test solidity"
+    "test:fuzz": "hardhat test solidity",
+    "export-abi": "node scripts/export-abi.mjs",
+    "setup:local": "hardhat run scripts/setup-lr3.ts --network localhost",
+    "setup:sepolia": "hardhat run scripts/setup-lr3.ts --network sepolia",
+    "oracle": "node oracle/src/main.ts",
+    "oracle:once": "node oracle/src/main.ts --once",
+    "test:oracle": "node --test oracle/test/oracle.test.ts",
+    "api": "node api/src/server.ts",
+    "test:api": "npm --prefix api test"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox-mocha-ethers": "4.0.0",
