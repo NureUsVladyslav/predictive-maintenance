@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "observeSeconds": 10.0,
+    "recoverTimeout": 60.0,
+    "finishedAt": "2026-12-01T11:27:55+00:00"
+  },
+  "results": [
+    {
+      "id": "F1",
+      "failure": "сервіс моделі зупинено",
+      "published_during_failure": 0,
+      "api_during_failure": "HTTP 200; Сервіс моделі недоступний: fetch failed",
+      "recovery_seconds": 0.7233428955078125,
+      "recovery_seconds_after_next_cycle": null,
+      "duplicates_in_chain": false,
+      "expected": "прогнозів немає, API повідомляє про недоступність моделі, відновлення автоматичне",
+      "predictions_total": 2
+    },
+    {
+      "id": "F2",
+      "failure": "імітатор зупинено",
+      "published_during_failure": 0,
+      "api_during_failure": "HTTP 200; відповідь отримано",
+      "recovery_seconds": 2.419905662536621,
+      "recovery_seconds_after_next_cycle": null,
+      "duplicates_in_chain": false,
+      "expected": "прогнозів немає; після повернення — публікація",
+      "predictions_total": 3
+    },
+    {
+      "id": "F3",
+      "failure": "вузол ланцюга заморожено (призупинення процесу)",
+      "published_during_failure": "API недоступне (прогнози не прочитати)",
+      "api_during_failure": "ReadTimeout",
+      "recovery_seconds": 0.713395357131958,
+      "recovery_seconds_after_next_cycle": null,
+      "duplicates_in_chain": false,
+      "expected": "прогнозів немає; після розморожування — публікація без дублікатів",
+      "predictions_total": 4
+    },
+    {
+      "id": "F4",
+      "failure": "сховище недоступне (замість каталогу — файл)",
+      "published_during_failure": 0,
+      "api_during_failure": "HTTP 200; Сервіс моделі недоступний: ENOENT: no such file or directory, open 'C:\\Users\\home\\Documents\\predictive-maintenance-passp",
+      "recovery_seconds": 5.995448350906372,
+      "recovery_seconds_after_next_cycle": null,
+      "duplicates_in_chain": false,
+      "expected": "прогноз не публікується без збереження вхідних даних; після полагодження — публікація",
+      "predictions_total": 5
+    },
+    {
+      "id": "F5",
+      "failure": "оракул вбито (kill -9) і перезапущено",
+      "published_during_failure": 0,
+      "api_during_failure": "HTTP 200; відповідь отримано",
+      "recovery_seconds": 0.749854326248169,
+      "recovery_seconds_after_next_cycle": null,
+      "duplicates_in_chain": false,
+      "expected": "після перезапуску публікує бракуючий прогноз, дублікатів немає (журнал)",
+      "predictions_total": 6
+    },
+    {
+      "id": "F6",
+      "failure": "контракт MaintenanceOrders на паузі",
+      "published_during_failure": 0,
+      "api_during_failure": "HTTP 200; відповідь отримано",
+      "recovery_seconds": null,
+      "recovery_seconds_after_next_cycle": null,
+      "duplicates_in_chain": false,
+      "expected": "транзакції відхиляються, оракул не засипає ланцюг повторами; після unpause — публікація",
+      "nonce_errors_in_oracle_log": 38,
+      "seconds_to_publish_after_oracle_restart": 0.1013188362121582,
+      "predictions_total": 7
+    },
+    {
+      "id": "oracle_status",
+      "journal": {
+        "operations": 8,
+        "counts": {
+          "confirmed": 7,
+          "rejected": 1
+        },
+        "lastActivity": "2026-12-01T11:27:55.507Z"
+      }
+    }
+  ]
+}

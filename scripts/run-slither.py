@@ -40,8 +40,9 @@ source_input["settings"]["outputSelection"] = {
 work = Path(tempfile.mkdtemp(prefix="slither-ws-"))
 try:
     (work / "npm" / "@openzeppelin").mkdir(parents=True)
-    (work / "contracts").symlink_to(ROOT / "contracts")
-    (work / "npm" / "@openzeppelin" / "contracts@5.6.1").symlink_to(ROOT / "node_modules" / "@openzeppelin" / "contracts")
+    # копіювання замість символічних посилань: у Windows посилання потребують прав адміністратора (WinError 1314)
+    shutil.copytree(ROOT / "contracts", work / "contracts")
+    shutil.copytree(ROOT / "node_modules" / "@openzeppelin" / "contracts", work / "npm" / "@openzeppelin" / "contracts@5.6.1")
     (work / "input.json").write_text(json.dumps(source_input))
     raw = work / "slither-raw.json"
     run = subprocess.run(

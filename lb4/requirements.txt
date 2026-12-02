@@ -1,0 +1,15 @@
+# Залежності експериментів ЛР 4 (поверх requirements.txt проєкту: ml, model-service, simulator).
+# Версії в дужках — ті, з якими отримано результати в lb4/results (Python 3.13, Node 22).
+httpx>=0.28          # 0.29.0
+numpy>=2.5           # 2.5.3
+pandas>=3.0          # 3.0.5
+scipy>=1.16          # 1.18.1
+matplotlib>=3.11     # 3.11.2
+psutil>=7.0          # 7.2.2 (CPU процесів у exp03, керування процесами)
+scikit-learn==1.9.1
+torch==2.15.0
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+joblib==1.6.0
+shap==0.54.1

@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "network": "default",
+    "finishedAt": "2026-12-01T11:22:40.653Z",
+    "contracts": {
+      "EquipmentPassport": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "MaintenanceOrders": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "WarrantyAgreement": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+    }
+  },
+  "results": [
+    {
+      "id": "A1",
+      "attack": "Публікація прогнозу без ролі оракула (сторонній акаунт і власник агрегата)",
+      "attacker": "будь-який акаунт",
+      "expected": "відхилення контролем доступу",
+      "observed": "сторонній: AccessControlUnauthorizedAccount; власник: AccessControlUnauthorizedAccount",
+      "verdict": "відбито"
+    },
+    {
+      "id": "A2",
+      "attack": "Повторна подача того самого й старішого циклу (replay, спроба змінити прогноз заднім числом)",
+      "attacker": "оракул або той, хто відтворює його транзакцію",
+      "expected": "CycleNotIncreasing",
+      "observed": "той самий цикл: CycleNotIncreasing; старіший: CycleNotIncreasing",
+      "verdict": "відбито"
+    },
+    {
+      "id": "A3",
+      "attack": "Повторний вхід у withdraw() з контракту-отримувача при чужих коштах на балансі",
+      "attacker": "контракт власника агрегата",
+      "expected": "повторний виклик відбито; отримано лише свою суму",
+      "observed": "повторний вхід заблоковано: true; отримано 0.001 ETH (його частка 0.001); баланс контракту 0.002 → 0.001 ETH",
+      "verdict": "відбито"
+    },
+    {
+      "id": "A4",
+      "attack": "Повторне виведення того самого зарахованого балансу (double spend)",
+      "attacker": "власник агрегата",
+      "expected": "NothingToWithdraw",
+      "observed": "NothingToWithdraw",
+      "verdict": "відбито"
+    },
+    {
+      "id": "A5",
+      "attack": "Фінансування чужого наряду; недоплата; прийняття без ролі; самопідтвердження підрядником; claimPayment чужим",
+      "attacker": "сторонній / підрядник",
+      "expected": "NotTokenOwner / WrongAmount / AccessControl / NotOrderContractor",
+      "observed": "чужий fund: NotTokenOwner; недоплата: WrongAmount; accept без ролі: AccessControlUnauthorizedAccount; confirm підрядником: NotTokenOwner; claim чужим: NotOrderContractor",
+      "verdict": "відбито"
+    },
+    {
+      "id": "A6",
+      "attack": "Підрядник приймає наряд і зникає (через рік жодна дія власника чи адміністратора не повертає ескроу)",
+      "attacker": "недобросовісний підрядник (роль має)",
+      "expected": "вихід зі стану «У роботі» за таймаутом",
+      "observed": "стан наряду 2 через рік; cancelOrder: InvalidOrderState; expireOrder: InvalidOrderState; claimPayment: NotOrderContractor; confirmWork: InvalidOrderState; cancel адміном: NotTokenOwner; зараховано власнику 0.0 ETH; на контракті заблоковано 0.003 ETH",
+      "verdict": "ЗНАХІДКА"
+    },
+    {
+      "id": "A7",
+      "attack": "Скомпрометований ключ оракула: хибна відмова, хибний прогноз із неіснуючою версією моделі, спроба вивести кошти, робота після заміни ключа",
+      "attacker": "власник ключа оракула",
+      "expected": "шкоду обмежено депозитом угоди; кошти не виводяться; після replaceOracle доступ втрачено",
+      "observed": "хибна відмова: ПРОЙШЛА; виплата власнику 0.002 ETH (весь депозит угоди); хибний прогноз із неіснуючою версією моделі: ПРИЙНЯТО (наряд 6); withdraw оракулом: NothingToWithdraw; після заміни: AccessControlUnauthorizedAccount",
+      "verdict": "успішна, шкода обмежена"
+    },
+    {
+      "id": "A8",
+      "attack": "Спроба зняти паузу стороннім; перевірка, що під паузою працює лише виведення вже зарахованих коштів",
+      "attacker": "сторонній акаунт",
+      "expected": "unpause без ролі відхилено; публікація заблокована; withdraw дозволено",
+      "observed": "unpause сторонім: AccessControlUnauthorizedAccount; publishPrediction під паузою: EnforcedPause; withdraw під паузою: дозволено",
+      "verdict": "відбито"
+    },
+    {
+      "id": "A9",
+      "attack": "Підміна документації у сховищі: один біт, інший файл, обрізання, порожній файл",
+      "attacker": "той, хто має доступ до сховища (не до ланцюга)",
+      "expected": "перевірка за хешем із ланцюга виявляє всі підміни, справжній файл проходить",
+      "observed": "справжній: пройшов; 1 біт: виявлено; інший файл: виявлено; обрізаний: виявлено; порожній: виявлено",
+      "verdict": "відбито"
+    },
+    {
+      "id": "A10",
+      "attack": "Передача паспорта третій особі після фінансування наряду: хто отримує право на ескроу",
+      "attacker": "колишній власник",
+      "expected": "право діє за поточним власником токена",
+      "observed": "колишній власник cancelOrder: NotTokenOwner; новий власник: скасував, зараховано 0.001 ETH",
+      "verdict": "успішна, шкода обмежена"
+    }
+  ]
+}

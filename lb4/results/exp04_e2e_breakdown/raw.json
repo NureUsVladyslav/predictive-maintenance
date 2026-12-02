@@ -1,0 +1,2161 @@
+{
+  "meta": {
+    "network": "localhost",
+    "runs": 8,
+    "finishedAt": "2026-12-01T11:48:20.708Z"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "unit": 20,
+      "tokenId": 1,
+      "outcomes": {
+        "first": "published",
+        "second": "published",
+        "failure": "failure_recorded"
+      },
+      "warrantyPaidToOwner": false,
+      "decisionStatus": 200,
+      "verifyStatus": 200,
+      "verifyOk": true,
+      "wallMs": 1843.9773999999998,
+      "segments": [
+        {
+          "phase": "1 імітатор: скидання двигуна на початок",
+          "component": "simulator",
+          "op": "reset",
+          "ms": 6.847999999999956
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 43.51960000000054
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 4.819300000000112
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 14.922500000000582
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 19.70049999999992
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "model",
+          "op": "predict",
+          "ms": 107.6212000000005
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 27.65900000000056
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.3980000000001382
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 274.5583999999999
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 18.11909999999989
+        },
+        {
+          "phase": "3 імітатор: «старіння» на 50 циклів",
+          "component": "simulator",
+          "op": "advance",
+          "ms": 8.127299999999195
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 21.79660000000058
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.343699999999444
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 28.416799999999967
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 10.174799999999777
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "model",
+          "op": "predict",
+          "ms": 41.363500000000386
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 27.949799999999414
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.5473000000001775
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 131.21789999999964
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 22.654999999999745
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET decision (з поясненням SHAP)",
+          "ms": 405.5128999999997
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET predictions (аудит)",
+          "ms": 112.4326000000001
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "POST verify (цілісність)",
+          "ms": 161.26620000000003
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-send",
+          "op": "fundOrder",
+          "ms": 12.973399999998946
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-confirm",
+          "op": "fundOrder",
+          "ms": 2.3805000000011205
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-send",
+          "op": "acceptOrder",
+          "ms": 14.71559999999954
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-confirm",
+          "op": "acceptOrder",
+          "ms": 2.9733999999989464
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "storage",
+          "op": "put (звіт)",
+          "ms": 2.711699999999837
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-send",
+          "op": "markDone",
+          "ms": 15.316000000000713
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-confirm",
+          "op": "markDone",
+          "ms": 2.2163000000000466
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-send",
+          "op": "confirmWork",
+          "ms": 15.23569999999927
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-confirm",
+          "op": "confirmWork",
+          "ms": 3.348500000000058
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 11.572000000000116
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.1832999999987805
+        },
+        {
+          "phase": "10 імітатор: відмова двигуна",
+          "component": "simulator",
+          "op": "fail",
+          "ms": 4.454799999999523
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 24.3083000000006
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.773400000000038
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "failureRecorded",
+          "ms": 29.155799999998635
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-send",
+          "op": "recordFailure",
+          "ms": 146.4445999999989
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-confirm",
+          "op": "recordFailure",
+          "ms": 21.44800000000032
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 17.245999999999185
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.6504000000004453
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "unit": 31,
+      "tokenId": 2,
+      "outcomes": {
+        "first": "published",
+        "second": "published",
+        "failure": "failure_recorded"
+      },
+      "warrantyPaidToOwner": false,
+      "decisionStatus": 200,
+      "verifyStatus": 200,
+      "verifyOk": true,
+      "wallMs": 1480.7846000000009,
+      "segments": [
+        {
+          "phase": "1 імітатор: скидання двигуна на початок",
+          "component": "simulator",
+          "op": "reset",
+          "ms": 5.5516999999999825
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 18.214599999999336
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.9565999999995256
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 28.28019999999924
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 14.380499999999302
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "model",
+          "op": "predict",
+          "ms": 35.927700000000186
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 27.81710000000021
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.086699999999837
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 146.6236000000008
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 20.836299999999028
+        },
+        {
+          "phase": "3 імітатор: «старіння» на 50 циклів",
+          "component": "simulator",
+          "op": "advance",
+          "ms": 5.223599999999351
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 27.62409999999909
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.616700000000492
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 27.81130000000121
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 10.14929999999913
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "model",
+          "op": "predict",
+          "ms": 33.519500000000335
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 18.730799999999363
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.7170999999998457
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 130.4369999999999
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 22.989000000001397
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET decision (з поясненням SHAP)",
+          "ms": 327.91820000000007
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET predictions (аудит)",
+          "ms": 93.03340000000026
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "POST verify (цілісність)",
+          "ms": 149.36889999999948
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-send",
+          "op": "fundOrder",
+          "ms": 13.280899999999747
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-confirm",
+          "op": "fundOrder",
+          "ms": 2.161900000000969
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-send",
+          "op": "acceptOrder",
+          "ms": 10.753499999998894
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-confirm",
+          "op": "acceptOrder",
+          "ms": 2.1956000000009226
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "storage",
+          "op": "put (звіт)",
+          "ms": 1.956000000000131
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-send",
+          "op": "markDone",
+          "ms": 13.365499999999884
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-confirm",
+          "op": "markDone",
+          "ms": 3.664200000001074
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-send",
+          "op": "confirmWork",
+          "ms": 16.78319999999985
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-confirm",
+          "op": "confirmWork",
+          "ms": 2.464299999999639
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 11.671400000001086
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.1630000000004657
+        },
+        {
+          "phase": "10 імітатор: відмова двигуна",
+          "component": "simulator",
+          "op": "fail",
+          "ms": 5.207699999999022
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 24.852199999999357
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.3660999999992782
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "failureRecorded",
+          "ms": 27.032900000000154
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-send",
+          "op": "recordFailure",
+          "ms": 133.57070000000022
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-confirm",
+          "op": "recordFailure",
+          "ms": 20.68159999999989
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 16.003500000000713
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 3.3799999999991996
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "unit": 34,
+      "tokenId": 3,
+      "outcomes": {
+        "first": "published",
+        "second": "published",
+        "failure": "failure_recorded"
+      },
+      "warrantyPaidToOwner": false,
+      "decisionStatus": 200,
+      "verifyStatus": 200,
+      "verifyOk": true,
+      "wallMs": 1524.511199999999,
+      "segments": [
+        {
+          "phase": "1 імітатор: скидання двигуна на початок",
+          "component": "simulator",
+          "op": "reset",
+          "ms": 6.176300000000992
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 16.722599999999147
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.9930999999996857
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 29.028399999999237
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 11.514400000000023
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "model",
+          "op": "predict",
+          "ms": 31.46100000000115
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 18.60779999999977
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.4166999999997643
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 148.67280000000028
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 19.168499999999767
+        },
+        {
+          "phase": "3 імітатор: «старіння» на 50 циклів",
+          "component": "simulator",
+          "op": "advance",
+          "ms": 7.821399999998903
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 23.305899999999383
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 4.8387000000002445
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 25.915399999999863
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 10.048999999999069
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "model",
+          "op": "predict",
+          "ms": 33.45390000000043
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 19.440299999998388
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.1930000000011205
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 167.48300000000017
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 23.468199999999342
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET decision (з поясненням SHAP)",
+          "ms": 374.6692000000003
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET predictions (аудит)",
+          "ms": 107.88849999999911
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "POST verify (цілісність)",
+          "ms": 141.13789999999972
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-send",
+          "op": "fundOrder",
+          "ms": 13.755799999998999
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-confirm",
+          "op": "fundOrder",
+          "ms": 2.299699999999575
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-send",
+          "op": "acceptOrder",
+          "ms": 12.580299999999625
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-confirm",
+          "op": "acceptOrder",
+          "ms": 2.5464999999985594
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "storage",
+          "op": "put (звіт)",
+          "ms": 2.3593999999993684
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-send",
+          "op": "markDone",
+          "ms": 12.44590000000062
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-confirm",
+          "op": "markDone",
+          "ms": 2.2622000000010303
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-send",
+          "op": "confirmWork",
+          "ms": 14.286399999999048
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-confirm",
+          "op": "confirmWork",
+          "ms": 2.4451999999982945
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 13.270599999999831
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.1787999999996828
+        },
+        {
+          "phase": "10 імітатор: відмова двигуна",
+          "component": "simulator",
+          "op": "fail",
+          "ms": 4.757799999999406
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 18.746399999999994
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.2827999999990425
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "failureRecorded",
+          "ms": 26.78319999999985
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-send",
+          "op": "recordFailure",
+          "ms": 116.90570000000116
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-confirm",
+          "op": "recordFailure",
+          "ms": 23.05920000000151
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 11.727499999999054
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.1589999999996508
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "unit": 35,
+      "tokenId": 4,
+      "outcomes": {
+        "first": "published",
+        "second": "published",
+        "failure": "failure_recorded"
+      },
+      "warrantyPaidToOwner": false,
+      "decisionStatus": 200,
+      "verifyStatus": 200,
+      "verifyOk": true,
+      "wallMs": 1398.6387999999988,
+      "segments": [
+        {
+          "phase": "1 імітатор: скидання двигуна на початок",
+          "component": "simulator",
+          "op": "reset",
+          "ms": 5.038100000001577
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 21.507599999999
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.8881000000001222
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 27.948100000001432
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 8.51090000000113
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "model",
+          "op": "predict",
+          "ms": 34.30529999999999
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 20.381199999999808
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.5794999999998254
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 148.3078999999998
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 19.124300000001313
+        },
+        {
+          "phase": "3 імітатор: «старіння» на 50 циклів",
+          "component": "simulator",
+          "op": "advance",
+          "ms": 4.761300000000119
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 25.77390000000014
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.554599999999482
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 28.20340000000033
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 7.880999999999403
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "model",
+          "op": "predict",
+          "ms": 29.215100000001257
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 24.190599999999904
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.20299999999952
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 116.59020000000055
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 22.485599999999977
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET decision (з поясненням SHAP)",
+          "ms": 318.9992999999995
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET predictions (аудит)",
+          "ms": 90.40210000000116
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "POST verify (цілісність)",
+          "ms": 119.20089999999982
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-send",
+          "op": "fundOrder",
+          "ms": 11.072900000001027
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-confirm",
+          "op": "fundOrder",
+          "ms": 2.676499999999578
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-send",
+          "op": "acceptOrder",
+          "ms": 13.867600000001403
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-confirm",
+          "op": "acceptOrder",
+          "ms": 2.247400000000198
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "storage",
+          "op": "put (звіт)",
+          "ms": 2.444900000000416
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-send",
+          "op": "markDone",
+          "ms": 13.67450000000099
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-confirm",
+          "op": "markDone",
+          "ms": 2.6278999999994994
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-send",
+          "op": "confirmWork",
+          "ms": 16.792100000000573
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-confirm",
+          "op": "confirmWork",
+          "ms": 2.3430000000007567
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 13.213700000000244
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.301499999999578
+        },
+        {
+          "phase": "10 імітатор: відмова двигуна",
+          "component": "simulator",
+          "op": "fail",
+          "ms": 4.631499999999505
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 21.81500000000051
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.761500000000524
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "failureRecorded",
+          "ms": 26.578299999999217
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-send",
+          "op": "recordFailure",
+          "ms": 131.46939999999995
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-confirm",
+          "op": "recordFailure",
+          "ms": 23.436999999999898
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 10.476699999999255
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 1.9470000000001164
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "unit": 42,
+      "tokenId": 5,
+      "outcomes": {
+        "first": "published",
+        "second": "published",
+        "failure": "failure_recorded"
+      },
+      "warrantyPaidToOwner": false,
+      "decisionStatus": 200,
+      "verifyStatus": 200,
+      "verifyOk": true,
+      "wallMs": 1441.8508000000002,
+      "segments": [
+        {
+          "phase": "1 імітатор: скидання двигуна на початок",
+          "component": "simulator",
+          "op": "reset",
+          "ms": 4.519399999999223
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 21.885400000001027
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 4.962600000000748
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 24.337000000001353
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 12.390500000001339
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "model",
+          "op": "predict",
+          "ms": 34.959100000000035
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 29.196799999999712
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "storage",
+          "op": "put",
+          "ms": 3.749199999998382
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 148.15040000000045
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 19.797199999999066
+        },
+        {
+          "phase": "3 імітатор: «старіння» на 50 циклів",
+          "component": "simulator",
+          "op": "advance",
+          "ms": 6.392900000000736
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 25.093400000001566
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.6150999999990745
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 27.266999999999825
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 10.420000000000073
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "model",
+          "op": "predict",
+          "ms": 31.295000000000073
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 20.27559999999903
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.6076999999986583
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 129.8672000000006
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 23.261899999999514
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET decision (з поясненням SHAP)",
+          "ms": 354.2029999999995
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET predictions (аудит)",
+          "ms": 80.48279999999977
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "POST verify (цілісність)",
+          "ms": 147.04249999999956
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-send",
+          "op": "fundOrder",
+          "ms": 12.11909999999989
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-confirm",
+          "op": "fundOrder",
+          "ms": 2.495600000000195
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-send",
+          "op": "acceptOrder",
+          "ms": 10.728100000000268
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-confirm",
+          "op": "acceptOrder",
+          "ms": 1.713900000000649
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "storage",
+          "op": "put (звіт)",
+          "ms": 2.270199999999022
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-send",
+          "op": "markDone",
+          "ms": 11.604999999999563
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-confirm",
+          "op": "markDone",
+          "ms": 1.7348000000001775
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-send",
+          "op": "confirmWork",
+          "ms": 13.276299999999537
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-confirm",
+          "op": "confirmWork",
+          "ms": 1.8366000000005442
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 10.34480000000076
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 1.7368999999998778
+        },
+        {
+          "phase": "10 імітатор: відмова двигуна",
+          "component": "simulator",
+          "op": "fail",
+          "ms": 4.29910000000018
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 20.251099999999497
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.6018999999996595
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "failureRecorded",
+          "ms": 15.138800000000629
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-send",
+          "op": "recordFailure",
+          "ms": 116.7551999999996
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-confirm",
+          "op": "recordFailure",
+          "ms": 23.08440000000155
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 12.495600000000195
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.325200000001132
+        }
+      ]
+    },
+    {
+      "run": 6,
+      "unit": 68,
+      "tokenId": 6,
+      "outcomes": {
+        "first": "published",
+        "second": "published",
+        "failure": "failure_recorded"
+      },
+      "warrantyPaidToOwner": false,
+      "decisionStatus": 200,
+      "verifyStatus": 200,
+      "verifyOk": true,
+      "wallMs": 1348.1491999999998,
+      "segments": [
+        {
+          "phase": "1 імітатор: скидання двигуна на початок",
+          "component": "simulator",
+          "op": "reset",
+          "ms": 4.434699999999793
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 20.261199999999008
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.5560999999997875
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 14.29700000000048
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 10.288899999999558
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "model",
+          "op": "predict",
+          "ms": 30.71270000000004
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 20.616399999998976
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "storage",
+          "op": "put",
+          "ms": 1.6903000000002066
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 135.82569999999942
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 18.611800000000585
+        },
+        {
+          "phase": "3 імітатор: «старіння» на 50 циклів",
+          "component": "simulator",
+          "op": "advance",
+          "ms": 4.860499999998865
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 26.644599999999627
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.5661999999992986
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 13.725699999999051
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 8.10950000000048
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "model",
+          "op": "predict",
+          "ms": 32.073200000000725
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 22.555700000000797
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.2620999999999185
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 134.38550000000032
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 20.74959999999919
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET decision (з поясненням SHAP)",
+          "ms": 280.3322999999982
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET predictions (аудит)",
+          "ms": 68.78340000000026
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "POST verify (цілісність)",
+          "ms": 119.39259999999922
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-send",
+          "op": "fundOrder",
+          "ms": 11.986199999999371
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-confirm",
+          "op": "fundOrder",
+          "ms": 2.289600000000064
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-send",
+          "op": "acceptOrder",
+          "ms": 14.269100000001345
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-confirm",
+          "op": "acceptOrder",
+          "ms": 3.080100000002858
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "storage",
+          "op": "put (звіт)",
+          "ms": 2.6238999999986845
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-send",
+          "op": "markDone",
+          "ms": 15.215400000000955
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-confirm",
+          "op": "markDone",
+          "ms": 2.4917999999997846
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-send",
+          "op": "confirmWork",
+          "ms": 16.06079999999929
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-confirm",
+          "op": "confirmWork",
+          "ms": 2.3971000000019558
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 14.356400000000576
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.311200000000099
+        },
+        {
+          "phase": "10 імітатор: відмова двигуна",
+          "component": "simulator",
+          "op": "fail",
+          "ms": 4.976500000000669
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 19.162100000001374
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 4.035500000001775
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "failureRecorded",
+          "ms": 26.855599999998958
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-send",
+          "op": "recordFailure",
+          "ms": 156.423700000003
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-confirm",
+          "op": "recordFailure",
+          "ms": 18.979600000002392
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 19.672500000000582
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 3.5542999999997846
+        }
+      ]
+    },
+    {
+      "run": 7,
+      "unit": 76,
+      "tokenId": 7,
+      "outcomes": {
+        "first": "published",
+        "second": "published",
+        "failure": "failure_recorded"
+      },
+      "warrantyPaidToOwner": false,
+      "decisionStatus": 200,
+      "verifyStatus": 200,
+      "verifyOk": true,
+      "wallMs": 1504.1006000000016,
+      "segments": [
+        {
+          "phase": "1 імітатор: скидання двигуна на початок",
+          "component": "simulator",
+          "op": "reset",
+          "ms": 4.684000000001106
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 21.22729999999865
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.9461999999984982
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 27.666799999999057
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 8.410899999998946
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "model",
+          "op": "predict",
+          "ms": 27.964200000002165
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 25.740999999998166
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "storage",
+          "op": "put",
+          "ms": 1.6480999999985215
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 116.06330000000162
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 22.36490000000049
+        },
+        {
+          "phase": "3 імітатор: «старіння» на 50 циклів",
+          "component": "simulator",
+          "op": "advance",
+          "ms": 6.856999999999971
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 24.46849999999904
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 4.260000000002037
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 26.00340000000142
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 13.956200000000536
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "model",
+          "op": "predict",
+          "ms": 60.64990000000034
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 17.068899999998393
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.462499999997817
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 144.10429999999906
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 20.929799999998068
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET decision (з поясненням SHAP)",
+          "ms": 361.54859999999826
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET predictions (аудит)",
+          "ms": 88.0005999999994
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "POST verify (цілісність)",
+          "ms": 154.6981999999989
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-send",
+          "op": "fundOrder",
+          "ms": 14.124500000001717
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-confirm",
+          "op": "fundOrder",
+          "ms": 2.2586999999984982
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-send",
+          "op": "acceptOrder",
+          "ms": 12.380600000000413
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-confirm",
+          "op": "acceptOrder",
+          "ms": 2.3638000000028114
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "storage",
+          "op": "put (звіт)",
+          "ms": 2.9864999999990687
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-send",
+          "op": "markDone",
+          "ms": 13.466199999998935
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-confirm",
+          "op": "markDone",
+          "ms": 2.5914000000011583
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-send",
+          "op": "confirmWork",
+          "ms": 16.155099999999948
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-confirm",
+          "op": "confirmWork",
+          "ms": 2.4415999999982887
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 12.484199999998964
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.3656000000009954
+        },
+        {
+          "phase": "10 імітатор: відмова двигуна",
+          "component": "simulator",
+          "op": "fail",
+          "ms": 5.307400000001508
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 25.80240000000049
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.223200000000361
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "failureRecorded",
+          "ms": 27.374299999999494
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-send",
+          "op": "recordFailure",
+          "ms": 132.77089999999953
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-confirm",
+          "op": "recordFailure",
+          "ms": 19.629899999999907
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 12.001299999999901
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.2465999999985797
+        }
+      ]
+    },
+    {
+      "run": 8,
+      "unit": 81,
+      "tokenId": 8,
+      "outcomes": {
+        "first": "published",
+        "second": "published",
+        "failure": "failure_recorded"
+      },
+      "warrantyPaidToOwner": false,
+      "decisionStatus": 200,
+      "verifyStatus": 200,
+      "verifyOk": true,
+      "wallMs": 1543.7108000000007,
+      "segments": [
+        {
+          "phase": "1 імітатор: скидання двигуна на початок",
+          "component": "simulator",
+          "op": "reset",
+          "ms": 6.242799999999988
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 15.675100000000384
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.417600000000675
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 27.467500000002474
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 9.445200000001932
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "model",
+          "op": "predict",
+          "ms": 42.91530000000057
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 25.371899999998277
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "storage",
+          "op": "put",
+          "ms": 2.5979999999981374
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 144.20070000000123
+        },
+        {
+          "phase": "2 оракул: прогноз на початку демонстрації",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 21.83599999999933
+        },
+        {
+          "phase": "3 імітатор: «старіння» на 50 циклів",
+          "component": "simulator",
+          "op": "advance",
+          "ms": 6.178399999997055
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 25.65179999999964
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 3.4798999999984517
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "latestPredictionCycle",
+          "ms": 27.758800000003248
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "simulator",
+          "op": "readings",
+          "ms": 9.185800000002928
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "model",
+          "op": "predict",
+          "ms": 38.941500000000815
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-read",
+          "op": "isModelActive",
+          "ms": 28.796299999998155
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "storage",
+          "op": "put",
+          "ms": 1.9464999999981956
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-send",
+          "op": "publishPrediction",
+          "ms": 129.40810000000056
+        },
+        {
+          "phase": "4 оракул: прогноз наприкінці життя (створює наряд)",
+          "component": "chain-confirm",
+          "op": "publishPrediction",
+          "ms": 25.969300000000658
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET decision (з поясненням SHAP)",
+          "ms": 407.2602999999981
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "GET predictions (аудит)",
+          "ms": 85.72699999999895
+        },
+        {
+          "phase": "5 API: екран рішення, аудит і перевірка цілісності",
+          "component": "api",
+          "op": "POST verify (цілісність)",
+          "ms": 138.16460000000006
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-send",
+          "op": "fundOrder",
+          "ms": 11.556899999999587
+        },
+        {
+          "phase": "6 власник: фінансування наряду",
+          "component": "chain-confirm",
+          "op": "fundOrder",
+          "ms": 1.8820999999988999
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-send",
+          "op": "acceptOrder",
+          "ms": 9.796500000000378
+        },
+        {
+          "phase": "7 підрядник: прийняття наряду",
+          "component": "chain-confirm",
+          "op": "acceptOrder",
+          "ms": 1.670299999997951
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "storage",
+          "op": "put (звіт)",
+          "ms": 2.5966000000007625
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-send",
+          "op": "markDone",
+          "ms": 13.69919999999911
+        },
+        {
+          "phase": "7 підрядник: звіт про ремонт",
+          "component": "chain-confirm",
+          "op": "markDone",
+          "ms": 4.019799999998213
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-send",
+          "op": "confirmWork",
+          "ms": 16.377700000000914
+        },
+        {
+          "phase": "8 власник: підтвердження роботи",
+          "component": "chain-confirm",
+          "op": "confirmWork",
+          "ms": 2.271100000001752
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 13.252500000002328
+        },
+        {
+          "phase": "9 підрядник: виведення оплати",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.623199999998178
+        },
+        {
+          "phase": "10 імітатор: відмова двигуна",
+          "component": "simulator",
+          "op": "fail",
+          "ms": 6.509299999997893
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "isFailed",
+          "ms": 19.836899999998423
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "simulator",
+          "op": "engine",
+          "ms": 2.967499999998836
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-read",
+          "op": "failureRecorded",
+          "ms": 27.48269999999684
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-send",
+          "op": "recordFailure",
+          "ms": 136.571899999999
+        },
+        {
+          "phase": "11 оракул: фіксація відмови (гарантійна перевірка)",
+          "component": "chain-confirm",
+          "op": "recordFailure",
+          "ms": 21.71900000000096
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-send",
+          "op": "withdraw",
+          "ms": 11.511199999997189
+        },
+        {
+          "phase": "12 виведення гарантійних коштів",
+          "component": "chain-confirm",
+          "op": "withdraw",
+          "ms": 2.099999999998545
+        }
+      ]
+    }
+  ]
+}

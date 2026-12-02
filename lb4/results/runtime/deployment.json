@@ -1,0 +1,30 @@
+{
+  "network": "localhost",
+  "chainId": 31337,
+  "deployedAt": "2026-12-01T11:52:34.002Z",
+  "admin": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "serviceCost": "1000000000000000",
+  "contracts": {
+    "EquipmentPassport": {
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "txHash": "0xa14c7e0ef073fc57798a654b44864d0d96f65bf5815b0fc8f6c748b257bdb6da",
+      "blockNumber": 1
+    },
+    "MaintenanceOrders": {
+      "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "txHash": "0x222122b5a7477a9d9a77cf58d080b523b9f82621cc9b6b020ab987a87a625a79",
+      "blockNumber": 2
+    },
+    "WarrantyAgreement": {
+      "address": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+      "txHash": "0x4484dece4752e69ae8af33ea71e21dbb0ff59bc8f8f7b843e2333899292dd89d",
+      "blockNumber": 3
+    },
+    "ModelRegistry": {
+      "address": "0x610178dA211FEF7D417bC0e6FeD39F05609AD788",
+      "txHash": "0x8f46fc92185a6eef66414f7058dd9ab7bc16184067a8682eab56ad3856aa40bd",
+      "blockNumber": 11
+    }
+  },
+  "passports": []
+}

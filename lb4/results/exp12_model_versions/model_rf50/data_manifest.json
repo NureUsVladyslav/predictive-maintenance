@@ -1,0 +1,123 @@
+{
+  "dataset": "NASA C-MAPSS, FD001",
+  "raw_files": {
+    "train_FD001.txt": {
+      "sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+      "bytes": 3515356
+    },
+    "test_FD001.txt": {
+      "sha256": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+      "bytes": 2228855
+    },
+    "RUL_FD001.txt": {
+      "sha256": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca",
+      "bytes": 429
+    }
+  },
+  "processed_files": {
+    "train.csv": {
+      "sha256": "d3266aaafa44308e41759d34b7797314b0376d68258fd7e5b2770ea06270687d"
+    },
+    "test.csv": {
+      "sha256": "bc46f939bf81a696a81ef84756500c2bb033d297f59bebf57bb2a2e8cdde4611"
+    },
+    "test_labels.csv": {
+      "sha256": "8130f72da2b81db524164f065650d1fa05e43659b1c96866e8ed244076c50cd7"
+    }
+  },
+  "rows": {
+    "train": 20631,
+    "test": 13096
+  },
+  "engines": {
+    "train": 100,
+    "test": 100
+  },
+  "sensors": [
+    "s2",
+    "s3",
+    "s4",
+    "s7",
+    "s8",
+    "s9",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s17",
+    "s20",
+    "s21"
+  ],
+  "params": {
+    "seed": 42,
+    "rul_cap": 125,
+    "window": 30,
+    "n_folds": 5
+  },
+  "engines_per_fold": {
+    "0": 20,
+    "1": 20,
+    "2": 20,
+    "3": 20,
+    "4": 20
+  },
+  "versions": {
+    "python": "3.14.3",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1"
+  },
+  "train_units_used": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    18,
+    19,
+    22,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    34,
+    38,
+    39,
+    40,
+    41,
+    43,
+    46,
+    47,
+    51,
+    52,
+    53,
+    57,
+    58,
+    60,
+    62,
+    64,
+    69,
+    71,
+    72,
+    77,
+    79,
+    80,
+    81,
+    82,
+    85,
+    87,
+    90,
+    92,
+    93,
+    95,
+    96,
+    98,
+    100
+  ]
+}

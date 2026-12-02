@@ -1,0 +1,87 @@
+
+===== 2026-12-01 12:36:13 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp02_gas_scaling.ts (код 0) =====
+
+S1–S3 (довжина CID) готово
+S4 (ремонти й наряди), повтор 1/5 готово
+S4 (ремонти й наряди), повтор 2/5 готово
+S4 (ремонти й наряди), повтор 3/5 готово
+S4 (ремонти й наряди), повтор 4/5 готово
+S4 (ремонти й наряди), повтор 5/5 готово
+S5 (кількість паспортів), повтор 1/5 готово
+S5 (кількість паспортів), повтор 2/5 готово
+S5 (кількість паспортів), повтор 3/5 готово
+S5 (кількість паспортів), повтор 4/5 готово
+S5 (кількість паспортів), повтор 5/5 готово
+S6 (реєстр моделей) готово
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp02_gas_scaling\inprocess-default/raw.json, серій: 18
+
+
+
+===== 2026-12-01 12:36:50 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp02_gas_scaling.ts --network amsterdam (код 0) =====
+
+S1–S3 (довжина CID) готово
+S4 (ремонти й наряди), повтор 1/5 готово
+S4 (ремонти й наряди), повтор 2/5 готово
+S4 (ремонти й наряди), повтор 3/5 готово
+S4 (ремонти й наряди), повтор 4/5 готово
+S4 (ремонти й наряди), повтор 5/5 готово
+S5 (кількість паспортів), повтор 1/5 готово
+S5 (кількість паспортів), повтор 2/5 готово
+S5 (кількість паспортів), повтор 3/5 готово
+S5 (кількість паспортів), повтор 4/5 готово
+S5 (кількість паспортів), повтор 5/5 готово
+S6 (реєстр моделей) готово
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp02_gas_scaling\inprocess-amsterdam/raw.json, серій: 18
+
+Warning: you have configured the "amsterdam" hardfork, which is experimental and not yet finalized, so its behavior may change or be incomplete. The latest stable hardfork is "osaka". Keep Hardhat up to date to track changes to "amsterdam" and to pick up its stable version once it activates on mainnet.
+
+
+
+===== 2026-12-01 13:54:15 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp02_gas_scaling.ts (код 0) =====
+
+S1–S3 (довжина CID) готово
+S4 (ремонти й наряди), повтор 1/5 готово
+S4 (ремонти й наряди), повтор 2/5 готово
+S4 (ремонти й наряди), повтор 3/5 готово
+S4 (ремонти й наряди), повтор 4/5 готово
+S4 (ремонти й наряди), повтор 5/5 готово
+S5 (кількість паспортів), повтор 1/5 готово
+S5 (кількість паспортів), повтор 2/5 готово
+S5 (кількість паспортів), повтор 3/5 готово
+S5 (кількість паспортів), повтор 4/5 готово
+S5 (кількість паспортів), повтор 5/5 готово
+S6 (реєстр моделей) готово
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp02_gas_scaling\inprocess-default/raw.json, серій: 18
+
+
+
+===== 2026-12-01 13:54:53 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp02_gas_scaling.ts --network amsterdam (код 0) =====
+
+S1–S3 (довжина CID) готово
+S4 (ремонти й наряди), повтор 1/5 готово
+S4 (ремонти й наряди), повтор 2/5 готово
+S4 (ремонти й наряди), повтор 3/5 готово
+S4 (ремонти й наряди), повтор 4/5 готово
+S4 (ремонти й наряди), повтор 5/5 готово
+S5 (кількість паспортів), повтор 1/5 готово
+S5 (кількість паспортів), повтор 2/5 готово
+S5 (кількість паспортів), повтор 3/5 готово
+S5 (кількість паспортів), повтор 4/5 готово
+S5 (кількість паспортів), повтор 5/5 готово
+S6 (реєстр моделей) готово
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp02_gas_scaling\inprocess-amsterdam/raw.json, серій: 18
+
+Warning: you have configured the "amsterdam" hardfork, which is experimental and not yet finalized, so its behavior may change or be incomplete. The latest stable hardfork is "osaka". Keep Hardhat up to date to track changes to "amsterdam" and to pick up its stable version once it activates on mainnet.
+
+
+
+===== 2026-12-01 13:55:02 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp02_gas_scaling.ts --network sepolia (код 1) =====
+
+
+An unexpected error occurred:
+
+Error: exp02 запускається у вбудованій мережі Hardhat (без --network або з --network amsterdam)
+    at <anonymous> (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\exp02_gas_scaling.ts:22:27)
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+

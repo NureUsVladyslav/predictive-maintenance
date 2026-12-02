@@ -1,0 +1,545 @@
+{
+  "meta": {
+    "runs": 10,
+    "levels": [
+      10,
+      50,
+      100,
+      200
+    ],
+    "repeats": 5,
+    "seconds": 3.0,
+    "sqlite": {
+      "journal_mode": "WAL",
+      "synchronous": "FULL"
+    },
+    "collected_at": "2026-12-01T11:22:15+00:00",
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.3",
+    "cpu_count": 8,
+    "node": "v22.20.0",
+    "ram_gb": 5.9,
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "matplotlib": "3.11.2",
+    "fastapi": "0.165.0",
+    "httpx": "0.28.1"
+  },
+  "scenarioRuns": [
+    {
+      "run": 1,
+      "steps": {
+        "mint": 16.103899994050153,
+        "createAgreement": 15.249200005200692,
+        "publishPrediction (без наряду)": 13.000300008570775,
+        "publishPrediction (створює наряд)": 12.691199997789226,
+        "fundOrder": 13.165199998184107,
+        "acceptOrder": 12.463100007153116,
+        "markDone": 13.137899994035251,
+        "confirmWork": 12.004499993054196,
+        "withdraw (підрядник)": 12.794700000085868,
+        "recordFailure": 19.32690000103321,
+        "withdraw (гарантія)": 11.09359999827575
+      },
+      "total_ms": 151.03049999743234,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 2,
+      "steps": {
+        "mint": 12.515099995653145,
+        "createAgreement": 12.17210000322666,
+        "publishPrediction (без наряду)": 11.742500006221235,
+        "publishPrediction (створює наряд)": 11.281200000667013,
+        "fundOrder": 11.34979999915231,
+        "acceptOrder": 11.271199997281656,
+        "markDone": 11.948200000915676,
+        "confirmWork": 11.653900000965223,
+        "withdraw (підрядник)": 11.425699995015748,
+        "recordFailure": 12.42630000342615,
+        "withdraw (гарантія)": 12.01049999508541
+      },
+      "total_ms": 129.79649999761023,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 3,
+      "steps": {
+        "mint": 11.438899993663654,
+        "createAgreement": 11.903599996003322,
+        "publishPrediction (без наряду)": 12.186400010250509,
+        "publishPrediction (створює наряд)": 12.328900003922172,
+        "fundOrder": 11.959099996602163,
+        "acceptOrder": 11.853700008941814,
+        "markDone": 11.339699995005503,
+        "confirmWork": 12.178100005257875,
+        "withdraw (підрядник)": 13.008199995965697,
+        "recordFailure": 12.453799994545989,
+        "withdraw (гарантія)": 11.427099991124123
+      },
+      "total_ms": 132.07749999128282,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 4,
+      "steps": {
+        "mint": 11.482300003990531,
+        "createAgreement": 12.372500001220033,
+        "publishPrediction (без наряду)": 10.94089999969583,
+        "publishPrediction (створює наряд)": 11.984500000835396,
+        "fundOrder": 12.438599995221011,
+        "acceptOrder": 12.029300007270649,
+        "markDone": 10.863699993933551,
+        "confirmWork": 11.547000001883134,
+        "withdraw (підрядник)": 12.150099995778874,
+        "recordFailure": 12.222800010931678,
+        "withdraw (гарантія)": 11.465799994766712
+      },
+      "total_ms": 129.4975000055274,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 5,
+      "steps": {
+        "mint": 11.803799992776476,
+        "createAgreement": 11.621300000115298,
+        "publishPrediction (без наряду)": 12.21590000204742,
+        "publishPrediction (створює наряд)": 13.579899998148903,
+        "fundOrder": 15.887700006715022,
+        "acceptOrder": 12.253400011104532,
+        "markDone": 11.184100003447384,
+        "confirmWork": 13.785099989036098,
+        "withdraw (підрядник)": 14.119900006335229,
+        "recordFailure": 13.87520000571385,
+        "withdraw (гарантія)": 11.556099998415448
+      },
+      "total_ms": 141.88240001385566,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 6,
+      "steps": {
+        "mint": 12.908699995023198,
+        "createAgreement": 11.0623999935342,
+        "publishPrediction (без наряду)": 12.435600001481362,
+        "publishPrediction (створює наряд)": 11.327000000164844,
+        "fundOrder": 10.775699993246235,
+        "acceptOrder": 11.574100004509091,
+        "markDone": 11.295699994661845,
+        "confirmWork": 14.129900009720586,
+        "withdraw (підрядник)": 11.299199992208742,
+        "recordFailure": 12.586900003952906,
+        "withdraw (гарантія)": 11.062999998102896
+      },
+      "total_ms": 130.4581999866059,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 7,
+      "steps": {
+        "mint": 11.878499994054437,
+        "createAgreement": 11.698400005116127,
+        "publishPrediction (без наряду)": 12.527900005807169,
+        "publishPrediction (створює наряд)": 13.41820000379812,
+        "fundOrder": 15.151300001889467,
+        "acceptOrder": 11.358400006429292,
+        "markDone": 11.487199997645803,
+        "confirmWork": 13.091000000713393,
+        "withdraw (підрядник)": 11.438500005169772,
+        "recordFailure": 12.307400000281632,
+        "withdraw (гарантія)": 11.528000002726912
+      },
+      "total_ms": 135.88480002363212,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 8,
+      "steps": {
+        "mint": 11.491099998238496,
+        "createAgreement": 12.557599999126978,
+        "publishPrediction (без наряду)": 11.767399992095307,
+        "publishPrediction (створює наряд)": 11.197699990589172,
+        "fundOrder": 11.453699989942834,
+        "acceptOrder": 11.493500001961365,
+        "markDone": 12.341300011030398,
+        "confirmWork": 13.65149999037385,
+        "withdraw (підрядник)": 10.878900007810444,
+        "recordFailure": 11.20009999431204,
+        "withdraw (гарантія)": 11.784899994381703
+      },
+      "total_ms": 129.8176999698626,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 9,
+      "steps": {
+        "mint": 12.655099999392405,
+        "createAgreement": 11.641899996902794,
+        "publishPrediction (без наряду)": 11.258400001679547,
+        "publishPrediction (створює наряд)": 10.91880000603851,
+        "fundOrder": 11.145199998281896,
+        "acceptOrder": 13.498699991032481,
+        "markDone": 11.62609999300912,
+        "confirmWork": 12.886500000604428,
+        "withdraw (підрядник)": 11.395099994842894,
+        "recordFailure": 13.124199991580099,
+        "withdraw (гарантія)": 10.883599999942817
+      },
+      "total_ms": 131.033599973307,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    },
+    {
+      "run": 10,
+      "steps": {
+        "mint": 11.654900008579716,
+        "createAgreement": 11.193999991519377,
+        "publishPrediction (без наряду)": 11.353099995176308,
+        "publishPrediction (створює наряд)": 11.694300003000535,
+        "fundOrder": 11.470299999928102,
+        "acceptOrder": 11.815899997600354,
+        "markDone": 11.521499996888451,
+        "confirmWork": 13.243600013083778,
+        "withdraw (підрядник)": 10.09650000196416,
+        "recordFailure": 11.624299993854947,
+        "withdraw (гарантія)": 10.508999999728985
+      },
+      "total_ms": 126.17740000132471,
+      "outcome": {
+        "contractor_paid": 300,
+        "warranty_reason": "WithinTolerance",
+        "warranty_paid_to_owner": false,
+        "manufacturer_refund": 1000
+      }
+    }
+  ],
+  "rules": [
+    {
+      "rule": "повторний паспорт відхиляється",
+      "expected": 409,
+      "got": 409,
+      "pass": true
+    },
+    {
+      "rule": "угоду створює лише виробник паспорта",
+      "expected": 409,
+      "got": 409,
+      "pass": true
+    },
+    {
+      "rule": "прогноз приймає лише оракул",
+      "expected": 409,
+      "got": 409,
+      "pass": true
+    },
+    {
+      "rule": "цикл прогнозу не може не зростати",
+      "expected": 409,
+      "got": 409,
+      "pass": true
+    },
+    {
+      "rule": "прогноз 20 (= порогу) створює наряд",
+      "expected": true,
+      "got": true,
+      "pass": true
+    },
+    {
+      "rule": "другий наряд при відкритому не створюється",
+      "expected": null,
+      "got": null,
+      "pass": true
+    },
+    {
+      "rule": "фінансування чужим відхиляється",
+      "expected": 409,
+      "got": 409,
+      "pass": true
+    },
+    {
+      "rule": "відмова раніше за останній прогноз відхиляється",
+      "expected": 409,
+      "got": 409,
+      "pass": true
+    },
+    {
+      "rule": "виведення без балансу відхиляється",
+      "expected": 409,
+      "got": 409,
+      "pass": true
+    },
+    {
+      "rule": "відмова раніше прогнозу на понад допуск → виплата власнику",
+      "expected": "EarlierThanPrediction",
+      "got": "EarlierThanPrediction",
+      "pass": true
+    },
+    {
+      "rule": "відмова в межах допуску → повернення виробнику",
+      "expected": "WithinTolerance",
+      "got": "WithinTolerance",
+      "pass": true
+    },
+    {
+      "rule": "інша версія моделі → виплата власнику",
+      "expected": "ModelMismatch",
+      "got": "ModelMismatch",
+      "pass": true
+    }
+  ],
+  "tamper": {
+    "remaining_before": 15,
+    "remaining_after_admin_edit": 99,
+    "system_detected_change": false,
+    "note": "У відповіді API немає хешу чи підпису, за яким клієнт міг би помітити зміну; у блокчейні запис прогнозу змінити не можна (події незмінні), а вхідні дані звіряються за хешем."
+  },
+  "load": [
+    {
+      "concurrency": 10,
+      "pairs_ok": 180,
+      "errors": 0,
+      "tx_per_s": 109.03594506240744,
+      "p50": 81.85314999718685,
+      "p95": 789.9644849952891,
+      "p99": 1254.4433990016119,
+      "repeat": 1
+    },
+    {
+      "concurrency": 10,
+      "pairs_ok": 189,
+      "errors": 0,
+      "tx_per_s": 119.6175920522073,
+      "p50": 110.21520000940654,
+      "p95": 530.3973999980369,
+      "p99": 846.179552007234,
+      "repeat": 2
+    },
+    {
+      "concurrency": 10,
+      "pairs_ok": 180,
+      "errors": 0,
+      "tx_per_s": 113.31250733373682,
+      "p50": 104.3517499929294,
+      "p95": 560.4168150071927,
+      "p99": 1188.777233005094,
+      "repeat": 3
+    },
+    {
+      "concurrency": 10,
+      "pairs_ok": 188,
+      "errors": 0,
+      "tx_per_s": 121.52259538136491,
+      "p50": 94.42960000160383,
+      "p95": 547.1956799963665,
+      "p99": 1252.9343350051195,
+      "repeat": 4
+    },
+    {
+      "concurrency": 10,
+      "pairs_ok": 174,
+      "errors": 0,
+      "tx_per_s": 100.35194696602443,
+      "p50": 112.79699999431614,
+      "p95": 706.4773599988257,
+      "p99": 975.215134003812,
+      "repeat": 5
+    },
+    {
+      "concurrency": 50,
+      "pairs_ok": 153,
+      "errors": 0,
+      "tx_per_s": 79.38420478968635,
+      "p50": 1014.1217000054894,
+      "p95": 2342.1500399970682,
+      "p99": 3181.639903996247,
+      "repeat": 1
+    },
+    {
+      "concurrency": 50,
+      "pairs_ok": 140,
+      "errors": 0,
+      "tx_per_s": 73.83685851579723,
+      "p50": 1131.0574500021175,
+      "p95": 2340.0328549963883,
+      "p99": 3383.7602990026057,
+      "repeat": 2
+    },
+    {
+      "concurrency": 50,
+      "pairs_ok": 178,
+      "errors": 0,
+      "tx_per_s": 87.45135886635025,
+      "p50": 643.5862500002258,
+      "p95": 2412.5177500056457,
+      "p99": 3307.0832430019773,
+      "repeat": 3
+    },
+    {
+      "concurrency": 50,
+      "pairs_ok": 113,
+      "errors": 0,
+      "tx_per_s": 56.3026199054739,
+      "p50": 1279.7223999950802,
+      "p95": 3712.4560199968982,
+      "p99": 3858.1887440028368,
+      "repeat": 4
+    },
+    {
+      "concurrency": 50,
+      "pairs_ok": 150,
+      "errors": 0,
+      "tx_per_s": 78.1196414806682,
+      "p50": 1010.6778499975917,
+      "p95": 2322.3577500037195,
+      "p99": 3130.764460002537,
+      "repeat": 5
+    },
+    {
+      "concurrency": 100,
+      "pairs_ok": 169,
+      "errors": 0,
+      "tx_per_s": 61.43962791292611,
+      "p50": 2126.9689000037033,
+      "p95": 4244.342399996821,
+      "p99": 5033.092536003096,
+      "repeat": 1
+    },
+    {
+      "concurrency": 100,
+      "pairs_ok": 122,
+      "errors": 0,
+      "tx_per_s": 45.27513850102798,
+      "p50": 3870.920350003871,
+      "p95": 5145.001764992047,
+      "p99": 5255.101420991705,
+      "repeat": 2
+    },
+    {
+      "concurrency": 100,
+      "pairs_ok": 182,
+      "errors": 0,
+      "tx_per_s": 78.53781235340284,
+      "p50": 1949.6064500053762,
+      "p95": 4195.669749999797,
+      "p99": 4452.3580009973375,
+      "repeat": 3
+    },
+    {
+      "concurrency": 100,
+      "pairs_ok": 140,
+      "errors": 0,
+      "tx_per_s": 37.30956316188986,
+      "p50": 3801.3919000004535,
+      "p95": 5893.989134990987,
+      "p99": 7001.860098002207,
+      "repeat": 4
+    },
+    {
+      "concurrency": 100,
+      "pairs_ok": 132,
+      "errors": 0,
+      "tx_per_s": 51.5177168158866,
+      "p50": 3254.7836500016274,
+      "p95": 4719.033225001476,
+      "p99": 4798.786777998757,
+      "repeat": 5
+    },
+    {
+      "concurrency": 200,
+      "pairs_ok": 269,
+      "errors": 0,
+      "tx_per_s": 75.99567649577662,
+      "p50": 4177.229300010367,
+      "p95": 6740.644359993166,
+      "p99": 6857.109848001855,
+      "repeat": 1
+    },
+    {
+      "concurrency": 200,
+      "pairs_ok": 263,
+      "errors": 0,
+      "tx_per_s": 71.34402430311998,
+      "p50": 4239.894699989236,
+      "p95": 7056.01774999959,
+      "p99": 7246.839435992297,
+      "repeat": 2
+    },
+    {
+      "concurrency": 200,
+      "pairs_ok": 256,
+      "errors": 0,
+      "tx_per_s": 72.42628390588837,
+      "p50": 4125.66859999788,
+      "p95": 6550.1300749892835,
+      "p99": 6863.390649988287,
+      "repeat": 3
+    },
+    {
+      "concurrency": 200,
+      "pairs_ok": 262,
+      "errors": 0,
+      "tx_per_s": 61.33041422405555,
+      "p50": 4356.1560999951325,
+      "p95": 7228.144504998635,
+      "p99": 8109.880291999284,
+      "repeat": 4
+    },
+    {
+      "concurrency": 200,
+      "pairs_ok": 250,
+      "errors": 0,
+      "tx_per_s": 68.09438808269071,
+      "p50": 4836.6766500039375,
+      "p95": 6887.521954994736,
+      "p99": 7087.323394998966,
+      "repeat": 5
+    }
+  ]
+}

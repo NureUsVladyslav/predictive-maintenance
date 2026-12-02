@@ -1,0 +1,14 @@
+[
+  {
+    "name": "RF-50",
+    "model": "lb4/results/exp12_model_versions/model_rf50/random_forest_50.joblib",
+    "card": "lb4/results/exp12_model_versions/model_rf50/MODEL_CARD.md",
+    "manifest": "lb4/results/exp12_model_versions/model_rf50/data_manifest.json"
+  },
+  {
+    "name": "RF-100",
+    "model": "ml/artifacts/random_forest.joblib",
+    "card": "ml/MODEL_CARD.md",
+    "manifest": "ml/artifacts/data_manifest.json"
+  }
+]

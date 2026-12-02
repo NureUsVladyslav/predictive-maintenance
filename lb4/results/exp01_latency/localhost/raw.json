@@ -1,0 +1,2062 @@
+{
+  "meta": {
+    "network": "localhost",
+    "chainId": 31337,
+    "client": "HardhatNetwork/3.21.2/@nomicfoundation/edr/0.3.8",
+    "blockGasLimit": 60000000,
+    "startedAt": "2026-12-01T11:52:42.719Z",
+    "nOps": 50,
+    "runs": 10,
+    "pauseMsBetweenTx": 0,
+    "contracts": {
+      "EquipmentPassport": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "MaintenanceOrders": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "WarrantyAgreement": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+      "ModelRegistry": "0x610178dA211FEF7D417bC0e6FeD39F05609AD788"
+    }
+  },
+  "opsPublishPrediction": [
+    {
+      "step": "publishPrediction #1",
+      "method": "publishPrediction",
+      "submitMs": 14.119700000000194,
+      "confirmMs": 2.0918000000001484,
+      "totalMs": 16.211500000000342,
+      "gasUsed": "108624",
+      "txHash": "0x3ea806fb876b9927147cc477064d4e28638296213fca95e20a0e826267fc84f8",
+      "blockNumber": 15,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #2",
+      "method": "publishPrediction",
+      "submitMs": 13.235800000000381,
+      "confirmMs": 2.293399999999565,
+      "totalMs": 15.529199999999946,
+      "gasUsed": "54667",
+      "txHash": "0xa17b4247ec174540a43eeec4c0efd496fcec248e24750ea70d2d9db2eb16938f",
+      "blockNumber": 16,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #3",
+      "method": "publishPrediction",
+      "submitMs": 16.134000000000015,
+      "confirmMs": 2.6950999999999112,
+      "totalMs": 18.829099999999926,
+      "gasUsed": "54667",
+      "txHash": "0x41ffbedd08c0bf7e832ca273dd05b4ace8f24e5614c0fd2c941047e3f2263680",
+      "blockNumber": 17,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #4",
+      "method": "publishPrediction",
+      "submitMs": 11.742099999999482,
+      "confirmMs": 2.911300000000665,
+      "totalMs": 14.653400000000147,
+      "gasUsed": "54667",
+      "txHash": "0x4aa9d87539c4678ae75690b3af38981642d80da4e765aaeacf4aeb1ba85b2302",
+      "blockNumber": 18,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #5",
+      "method": "publishPrediction",
+      "submitMs": 14.07720000000063,
+      "confirmMs": 2.6229999999995925,
+      "totalMs": 16.700200000000223,
+      "gasUsed": "54667",
+      "txHash": "0x926f63362188865f23045dd82f9925a454dc27023ba2a79ebb649c48c2d1e9ec",
+      "blockNumber": 19,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #6",
+      "method": "publishPrediction",
+      "submitMs": 14.337899999999536,
+      "confirmMs": 2.290899999999965,
+      "totalMs": 16.6287999999995,
+      "gasUsed": "54655",
+      "txHash": "0xe0203ff7217981dee23aa4e96cc0dd7a9e8d5feafdbe434b1c3813384e8fab83",
+      "blockNumber": 20,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #7",
+      "method": "publishPrediction",
+      "submitMs": 14.495100000000093,
+      "confirmMs": 2.8580000000001746,
+      "totalMs": 17.353100000000268,
+      "gasUsed": "54655",
+      "txHash": "0x51cc32d452460ac046ae9d345eda3cc078250b50457c2e8ff743698b95f0d798",
+      "blockNumber": 21,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #8",
+      "method": "publishPrediction",
+      "submitMs": 13.50590000000011,
+      "confirmMs": 2.6468999999997322,
+      "totalMs": 16.152799999999843,
+      "gasUsed": "54667",
+      "txHash": "0xfa51bcbae74da7f81b89eea01af2fb38331c0988104ded369fd56deaa259056b",
+      "blockNumber": 22,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #9",
+      "method": "publishPrediction",
+      "submitMs": 15.369300000000294,
+      "confirmMs": 2.731300000000374,
+      "totalMs": 18.100600000000668,
+      "gasUsed": "54667",
+      "txHash": "0xcc3a48177dd32e42b9adad4ed64c8feeabea35de62de028b4206bbd82940901b",
+      "blockNumber": 23,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #10",
+      "method": "publishPrediction",
+      "submitMs": 13.233799999999974,
+      "confirmMs": 2.134100000000217,
+      "totalMs": 15.36790000000019,
+      "gasUsed": "54667",
+      "txHash": "0xa0a35e2e1122dfb857bcdbffab026f7ce905a33d71a36cd502d32e5a7aaa357b",
+      "blockNumber": 24,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #11",
+      "method": "publishPrediction",
+      "submitMs": 13.824299999999312,
+      "confirmMs": 2.735500000000684,
+      "totalMs": 16.559799999999996,
+      "gasUsed": "54667",
+      "txHash": "0xb221152d84c81ec21fc5699d5ed396efea9f403062e19bc1b4ad5d9c9660cec7",
+      "blockNumber": 25,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #12",
+      "method": "publishPrediction",
+      "submitMs": 12.850999999999658,
+      "confirmMs": 2.2309000000004744,
+      "totalMs": 15.081900000000132,
+      "gasUsed": "54667",
+      "txHash": "0xbcedbe6dffa543910bd212b115ad4b08b66138df9838bc758ed75e753a9f68fc",
+      "blockNumber": 26,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #13",
+      "method": "publishPrediction",
+      "submitMs": 12.099599999999555,
+      "confirmMs": 1.8158999999996013,
+      "totalMs": 13.915499999999156,
+      "gasUsed": "54667",
+      "txHash": "0x593dfe864e099cdbc5bcc197ae1c58182708c0b458a6fd155af2798930d4b79c",
+      "blockNumber": 27,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #14",
+      "method": "publishPrediction",
+      "submitMs": 13.697400000000016,
+      "confirmMs": 3.513600000000224,
+      "totalMs": 17.21100000000024,
+      "gasUsed": "54667",
+      "txHash": "0x17b00fddd9a1b45548ec025a09c9487427085e43c59251c232a49b21398f37cb",
+      "blockNumber": 28,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #15",
+      "method": "publishPrediction",
+      "submitMs": 11.914799999999559,
+      "confirmMs": 2.0604000000002998,
+      "totalMs": 13.975199999999859,
+      "gasUsed": "54667",
+      "txHash": "0x0aaf4017ddcaa51e786ae77b36913b47c55c76f8db33c9fb6c8e4cae43629850",
+      "blockNumber": 29,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #16",
+      "method": "publishPrediction",
+      "submitMs": 13.024599999999737,
+      "confirmMs": 1.9238000000004831,
+      "totalMs": 14.94840000000022,
+      "gasUsed": "54655",
+      "txHash": "0x1d2f0beded1c4aa42d9cfa460efce4b3361495417638b85d0cc88a5dfa286623",
+      "blockNumber": 30,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #17",
+      "method": "publishPrediction",
+      "submitMs": 11.07719999999972,
+      "confirmMs": 2.19170000000031,
+      "totalMs": 13.26890000000003,
+      "gasUsed": "54667",
+      "txHash": "0x3a2a707eb54469eaf3676795c3231505e8448b14d60b14da0b1d394aabdabf6c",
+      "blockNumber": 31,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #18",
+      "method": "publishPrediction",
+      "submitMs": 14.0003999999999,
+      "confirmMs": 2.669499999999971,
+      "totalMs": 16.66989999999987,
+      "gasUsed": "54655",
+      "txHash": "0x0ac49ac49a72af5e9935b4740bcf4e066f53697ec8dba5cbf58ddfefa5666800",
+      "blockNumber": 32,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #19",
+      "method": "publishPrediction",
+      "submitMs": 12.511800000000221,
+      "confirmMs": 2.7659999999996217,
+      "totalMs": 15.277799999999843,
+      "gasUsed": "54667",
+      "txHash": "0x7437642e2d413c336fe57654163f2c98dcd2263edce7c8127fd9dc9c76beaddb",
+      "blockNumber": 33,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #20",
+      "method": "publishPrediction",
+      "submitMs": 10.430599999999686,
+      "confirmMs": 2.376800000000003,
+      "totalMs": 12.807399999999689,
+      "gasUsed": "54667",
+      "txHash": "0x2cc1472182e19f7e07a73499b159a2c290d6db511ea890949fe080c398f87805",
+      "blockNumber": 34,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #21",
+      "method": "publishPrediction",
+      "submitMs": 11.668700000000172,
+      "confirmMs": 1.866899999999987,
+      "totalMs": 13.535600000000159,
+      "gasUsed": "54667",
+      "txHash": "0x48b8bcec039c5e0b45a51a7097269b3f6a445287bfb66470db9d7917a7f21f74",
+      "blockNumber": 35,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #22",
+      "method": "publishPrediction",
+      "submitMs": 12.498199999999997,
+      "confirmMs": 2.2983000000003813,
+      "totalMs": 14.796500000000378,
+      "gasUsed": "54667",
+      "txHash": "0x8efb63784f238749e2a2ee5263317f12007f06b05cf65b0cc333ec03a037bd7a",
+      "blockNumber": 36,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #23",
+      "method": "publishPrediction",
+      "submitMs": 27.193899999999303,
+      "confirmMs": 2.005500000000211,
+      "totalMs": 29.199399999999514,
+      "gasUsed": "54667",
+      "txHash": "0x29e9c8730e2455a7c16b043f6e1f54560d4d5b62c43cf9746ec58a12ea1a07de",
+      "blockNumber": 37,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #24",
+      "method": "publishPrediction",
+      "submitMs": 12.278000000000247,
+      "confirmMs": 3.3128999999998996,
+      "totalMs": 15.590900000000147,
+      "gasUsed": "54667",
+      "txHash": "0x136b1e30cacbacf48dadc095e05bf6c97519d9085e2e7e0bbb5f39f6fcff6291",
+      "blockNumber": 38,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #25",
+      "method": "publishPrediction",
+      "submitMs": 12.817199999999502,
+      "confirmMs": 1.7250000000003638,
+      "totalMs": 14.542199999999866,
+      "gasUsed": "54667",
+      "txHash": "0x493589673d481c4df62bd1b9922347a91706a82e7c6d9c81b684deb1424343cf",
+      "blockNumber": 39,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #26",
+      "method": "publishPrediction",
+      "submitMs": 10.778199999999742,
+      "confirmMs": 2.5244000000002416,
+      "totalMs": 13.302599999999984,
+      "gasUsed": "54655",
+      "txHash": "0x5da78f99b10bf4591c8483ec64571fc8e0faeedd145867d1bf17964826bcbdc8",
+      "blockNumber": 40,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #27",
+      "method": "publishPrediction",
+      "submitMs": 11.603399999999965,
+      "confirmMs": 2.48070000000007,
+      "totalMs": 14.084100000000035,
+      "gasUsed": "54667",
+      "txHash": "0x78f4689e76108f63985caa5603c6513c5354a2f4391ef23c9c469aee99b36e4b",
+      "blockNumber": 41,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #28",
+      "method": "publishPrediction",
+      "submitMs": 10.54280000000017,
+      "confirmMs": 2.2932999999993626,
+      "totalMs": 12.836099999999533,
+      "gasUsed": "54667",
+      "txHash": "0xff36f8a94373545780f34d3450cfb41c8dbe7f9a297ea8a764ff56e932a9ebbd",
+      "blockNumber": 42,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #29",
+      "method": "publishPrediction",
+      "submitMs": 11.027599999999438,
+      "confirmMs": 1.7915000000002692,
+      "totalMs": 12.819099999999708,
+      "gasUsed": "54667",
+      "txHash": "0x9c34571c8f6d1f0dbafcf66a305d47e5366c5e2af11d8195a4956183d7052f39",
+      "blockNumber": 43,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #30",
+      "method": "publishPrediction",
+      "submitMs": 10.31880000000001,
+      "confirmMs": 2.127599999999802,
+      "totalMs": 12.446399999999812,
+      "gasUsed": "54667",
+      "txHash": "0x1bda82bf9540836daf784196a308c5197db8b4237fdff9651ee32a03e5eba4ba",
+      "blockNumber": 44,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #31",
+      "method": "publishPrediction",
+      "submitMs": 11.557399999999689,
+      "confirmMs": 1.8065000000005966,
+      "totalMs": 13.363900000000285,
+      "gasUsed": "54655",
+      "txHash": "0xb0239a710cbc4d3b72854c774bc97df45d66eaab3841e7a549c4991d1c97c349",
+      "blockNumber": 45,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #32",
+      "method": "publishPrediction",
+      "submitMs": 10.610100000000784,
+      "confirmMs": 1.6902999999992971,
+      "totalMs": 12.300400000000081,
+      "gasUsed": "54667",
+      "txHash": "0x6a070c1dbbb729c5359316ad6940ce30f236c6877dfd4890be7f6a658546f428",
+      "blockNumber": 46,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #33",
+      "method": "publishPrediction",
+      "submitMs": 12.072000000000116,
+      "confirmMs": 2.67240000000038,
+      "totalMs": 14.744400000000496,
+      "gasUsed": "54667",
+      "txHash": "0x090a164eb8461c88c584c20918ec56d14c33c9fa0e9bbeb310d7d13501dfefb9",
+      "blockNumber": 47,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #34",
+      "method": "publishPrediction",
+      "submitMs": 11.030899999999747,
+      "confirmMs": 2.333099999999831,
+      "totalMs": 13.363999999999578,
+      "gasUsed": "54667",
+      "txHash": "0x51c141e372f31ff1875f6fb0f10bf49de50a33ff8ba5931c3008e7293538e698",
+      "blockNumber": 48,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #35",
+      "method": "publishPrediction",
+      "submitMs": 10.745100000000093,
+      "confirmMs": 2.275499999999738,
+      "totalMs": 13.020599999999831,
+      "gasUsed": "54667",
+      "txHash": "0xcb1ddb95cf2b73311dbf036eaf37f43fe08cd5b01d300857ec66d88663c69e34",
+      "blockNumber": 49,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #36",
+      "method": "publishPrediction",
+      "submitMs": 11.902000000000044,
+      "confirmMs": 2.2773999999999432,
+      "totalMs": 14.179399999999987,
+      "gasUsed": "54667",
+      "txHash": "0x7b215a00b1e3e9399fec6b99f4c61afcd0c746566d53c8efab60d58bf5324021",
+      "blockNumber": 50,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #37",
+      "method": "publishPrediction",
+      "submitMs": 11.980899999999565,
+      "confirmMs": 2.285200000000259,
+      "totalMs": 14.266099999999824,
+      "gasUsed": "54667",
+      "txHash": "0x9c7ac139d036c5c235c4e6c1b74d424f6f7892fb30a7859595d43d3977447a47",
+      "blockNumber": 51,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #38",
+      "method": "publishPrediction",
+      "submitMs": 11.066100000000006,
+      "confirmMs": 1.8894000000000233,
+      "totalMs": 12.955500000000029,
+      "gasUsed": "54667",
+      "txHash": "0xa01c123de9d38b1d58a1edc1bcbc5f20d8afe547021fd5995cf67368575550a6",
+      "blockNumber": 52,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #39",
+      "method": "publishPrediction",
+      "submitMs": 12.613500000000386,
+      "confirmMs": 1.8558000000002721,
+      "totalMs": 14.469300000000658,
+      "gasUsed": "54667",
+      "txHash": "0x1b13c3f9fd8be18cd6ede1fd6f48af44095303f19e385da95a86a68dc6a59821",
+      "blockNumber": 53,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #40",
+      "method": "publishPrediction",
+      "submitMs": 11.57129999999961,
+      "confirmMs": 1.7569000000003143,
+      "totalMs": 13.328199999999924,
+      "gasUsed": "54655",
+      "txHash": "0x3b8ba91dda09ff5f5962768621b5676003881f36482efc1d5ae75a405f000a02",
+      "blockNumber": 54,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #41",
+      "method": "publishPrediction",
+      "submitMs": 10.309400000000096,
+      "confirmMs": 1.8079000000007,
+      "totalMs": 12.117300000000796,
+      "gasUsed": "54667",
+      "txHash": "0xb8eb3cf8dcebb7e81de42c71fdfff0277bf5908c00c8710349576801d10e04a0",
+      "blockNumber": 55,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #42",
+      "method": "publishPrediction",
+      "submitMs": 10.979899999999361,
+      "confirmMs": 1.76720000000023,
+      "totalMs": 12.747099999999591,
+      "gasUsed": "54667",
+      "txHash": "0xef4c3c06a8413cb7b60bcf8f14db0a98c06a3fc3123efa471b1c9124bb94c2f7",
+      "blockNumber": 56,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #43",
+      "method": "publishPrediction",
+      "submitMs": 10.615700000000288,
+      "confirmMs": 1.7043000000003303,
+      "totalMs": 12.320000000000618,
+      "gasUsed": "54655",
+      "txHash": "0x3c5463fb70b4129e8bbb2c81fc74aad3e6e044557ee31f213fdb2928633716df",
+      "blockNumber": 57,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #44",
+      "method": "publishPrediction",
+      "submitMs": 9.853399999999965,
+      "confirmMs": 1.6450000000004366,
+      "totalMs": 11.498400000000402,
+      "gasUsed": "54667",
+      "txHash": "0xe4cb766b667fc8d55ee9ea0fe0493747b3fa5fdf71db9a3ce96eabb831b2011c",
+      "blockNumber": 58,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #45",
+      "method": "publishPrediction",
+      "submitMs": 10.1242000000002,
+      "confirmMs": 1.7466000000003987,
+      "totalMs": 11.8708000000006,
+      "gasUsed": "54643",
+      "txHash": "0x3dfc30cda1e080d1420fa0771c7cd1072c74cd05450238a1ec4cad8c1140d6c0",
+      "blockNumber": 59,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #46",
+      "method": "publishPrediction",
+      "submitMs": 11.363299999999981,
+      "confirmMs": 1.9041000000006534,
+      "totalMs": 13.267400000000634,
+      "gasUsed": "54667",
+      "txHash": "0x3d394a337699d369f36400600ba0a6351d4cdc5131d3a92bd0f65b6fd963d0b7",
+      "blockNumber": 60,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #47",
+      "method": "publishPrediction",
+      "submitMs": 10.855000000000473,
+      "confirmMs": 1.8004999999993743,
+      "totalMs": 12.655499999999847,
+      "gasUsed": "54655",
+      "txHash": "0xee65a0e52f1c86a62f2670265fdb1e453723c78016372bc8207ca45e8572befb",
+      "blockNumber": 61,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #48",
+      "method": "publishPrediction",
+      "submitMs": 12.314500000000407,
+      "confirmMs": 3.0208999999995285,
+      "totalMs": 15.335399999999936,
+      "gasUsed": "54655",
+      "txHash": "0xdfc6528c682f15f11ad53f9dfc30ddff52317f995d333999dbf6912c3b871cbf",
+      "blockNumber": 62,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #49",
+      "method": "publishPrediction",
+      "submitMs": 11.431499999999687,
+      "confirmMs": 1.7843999999995503,
+      "totalMs": 13.215899999999237,
+      "gasUsed": "54667",
+      "txHash": "0x9bb5a6ef694c35b2b99de3c8378eb1dbac736c4d92e888cf1d163943e362d1a6",
+      "blockNumber": 63,
+      "blockIntervalSec": 1
+    },
+    {
+      "step": "publishPrediction #50",
+      "method": "publishPrediction",
+      "submitMs": 10.274800000000141,
+      "confirmMs": 1.6945999999998094,
+      "totalMs": 11.96939999999995,
+      "gasUsed": "54667",
+      "txHash": "0x0c8c71a1d4613f953be930016e5f35b3f67e2d2966687197b6beb6d1b9e15ca7",
+      "blockNumber": 64,
+      "blockIntervalSec": 1
+    }
+  ],
+  "scenarioRuns": [
+    {
+      "run": 1,
+      "wallMs": 281.3897999999999,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 10.351700000000164,
+          "confirmMs": 1.9549999999999272,
+          "totalMs": 12.306700000000092,
+          "gasUsed": "173337",
+          "txHash": "0x063a438b8aa146957d771bc6004ba380ec77903deceaeb49bd7c98ea764d0060",
+          "blockNumber": 65,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 11.000199999999495,
+          "confirmMs": 1.8993000000000393,
+          "totalMs": 12.899499999999534,
+          "gasUsed": "40247",
+          "txHash": "0x154b68e82da3b838fad2e3e1aa13d0717a36351492e049266dc4e2f9f20540ed",
+          "blockNumber": 66,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 14.11160000000018,
+          "confirmMs": 1.856999999999971,
+          "totalMs": 15.968600000000151,
+          "gasUsed": "106474",
+          "txHash": "0x99f9d5b2d76bee22c1bb053e3c99ec905b6fcb50eb680169d09ff78a63471f69",
+          "blockNumber": 67,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 10.514199999999619,
+          "confirmMs": 1.917699999999968,
+          "totalMs": 12.431899999999587,
+          "gasUsed": "108624",
+          "txHash": "0x00b15ac0173f81a5769e044be3c18c49d141bb0b40e1f2941e60d0c45b572f42",
+          "blockNumber": 68,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 10.727900000000773,
+          "confirmMs": 1.7610999999997148,
+          "totalMs": 12.489000000000487,
+          "gasUsed": "54667",
+          "txHash": "0x6d37d1246411266f39df87a729d721b3883e9441d2b25628db9f53ac2995bac5",
+          "blockNumber": 69,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 11.477299999999559,
+          "confirmMs": 1.8170000000000073,
+          "totalMs": 13.294299999999566,
+          "gasUsed": "132433",
+          "txHash": "0x7e07dd143be6a2a0233433b72f4b2d4e16a40b8a97bd8451c99ceb577609fa8a",
+          "blockNumber": 70,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 9.676099999999678,
+          "confirmMs": 1.914600000000064,
+          "totalMs": 11.590699999999742,
+          "gasUsed": "39015",
+          "txHash": "0xd6feb84684903e76add5665c8e0f5143f974d79a4eca49cced13e5bf6c0eaf75",
+          "blockNumber": 71,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 10.463700000000244,
+          "confirmMs": 1.9916999999995824,
+          "totalMs": 12.455399999999827,
+          "gasUsed": "38148",
+          "txHash": "0x02ccee3f78e1a3d6c7311697a952cbc0ea992f5369b52417a3b79c4cc8de6739",
+          "blockNumber": 72,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 14.305000000000291,
+          "confirmMs": 2.1388999999999214,
+          "totalMs": 16.443900000000212,
+          "gasUsed": "59289",
+          "txHash": "0x4a784e92597a4e31db7545b85a69e3432c406dad3ef85403280cea4ead172a7f",
+          "blockNumber": 73,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 13.82470000000012,
+          "confirmMs": 2.1024999999999636,
+          "totalMs": 15.927200000000084,
+          "gasUsed": "160715",
+          "txHash": "0xf015c65d679c23bbfeb0c54d2908caa539703ed9925b0845c78b641f1c12a22c",
+          "blockNumber": 74,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 10.953500000000531,
+          "confirmMs": 2.3636999999998807,
+          "totalMs": 13.317200000000412,
+          "gasUsed": "32434",
+          "txHash": "0x84d622e6c4ca17645879f094dd87624917071fec0fd3e15d1d63930559dcfdbd",
+          "blockNumber": 75,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 14.32340000000022,
+          "confirmMs": 2.0411000000003696,
+          "totalMs": 16.36450000000059,
+          "gasUsed": "156927",
+          "txHash": "0xbc1bff170f085096a1650fe4b27ab7ddf2914782a7b1185e016ffef6a4262f88",
+          "blockNumber": 76,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 12.194600000000719,
+          "confirmMs": 1.9261999999998807,
+          "totalMs": 14.1208000000006,
+          "gasUsed": "32411",
+          "txHash": "0x57f86826b43f64fad2ba38e838b3bc13789d1494ecb9107e9542bd882ac9be8b",
+          "blockNumber": 77,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "wallMs": 260.14879999999994,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 10.330200000000332,
+          "confirmMs": 1.7849999999998545,
+          "totalMs": 12.115200000000186,
+          "gasUsed": "173325",
+          "txHash": "0xabfba84be927202334623faeffb90916fb8b29ac9f96ba7b5bb242ba36948cbd",
+          "blockNumber": 78,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 11.18619999999919,
+          "confirmMs": 1.9223000000001775,
+          "totalMs": 13.108499999999367,
+          "gasUsed": "40247",
+          "txHash": "0xeab07de9cca33bcacb9d7c44fc08f2a6b7c5668c09b63867fea3bb00dff72ddd",
+          "blockNumber": 79,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 11.368599999999788,
+          "confirmMs": 1.7993999999998778,
+          "totalMs": 13.167999999999665,
+          "gasUsed": "106474",
+          "txHash": "0xff9470a42ececdf02d2052ac738d5d7f24e66ce5a9523695220f144fa7ab5c0a",
+          "blockNumber": 80,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 12.433799999999792,
+          "confirmMs": 2.177099999999882,
+          "totalMs": 14.610899999999674,
+          "gasUsed": "108624",
+          "txHash": "0xd6fe66f994f3d5b93d5a388b663b2833f04fd6876d70f708ef69d5a26a395a05",
+          "blockNumber": 81,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 12.506499999999505,
+          "confirmMs": 2.095900000000256,
+          "totalMs": 14.602399999999761,
+          "gasUsed": "54667",
+          "txHash": "0xbe4bd23c7929811741a58ae7c78e017aae95d382444cc48305479d64a0d9b2e0",
+          "blockNumber": 82,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 11.067699999999604,
+          "confirmMs": 2.1556000000000495,
+          "totalMs": 13.223299999999654,
+          "gasUsed": "132433",
+          "txHash": "0x615c79b27d9da5515fa4c540af628844478f123e631e105bafb4ec793a3c7662",
+          "blockNumber": 83,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 9.145300000000134,
+          "confirmMs": 1.6439999999993233,
+          "totalMs": 10.789299999999457,
+          "gasUsed": "39015",
+          "txHash": "0x2c52b104b04305d23d1cd0bb359c0e143423b655025e24889840fb0a39dfd772",
+          "blockNumber": 84,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 8.306000000000495,
+          "confirmMs": 1.6125999999994747,
+          "totalMs": 9.91859999999997,
+          "gasUsed": "38148",
+          "txHash": "0x88cbb7e3f41b629fd1f5fde45a164ac3d89b4d917d04f15513ba5b937ac86805",
+          "blockNumber": 85,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 11.105999999999767,
+          "confirmMs": 1.6294000000007145,
+          "totalMs": 12.735400000000482,
+          "gasUsed": "59289",
+          "txHash": "0xaa2dbddd761f7205de9f95b9d20129f94a41e8a57fffe2aefb8b8198319d0008",
+          "blockNumber": 86,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 11.507400000000416,
+          "confirmMs": 1.9143000000003667,
+          "totalMs": 13.421700000000783,
+          "gasUsed": "160715",
+          "txHash": "0xef7d1f0ad276079abcd7c8121a232a7d0c2e934c8cc86ada96b75affe8e48c55",
+          "blockNumber": 87,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 9.917000000000371,
+          "confirmMs": 1.8023999999995794,
+          "totalMs": 11.71939999999995,
+          "gasUsed": "32434",
+          "txHash": "0xb0d0d78277ecea6da19922817870e0693e33f747d81b1c8fa778b64150426e42",
+          "blockNumber": 88,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 13.213699999999335,
+          "confirmMs": 1.7334000000000742,
+          "totalMs": 14.94709999999941,
+          "gasUsed": "156927",
+          "txHash": "0xbeb2720c6812ae0de8ea277455b24e72f65db78b409f28dfc507cf104b89fc14",
+          "blockNumber": 89,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 10.521499999999833,
+          "confirmMs": 1.9033000000008542,
+          "totalMs": 12.424800000000687,
+          "gasUsed": "32411",
+          "txHash": "0xb1717fbd2d9207a63fe472163286f352cf3998fb061428d8aa3165fe6135933f",
+          "blockNumber": 90,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "wallMs": 265.46479999999974,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 10.942600000000311,
+          "confirmMs": 1.748199999999997,
+          "totalMs": 12.690800000000309,
+          "gasUsed": "173337",
+          "txHash": "0xfe8b75679238cea77e299209d0506d04a31144c1954350be0d30ba3069392ebe",
+          "blockNumber": 91,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 10.94630000000052,
+          "confirmMs": 1.7101999999995314,
+          "totalMs": 12.656500000000051,
+          "gasUsed": "40247",
+          "txHash": "0xf578ea579486bf0526954161ace18c450191f5a8506ed006f4c5519997c5fac1",
+          "blockNumber": 92,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 12.89599999999973,
+          "confirmMs": 2.0974000000005617,
+          "totalMs": 14.993400000000292,
+          "gasUsed": "106474",
+          "txHash": "0xb1c5d6cfb59e684a2b493386c5a9e7eb81a1d8ce445de8974fa050edab91438f",
+          "blockNumber": 93,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 12.28020000000015,
+          "confirmMs": 1.7748000000001412,
+          "totalMs": 14.055000000000291,
+          "gasUsed": "108624",
+          "txHash": "0x9fbf1205cd6fa795e75b2634ef8dd16047d971eef61f456e0f22c887cd94c21d",
+          "blockNumber": 94,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 15.85150000000067,
+          "confirmMs": 2.5140000000001237,
+          "totalMs": 18.365500000000793,
+          "gasUsed": "54667",
+          "txHash": "0x61eb8015ca4251028855e5c33416ac48de47c01d2c26d8e06bbf41fd47386d8d",
+          "blockNumber": 95,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 10.894099999999526,
+          "confirmMs": 1.6333000000004176,
+          "totalMs": 12.527399999999943,
+          "gasUsed": "132433",
+          "txHash": "0xa4f786f47611236e6b03f355c33cbe6a3dafbef0d37c47e1be950eec8899001c",
+          "blockNumber": 96,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 9.515599999999722,
+          "confirmMs": 1.6653999999998632,
+          "totalMs": 11.180999999999585,
+          "gasUsed": "39015",
+          "txHash": "0xdc03341fbe0adcf05e789112c12040dce20fc008adca6ee12d4fc59413039b2a",
+          "blockNumber": 97,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 10.946899999999914,
+          "confirmMs": 2.105800000000272,
+          "totalMs": 13.052700000000186,
+          "gasUsed": "38148",
+          "txHash": "0x84940c111b8a6b6a2d8a9debbdf8f3973aa9889e07124a8824750dcf2fce8da3",
+          "blockNumber": 98,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 10.13839999999982,
+          "confirmMs": 1.7076999999999316,
+          "totalMs": 11.846099999999751,
+          "gasUsed": "59289",
+          "txHash": "0x80237e7529a8928d5062b5edc35b9a3bf4e2742056d9d3d913e1c521dc8b4bab",
+          "blockNumber": 99,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 11.588700000000244,
+          "confirmMs": 1.7380000000002838,
+          "totalMs": 13.326700000000528,
+          "gasUsed": "160715",
+          "txHash": "0xa9f8bbd4a4c41cf59302ce70de0e887d808fc2d9e46d18ffb444bb20b2b377d1",
+          "blockNumber": 100,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 10.506900000000314,
+          "confirmMs": 2.019499999999425,
+          "totalMs": 12.52639999999974,
+          "gasUsed": "32434",
+          "txHash": "0x038aead7cb6ff05d32727a4a3dd6ef8ecc89b535ad7a3e1efa90027a87ac50c4",
+          "blockNumber": 101,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 14.073699999999917,
+          "confirmMs": 1.9206999999996697,
+          "totalMs": 15.994399999999587,
+          "gasUsed": "156927",
+          "txHash": "0x22d9f73cdd84fdcdbccd9645d47b69fdfc91665f07935efa0d5365fff6f21264",
+          "blockNumber": 102,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 10.627300000000105,
+          "confirmMs": 1.6408999999994194,
+          "totalMs": 12.268199999999524,
+          "gasUsed": "32411",
+          "txHash": "0x514d1ce3916238e96dd81b1634a1aedd3defd4651ec49c03d499415144880693",
+          "blockNumber": 103,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "wallMs": 258.4323999999997,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 10.627700000000004,
+          "confirmMs": 2.085700000000543,
+          "totalMs": 12.713400000000547,
+          "gasUsed": "173325",
+          "txHash": "0x80c513a779841e0fa89a4b871074539f626b3972c11e2653ab9417c33ac1f9ad",
+          "blockNumber": 104,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 12.96599999999944,
+          "confirmMs": 1.874300000000403,
+          "totalMs": 14.840299999999843,
+          "gasUsed": "40247",
+          "txHash": "0xfd4bcdfe013ab0451e6b2e8aa2c14f8b99dd8dcff3494ad09645291eba9ab74d",
+          "blockNumber": 105,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 9.727700000000368,
+          "confirmMs": 1.7000999999991109,
+          "totalMs": 11.427799999999479,
+          "gasUsed": "106474",
+          "txHash": "0x28b9eb661b9460f0b61148f80b06ea905c9e3f31135f4d638e65d365ecc3bbc9",
+          "blockNumber": 106,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 12.471800000000258,
+          "confirmMs": 2.242699999999786,
+          "totalMs": 14.714500000000044,
+          "gasUsed": "108624",
+          "txHash": "0xfa550e6a8833976d4a5536f3a9aac1ddc2cb05b672def82a8cb78b8cbdfe13ba",
+          "blockNumber": 107,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 12.6858000000002,
+          "confirmMs": 2.4039999999995416,
+          "totalMs": 15.089799999999741,
+          "gasUsed": "54667",
+          "txHash": "0x58c1f898ee4900babf190609ad10f6fb336b3241515f9029f8ff78a90bebbc7d",
+          "blockNumber": 108,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 10.508100000000013,
+          "confirmMs": 1.9610999999995329,
+          "totalMs": 12.469199999999546,
+          "gasUsed": "132433",
+          "txHash": "0xb7bdf3c5043eab907f6700847ca4fc01b4d60c4afe17cbf4d25de0e7064eb42c",
+          "blockNumber": 109,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 10.607299999999668,
+          "confirmMs": 1.5606000000007043,
+          "totalMs": 12.167900000000373,
+          "gasUsed": "39015",
+          "txHash": "0x8d8e2171a0e0b47f95fe9a7b2527c5d1dc29d5defe0ac6a6653142a2e150ce01",
+          "blockNumber": 110,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 10.713799999999537,
+          "confirmMs": 1.7845000000006621,
+          "totalMs": 12.4983000000002,
+          "gasUsed": "38148",
+          "txHash": "0xce594b8719410e9cabbb4df5f79824676f378a66f883a3656179bdb2b0e74032",
+          "blockNumber": 111,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 12.705399999999827,
+          "confirmMs": 1.7224000000005617,
+          "totalMs": 14.427800000000389,
+          "gasUsed": "59277",
+          "txHash": "0x8617caac05af9c6870fca295a0e791cd190b585f915322d8c07fe7e5714c0643",
+          "blockNumber": 112,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 12.056399999999485,
+          "confirmMs": 2.9528000000000247,
+          "totalMs": 15.00919999999951,
+          "gasUsed": "160715",
+          "txHash": "0x84dcc289370b33b2895b6db1c2b2c8a817a714da423b097eb6789be7a16eee0e",
+          "blockNumber": 113,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 9.240799999999581,
+          "confirmMs": 1.76720000000023,
+          "totalMs": 11.00799999999981,
+          "gasUsed": "32434",
+          "txHash": "0x50c1aec31e0a449adec749d229b39c0995c8aca6be5a499db45548dc762dbcb3",
+          "blockNumber": 114,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 13.771200000000135,
+          "confirmMs": 1.9369000000006054,
+          "totalMs": 15.70810000000074,
+          "gasUsed": "156927",
+          "txHash": "0x45a2ea8c26b80121b4e3dfdca2ba1b24989e2abd909097974f5dc709e9edc723",
+          "blockNumber": 115,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 9.708599999999933,
+          "confirmMs": 1.6177999999999884,
+          "totalMs": 11.326399999999921,
+          "gasUsed": "32411",
+          "txHash": "0x05bd5498f88f938e5347eeb0fc7b2825caa67435eb8c2060bc6964b292701048",
+          "blockNumber": 116,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "wallMs": 276.0645999999997,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 10.348500000000058,
+          "confirmMs": 1.729500000000371,
+          "totalMs": 12.07800000000043,
+          "gasUsed": "173337",
+          "txHash": "0x3ae2561da0771255b945dac9ad4f37ca10e2e84b01179d3d2529af6c2e0f1234",
+          "blockNumber": 117,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 10.16820000000007,
+          "confirmMs": 1.6143000000001848,
+          "totalMs": 11.782500000000255,
+          "gasUsed": "40247",
+          "txHash": "0x23664f725cf7b3d9534de8c13cf2b87a4a004b76f3c1c5019221c4194a9bd6e4",
+          "blockNumber": 118,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 10.938799999999901,
+          "confirmMs": 1.8653999999996813,
+          "totalMs": 12.804199999999582,
+          "gasUsed": "106474",
+          "txHash": "0x617f8e610c6c7aba21ab12d685a53156e720e80cafe616441207995f344f51a9",
+          "blockNumber": 119,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 16.218399999999747,
+          "confirmMs": 1.9700000000002547,
+          "totalMs": 18.1884,
+          "gasUsed": "108624",
+          "txHash": "0xed49aed9b73ba97a50254502c25d7dff335f8969e51c5904af901157f4418e3d",
+          "blockNumber": 120,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 14.13969999999972,
+          "confirmMs": 2.125500000000102,
+          "totalMs": 16.265199999999822,
+          "gasUsed": "54667",
+          "txHash": "0x8a1a142a09008d9c23de10db7d044dcd512e565d8fec5d04adf7797893afff65",
+          "blockNumber": 121,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 10.619499999999789,
+          "confirmMs": 2.3746000000001004,
+          "totalMs": 12.99409999999989,
+          "gasUsed": "132433",
+          "txHash": "0xe1f79221474f645e9d8babaa1aea28deb17ff50a811a214869ee330f149c55f5",
+          "blockNumber": 122,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 10.542199999999866,
+          "confirmMs": 1.6046999999998661,
+          "totalMs": 12.146899999999732,
+          "gasUsed": "39015",
+          "txHash": "0x4ce9a997d2647ec99502b321db799b86cb3207da694727c73492fe98fdfca6fe",
+          "blockNumber": 123,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 10.13629999999921,
+          "confirmMs": 1.7851000000000568,
+          "totalMs": 11.921399999999267,
+          "gasUsed": "38148",
+          "txHash": "0xe549f018387520f1766e0de04d14a040c016f8a2dc9d61bd15424b54a2b7e257",
+          "blockNumber": 124,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 9.258299999999508,
+          "confirmMs": 1.6017000000001644,
+          "totalMs": 10.859999999999673,
+          "gasUsed": "59289",
+          "txHash": "0x63ef1b626aa3683ff9beebd509653f40edf580692095968c95da35db4d89ad9f",
+          "blockNumber": 125,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 11.935199999999895,
+          "confirmMs": 1.7645000000002256,
+          "totalMs": 13.69970000000012,
+          "gasUsed": "160715",
+          "txHash": "0xeccd7da9a2a3d8684a0a26fedda264d03bb98a557be8e19a7c5129b990771111",
+          "blockNumber": 126,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 9.179599999999482,
+          "confirmMs": 1.9621999999999389,
+          "totalMs": 11.14179999999942,
+          "gasUsed": "32434",
+          "txHash": "0xaed34a8808345d4a163ad6b0c39a95764812ec635e4e23db09c66dff411de6f4",
+          "blockNumber": 127,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 13.300699999999779,
+          "confirmMs": 2.035700000000361,
+          "totalMs": 15.33640000000014,
+          "gasUsed": "156927",
+          "txHash": "0xf9622777b2ee9c0c96229cb5da38c542e1bbce297484fcf802f360a51f08ef41",
+          "blockNumber": 128,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 9.601399999999558,
+          "confirmMs": 2.588600000000042,
+          "totalMs": 12.1899999999996,
+          "gasUsed": "32411",
+          "txHash": "0xf113a6b8cc71741c2fc741297c94951ae8b193af1ced2cd000a64f765b618391",
+          "blockNumber": 129,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 6,
+      "wallMs": 280.28740000000016,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 17.184699999999793,
+          "confirmMs": 2.8888999999999214,
+          "totalMs": 20.073599999999715,
+          "gasUsed": "173325",
+          "txHash": "0x57fe9ad08fc8e7a21fd8903d96f023474520c16509c5a834b81a95e0d24cf95c",
+          "blockNumber": 130,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 19.992299999999886,
+          "confirmMs": 3.5156999999999243,
+          "totalMs": 23.50799999999981,
+          "gasUsed": "40247",
+          "txHash": "0xc91e7a0a13c23bd793f686d539163dcef5872a7a3fe4aa4af99eb2f00f0907ab",
+          "blockNumber": 131,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 16.833599999999933,
+          "confirmMs": 2.3291000000008353,
+          "totalMs": 19.16270000000077,
+          "gasUsed": "106474",
+          "txHash": "0x835fb92d553eee1e198c6db9836481e4c2efb2bf6ad1f2b20e95433bd8e1f077",
+          "blockNumber": 132,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 10.300199999999677,
+          "confirmMs": 1.6802000000006956,
+          "totalMs": 11.980400000000373,
+          "gasUsed": "108624",
+          "txHash": "0xa3fb426adaa5f221fd34a1eedc53524ae0a83ac1ef02620aa255609b39e248bd",
+          "blockNumber": 133,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 11.708799999998519,
+          "confirmMs": 1.7517000000007101,
+          "totalMs": 13.460499999999229,
+          "gasUsed": "54667",
+          "txHash": "0x76b5eddeb5d48489114404d2ad343c138c796f3a168e2650bfceee3e84029c49",
+          "blockNumber": 134,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 11.353100000000268,
+          "confirmMs": 1.802800000001298,
+          "totalMs": 13.155900000001566,
+          "gasUsed": "132421",
+          "txHash": "0x2005f3631fd7d6f3420f284afb60276d1f446634c680e3978f5350a1b1c638fe",
+          "blockNumber": 135,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 9.690999999998894,
+          "confirmMs": 1.6511000000009517,
+          "totalMs": 11.342099999999846,
+          "gasUsed": "39015",
+          "txHash": "0xaf9d5f2c07493e2a188ede8642f1e23e3f99bef7febefb0de5d8e28a43996f54",
+          "blockNumber": 136,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 8.82760000000053,
+          "confirmMs": 1.6957000000002154,
+          "totalMs": 10.523300000000745,
+          "gasUsed": "38148",
+          "txHash": "0x3e20c45e3749fd900d6487dac3f55adbe540e0133f19e6e847f0d681a27a7c9d",
+          "blockNumber": 137,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 9.152799999999843,
+          "confirmMs": 1.6702000000004773,
+          "totalMs": 10.82300000000032,
+          "gasUsed": "59289",
+          "txHash": "0xe31b9a3086c7da1301261cbc94b089b2f2b803537ccc98568f21710d660149df",
+          "blockNumber": 138,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 11.504699999999502,
+          "confirmMs": 2.0367000000005646,
+          "totalMs": 13.541400000000067,
+          "gasUsed": "160715",
+          "txHash": "0x76d5830aaf8017dadf4c914990563e534733485600412286a9e234046d5c7554",
+          "blockNumber": 139,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 9.168999999999869,
+          "confirmMs": 1.795799999999872,
+          "totalMs": 10.964799999999741,
+          "gasUsed": "32434",
+          "txHash": "0x8d32fa327393617ccf2e467c38609a19899a488ebf8c0e93c6d5b2f62536c07b",
+          "blockNumber": 140,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 17.288399999999456,
+          "confirmMs": 1.80370000000039,
+          "totalMs": 19.092099999999846,
+          "gasUsed": "156927",
+          "txHash": "0xc8321e337754e0f7788fcd36741bca5dba2f0cb6e45d6b224c5165ea26273024",
+          "blockNumber": 141,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 10.938099999999395,
+          "confirmMs": 1.8706999999994878,
+          "totalMs": 12.808799999998882,
+          "gasUsed": "32411",
+          "txHash": "0xa2780e1855da2db1fe855371585bfee627770fb5f94b7a634f4024b38b67df6e",
+          "blockNumber": 142,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 7,
+      "wallMs": 254.35410000000047,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 10.873599999998987,
+          "confirmMs": 1.7686000000012427,
+          "totalMs": 12.64220000000023,
+          "gasUsed": "173337",
+          "txHash": "0x4f75019be8d935d0cb7f63a3013a3977e0fd7e6ff3f5f2817fd7cbf35328c661",
+          "blockNumber": 143,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 10.214999999998327,
+          "confirmMs": 1.8130000000001019,
+          "totalMs": 12.027999999998428,
+          "gasUsed": "40247",
+          "txHash": "0x2cbf97d5bfa01c8f8005b9805ee08c823acd8eb9a1e1a26f31252889444dcfb7",
+          "blockNumber": 144,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 11.27310000000034,
+          "confirmMs": 1.9147999999986496,
+          "totalMs": 13.18789999999899,
+          "gasUsed": "106474",
+          "txHash": "0x039b4f2ca670e192f34901cc75825a9baeec8d35f7627c123c109abbc6afa35b",
+          "blockNumber": 145,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 12.23070000000007,
+          "confirmMs": 2.0621999999984837,
+          "totalMs": 14.292899999998554,
+          "gasUsed": "108624",
+          "txHash": "0xe57cb06c6ebea61328148b6ae5c2b8fc611438f0dfc97c332582c6df36d2553b",
+          "blockNumber": 146,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 12.247599999998783,
+          "confirmMs": 2.311700000000201,
+          "totalMs": 14.559299999998984,
+          "gasUsed": "54667",
+          "txHash": "0x26dea9fb4d7f8b1abeb05342655270839bee02cfe2514ce0b2ae0bc58669b404",
+          "blockNumber": 147,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 9.871900000000096,
+          "confirmMs": 1.7132999999994354,
+          "totalMs": 11.585199999999531,
+          "gasUsed": "132433",
+          "txHash": "0xfee003a109de4802a85fa94ba0418cb6dcf246d437c69b510bd2c56820bc4de6",
+          "blockNumber": 148,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 9.124300000001313,
+          "confirmMs": 1.822199999998702,
+          "totalMs": 10.946500000000015,
+          "gasUsed": "39015",
+          "txHash": "0x20d380783f8822832bf7c5c1b7beec854eae52fa3e1de2686d50d61d8b1f7dcf",
+          "blockNumber": 149,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 10.753200000001016,
+          "confirmMs": 1.8029000000005908,
+          "totalMs": 12.556100000001607,
+          "gasUsed": "38148",
+          "txHash": "0x2514d4d4f7d55e39f00b0c016236bb26cd23f77f777e9f1316d8853e23bbc3d9",
+          "blockNumber": 150,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 10.229699999999866,
+          "confirmMs": 1.7929999999996653,
+          "totalMs": 12.022699999999531,
+          "gasUsed": "59289",
+          "txHash": "0x25a9cf5217fd417267ea90b114f916e660a7c545eaee80a2ea31c4fe92d073b1",
+          "blockNumber": 151,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 12.59809999999925,
+          "confirmMs": 1.6758000000008906,
+          "totalMs": 14.27390000000014,
+          "gasUsed": "160715",
+          "txHash": "0xef81d406eb3bd7d77fcf06058a6335f9528956236b9e8f957de2b049a9651a04",
+          "blockNumber": 152,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 9.613499999999476,
+          "confirmMs": 1.63340000000062,
+          "totalMs": 11.246900000000096,
+          "gasUsed": "32434",
+          "txHash": "0x7382c9ba84a9b96f89e1424e6f3519875b3d3e63b0bc49b69f2bab83af454250",
+          "blockNumber": 153,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 13.601200000000972,
+          "confirmMs": 1.7816000000002532,
+          "totalMs": 15.382800000001225,
+          "gasUsed": "156927",
+          "txHash": "0x2d80507fcb36f683200668a76a05d2cc28a0d31c36480de3b7b4bd5f6aca3647",
+          "blockNumber": 154,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 9.585499999999229,
+          "confirmMs": 1.7664999999997235,
+          "totalMs": 11.351999999998952,
+          "gasUsed": "32411",
+          "txHash": "0x86ed7dc9a4c52ad4d796c85608e1dfb892e2ecff1a2692debe6dfd90f215607a",
+          "blockNumber": 155,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 8,
+      "wallMs": 256.5715999999993,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 11.204899999998815,
+          "confirmMs": 1.7182000000011612,
+          "totalMs": 12.923099999999977,
+          "gasUsed": "173325",
+          "txHash": "0xab370b285b5021a84b675acc7d2ae89d658b50e5373d25e5242460259b17a7e8",
+          "blockNumber": 156,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 11.792699999999968,
+          "confirmMs": 2.916800000000876,
+          "totalMs": 14.709500000000844,
+          "gasUsed": "40247",
+          "txHash": "0x0b17d2d3fb6662ba2edc8fc9fe810bbe9570b0716bcf5feb988f9f5853e39599",
+          "blockNumber": 157,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 9.683000000000902,
+          "confirmMs": 1.7026000000005297,
+          "totalMs": 11.385600000001432,
+          "gasUsed": "106474",
+          "txHash": "0x45c81c8138574c756e11b7969f8c5c76e13d8b4a70329bcee0172ee8005ba87b",
+          "blockNumber": 158,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 9.918700000000172,
+          "confirmMs": 1.548399999999674,
+          "totalMs": 11.467099999999846,
+          "gasUsed": "108624",
+          "txHash": "0x3c707c18950443dfa99a47837f9f8edc437a1880ff6b5bf8f90abe0c8007810c",
+          "blockNumber": 159,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 11.293999999999869,
+          "confirmMs": 1.6854000000002998,
+          "totalMs": 12.979400000000169,
+          "gasUsed": "54667",
+          "txHash": "0x896398c70d64e88393312cc3b152d0a913f2517442e2dcd570ecd5d74df55f22",
+          "blockNumber": 160,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 11.382400000000416,
+          "confirmMs": 1.8405999999995402,
+          "totalMs": 13.222999999999956,
+          "gasUsed": "132433",
+          "txHash": "0x9ae3870bba91d437e312d2dda282019205875b4396967450d5f47ee8ec260bcc",
+          "blockNumber": 161,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 9.662599999999657,
+          "confirmMs": 1.5462999999999738,
+          "totalMs": 11.20889999999963,
+          "gasUsed": "39015",
+          "txHash": "0xfe7611490c4d19f098384d5c2d92aecb048c757dd18e84ecf4fe0b94fd48dc6b",
+          "blockNumber": 162,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 9.46060000000034,
+          "confirmMs": 1.6598999999987427,
+          "totalMs": 11.120499999999083,
+          "gasUsed": "38148",
+          "txHash": "0x80de02d91ab853bb8943dbe23e28bf0c63a66f4910194717a817906cca2e6cee",
+          "blockNumber": 163,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 12.240100000000893,
+          "confirmMs": 2.4156999999995605,
+          "totalMs": 14.655800000000454,
+          "gasUsed": "59289",
+          "txHash": "0x838723720d2df3f7c64c7d976cd7207598aa3157ac1af9422eecae47885e9823",
+          "blockNumber": 164,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 12.88090000000011,
+          "confirmMs": 1.9323000000003958,
+          "totalMs": 14.813200000000506,
+          "gasUsed": "160715",
+          "txHash": "0xe613569fa9d9381a2fddf7e30080496e907e5b4e9509acc7aa09ddc899dc9044",
+          "blockNumber": 165,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 9.17449999999917,
+          "confirmMs": 1.7232999999996537,
+          "totalMs": 10.897799999998824,
+          "gasUsed": "32434",
+          "txHash": "0x138e76a44e17511e6a9f831dc7e2b46435f05c475735d626d744779c92643d0e",
+          "blockNumber": 166,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 15.578100000000632,
+          "confirmMs": 1.997799999999188,
+          "totalMs": 17.57589999999982,
+          "gasUsed": "156927",
+          "txHash": "0x935c01e501fdd266db56f46694bb742e0c7bfde48ea169b944678ee66ba51578",
+          "blockNumber": 167,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 10.015199999999822,
+          "confirmMs": 2.065100000001621,
+          "totalMs": 12.080300000001444,
+          "gasUsed": "32411",
+          "txHash": "0x744d63cdb4c59c276c2914adfd8383f9d70b3d86ddc3197179d4ff4c18d43434",
+          "blockNumber": 168,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 9,
+      "wallMs": 297.97209999999905,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 10.761900000001333,
+          "confirmMs": 2.0715999999993073,
+          "totalMs": 12.83350000000064,
+          "gasUsed": "173337",
+          "txHash": "0xff59ac205776aaf608fcab1336b3835add657f304a914a078a929d3af0b4b9a8",
+          "blockNumber": 169,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 12.049299999998766,
+          "confirmMs": 2.207400000001144,
+          "totalMs": 14.25669999999991,
+          "gasUsed": "40247",
+          "txHash": "0x1e0385405c4135c3c32d94cd903b1c292893f4e2a0f4faf988d01b4916a74f67",
+          "blockNumber": 170,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 10.76509999999871,
+          "confirmMs": 1.616600000001199,
+          "totalMs": 12.38169999999991,
+          "gasUsed": "106474",
+          "txHash": "0xa4ff72c9062cc8e9f653e5d7a0ea1988288559b19a395cf961953259245f7c83",
+          "blockNumber": 171,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 12.539300000000367,
+          "confirmMs": 1.6007000000008702,
+          "totalMs": 14.140000000001237,
+          "gasUsed": "108624",
+          "txHash": "0xa04d01bf19f91dac123e5db157b3a21f4256aa2181ada564e8d856bd1d79e210",
+          "blockNumber": 172,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 11.056300000000192,
+          "confirmMs": 1.676099999998769,
+          "totalMs": 12.732399999998961,
+          "gasUsed": "54667",
+          "txHash": "0xabe40e33a78424d2d0e8e848b678135d95a18e833a1f874690a42f1b51f38fd2",
+          "blockNumber": 173,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 10.740499999999884,
+          "confirmMs": 2.130199999999604,
+          "totalMs": 12.870699999999488,
+          "gasUsed": "132433",
+          "txHash": "0xaaf853e5960d1ef5c1cae8d0f887350ecbe3882e9363658815f2bcb9a31fe883",
+          "blockNumber": 174,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 10.408799999999246,
+          "confirmMs": 1.5987999999997555,
+          "totalMs": 12.007599999999002,
+          "gasUsed": "39015",
+          "txHash": "0xaca1e24a32a0d28666a97242225305aa40ae7d531614307460c9cea49758eb45",
+          "blockNumber": 175,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 14.653000000000247,
+          "confirmMs": 2.91820000000007,
+          "totalMs": 17.571200000000317,
+          "gasUsed": "38148",
+          "txHash": "0xc830173a45bf4374a64321e722ea55cce5f3e090ba7e7e1c5f31055cf0b52dff",
+          "blockNumber": 176,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 17.130099999998492,
+          "confirmMs": 2.165899999999965,
+          "totalMs": 19.295999999998457,
+          "gasUsed": "59289",
+          "txHash": "0x26e24c5acae211ed64ec9e43bccd24ce19d29210b7410bacfd16a4e87ec06390",
+          "blockNumber": 177,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 12.776099999999133,
+          "confirmMs": 2.0023000000001048,
+          "totalMs": 14.778399999999237,
+          "gasUsed": "160715",
+          "txHash": "0x978f809cc9e3492862da3512d4476b23e87662f573568787a3061e3d9c89aeed",
+          "blockNumber": 178,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 10.890399999998408,
+          "confirmMs": 2.702400000000125,
+          "totalMs": 13.592799999998533,
+          "gasUsed": "32434",
+          "txHash": "0xf328bad76bd1339736a633f3e81f93d36757b5f14e9b7886b274b1d0296cd606",
+          "blockNumber": 179,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 18.55030000000079,
+          "confirmMs": 2.4204999999983556,
+          "totalMs": 20.970799999999144,
+          "gasUsed": "156927",
+          "txHash": "0x8d8b288fcedcb51143381ede827fd4febe64c4a616e9c0f9daae0bc45d76bcab",
+          "blockNumber": 180,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 13.368200000000797,
+          "confirmMs": 2.2317000000002736,
+          "totalMs": 15.599900000001071,
+          "gasUsed": "32411",
+          "txHash": "0x668269368cb0492a21f0df7bd1e5304f75fe48b32f6f9aa141d1503d8ecd5b1c",
+          "blockNumber": 181,
+          "blockIntervalSec": 1
+        }
+      ]
+    },
+    {
+      "run": 10,
+      "wallMs": 296.8088000000007,
+      "steps": [
+        {
+          "step": "Виробник випускає паспорт",
+          "method": "mintPassport",
+          "submitMs": 10.970099999998638,
+          "confirmMs": 2.52560000000085,
+          "totalMs": 13.495699999999488,
+          "gasUsed": "173337",
+          "txHash": "0x48952a51360e53e4c3596614d27fd92f9eab7efdca272cc1741c3facd19a84d5",
+          "blockNumber": 182,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник передає паспорт власнику",
+          "method": "transferFrom",
+          "submitMs": 10.942400000001726,
+          "confirmMs": 1.958199999999124,
+          "totalMs": 12.90060000000085,
+          "gasUsed": "40247",
+          "txHash": "0xe8bf849f82972eee823d531e6c0bba1cdb17591b497fa130b96c723701cfce27",
+          "blockNumber": 183,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Виробник створює гарантійну угоду",
+          "method": "createAgreement",
+          "submitMs": 11.401100000000952,
+          "confirmMs": 1.9516999999996187,
+          "totalMs": 13.35280000000057,
+          "gasUsed": "106474",
+          "txHash": "0x81fe473aac7e180498a87d35adfff3e56076bf1358e9aa4c1ede7328859578b4",
+          "blockNumber": 184,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 50 (залишок 70)",
+          "method": "publishPrediction",
+          "submitMs": 11.62119999999959,
+          "confirmMs": 1.9240000000008877,
+          "totalMs": 13.545200000000477,
+          "gasUsed": "108624",
+          "txHash": "0xf00dd758a98b58fec4c57914d9bdc267dda90f212e7f3c4a6b334edf06cef363",
+          "blockNumber": 185,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 100 (залишок 35)",
+          "method": "publishPrediction",
+          "submitMs": 12.154399999999441,
+          "confirmMs": 1.7610999999997148,
+          "totalMs": 13.915499999999156,
+          "gasUsed": "54667",
+          "txHash": "0x1e4b3f1d011746f3fd6b8fb4a364f76e087352151ebb5b4be0e9d7cdbc263a2b",
+          "blockNumber": 186,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: прогноз на циклі 130 (залишок 18)",
+          "method": "publishPrediction",
+          "submitMs": 12.387300000000323,
+          "confirmMs": 2.1797999999998865,
+          "totalMs": 14.56710000000021,
+          "gasUsed": "132421",
+          "txHash": "0x2016630a9df1be401d437d5e7c50c051e8abf3c2986b889af471a4756f402e5b",
+          "blockNumber": 187,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник фінансує наряд",
+          "method": "fundOrder",
+          "submitMs": 12.30370000000039,
+          "confirmMs": 2.23279999999977,
+          "totalMs": 14.53650000000016,
+          "gasUsed": "39015",
+          "txHash": "0x926fa16e1af15fc8f50f8cf3096bd2f5af70fcbba209db4952490c601c19ee96",
+          "blockNumber": 188,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник приймає наряд",
+          "method": "acceptOrder",
+          "submitMs": 13.033199999999852,
+          "confirmMs": 2.010999999998603,
+          "totalMs": 15.044199999998455,
+          "gasUsed": "38148",
+          "txHash": "0xaf21b6756ac4f8a7d79babd9cd9b1158f99e6de1265ed98c7bf756f74d663640",
+          "blockNumber": 189,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник здає роботу",
+          "method": "markDone",
+          "submitMs": 12.686499999999796,
+          "confirmMs": 2.164999999999054,
+          "totalMs": 14.85149999999885,
+          "gasUsed": "59289",
+          "txHash": "0xf8749f80568922f851fb750c2f95ac9480ff0850c3fde401dca6a8835c479689",
+          "blockNumber": 190,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник підтверджує роботу",
+          "method": "confirmWork",
+          "submitMs": 14.930000000000291,
+          "confirmMs": 2.4202000000004773,
+          "totalMs": 17.35020000000077,
+          "gasUsed": "160715",
+          "txHash": "0x15d2a48e6b633e6bae102dd2db3beddc93ff9075949a9f3b66778da0ec3dca5b",
+          "blockNumber": 191,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Підрядник виводить оплату",
+          "method": "withdraw",
+          "submitMs": 11.293899999998757,
+          "confirmMs": 2.6154999999998836,
+          "totalMs": 13.90939999999864,
+          "gasUsed": "32434",
+          "txHash": "0x20f7a0955beb6f7f82722609d74764192a88c1c647d84ee5649b24cd75625def",
+          "blockNumber": 192,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Оракул: відмова агрегата на циклі 135",
+          "method": "recordFailure",
+          "submitMs": 18.349500000000262,
+          "confirmMs": 2.488499999999476,
+          "totalMs": 20.837999999999738,
+          "gasUsed": "156927",
+          "txHash": "0xa340bffa539fabf9aac44ad477689f2c15dab1e0b423efef36f1fd342117b9ca",
+          "blockNumber": 193,
+          "blockIntervalSec": 1
+        },
+        {
+          "step": "Власник виводить гарантійну виплату",
+          "method": "withdraw",
+          "submitMs": 11.823700000000827,
+          "confirmMs": 2.4578999999994267,
+          "totalMs": 14.281600000000253,
+          "gasUsed": "32411",
+          "txHash": "0x1f0a1d4cbe9e1c5d0335bfedf91bfade6b9c3dc9082b871eab1a36b36357a258",
+          "blockNumber": 194,
+          "blockIntervalSec": 1
+        }
+      ]
+    }
+  ]
+}

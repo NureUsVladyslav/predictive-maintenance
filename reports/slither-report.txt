@@ -1,5 +1,9 @@
 Slither: висновки лише по власних контрактах (contracts/); залежності OpenZeppelin і тестовий контракт contracts/mocks/ не показано.
-Усього висновків у власних контрактах: 13; у всіх файлах (разом із OpenZeppelin): 88.
+Усього висновків у власних контрактах: 15; у всіх файлах (разом із OpenZeppelin): 90.
+
+[Medium / High] incorrect-equality  (contracts/ModelRegistry.sol)
+    ModelRegistry.isActive(bytes32) (contracts/ModelRegistry.sol#105-107) uses a dangerous strict equality:
+    	- _models[modelVersion].status == ModelStatus.Active (contracts/ModelRegistry.sol#106)
 
 [Medium / Medium] unused-return  (contracts/MaintenanceOrders.sol)
     MaintenanceOrders.publishPrediction(uint256,uint32,uint32,bytes32,bytes32,string) (contracts/MaintenanceOrders.sol#169-195) ignores return value by passport.ownerOf(tokenId) (contracts/MaintenanceOrders.sol#177)
@@ -27,6 +31,11 @@ Slither: висновки лише по власних контрактах (con
     	Dangerous comparisons:
     	- _orders[orderId].state < OrderState.Closed (contracts/MaintenanceOrders.sol#462)
 
+[Low / Medium] timestamp  (contracts/ModelRegistry.sol)
+    ModelRegistry.isActive(bytes32) (contracts/ModelRegistry.sol#105-107) uses timestamp for comparisons
+    	Dangerous comparisons:
+    	- _models[modelVersion].status == ModelStatus.Active (contracts/ModelRegistry.sol#106)
+
 [Low / Medium] timestamp  (contracts/MaintenanceOrders.sol)
     MaintenanceOrders.publishPrediction(uint256,uint32,uint32,bytes32,bytes32,string) (contracts/MaintenanceOrders.sol#169-195) uses timestamp for comparisons
     	Dangerous comparisons:
@@ -51,11 +60,12 @@ Slither: висновки лише по власних контрактах (con
 [Informational / High] missing-inheritance  (contracts/MaintenanceOrders.sol, contracts/interfaces/IMaintenanceOrders.sol)
     MaintenanceOrders (contracts/MaintenanceOrders.sol#14-489) should inherit from IMaintenanceOrders (contracts/interfaces/IMaintenanceOrders.sol#6-27)
 
-[Informational / High] pragma  (contracts/EquipmentPassport.sol, contracts/MaintenanceOrders.sol, contracts/WarrantyAgreement.sol, contracts/interfaces/IEquipmentPassport.sol, contracts/interfaces/IMaintenanceOrders.sol)
+[Informational / High] pragma  (contracts/EquipmentPassport.sol, contracts/MaintenanceOrders.sol, contracts/ModelRegistry.sol, contracts/WarrantyAgreement.sol, contracts/interfaces/IEquipmentPassport.sol, contracts/interfaces/IMaintenanceOrders.sol)
     7 different versions of Solidity are used:
     	- Version constraint 0.8.38 is used by:
     		-0.8.38 (contracts/EquipmentPassport.sol#2)
     		-0.8.38 (contracts/MaintenanceOrders.sol#2)
+    		-0.8.38 (contracts/ModelRegistry.sol#2)
     		-0.8.38 (contracts/WarrantyAgreement.sol#2)
     		-0.8.38 (contracts/interfaces/IEquipmentPassport.sol#2)
     		-0.8.38 (contracts/interfaces/IMaintenanceOrders.sol#2)
@@ -88,4 +98,4 @@ Slither: висновки лише по власних контрактах (con
     	- Version constraint >=0.4.16 is used by:
     		->=0.4.16 (npm/@openzeppelin/contracts@5.6.1/utils/introspection/IERC165.sol#4)
 
-Підсумок за рівнем: Medium: 2, Low: 6, Informational: 5
+Підсумок за рівнем: Medium: 3, Low: 7, Informational: 5

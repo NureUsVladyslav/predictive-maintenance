@@ -1,0 +1,28 @@
+
+===== 2026-12-01 12:56:08 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp04_e2e_breakdown.ts --network localhost (код 0) =====
+
+Прогін 1/8: двигун 20, 3.48 с; оракул: published/published/failure_recorded
+Прогін 2/8: двигун 31, 2.13 с; оракул: published/published/failure_recorded
+Прогін 3/8: двигун 34, 1.84 с; оракул: published/published/failure_recorded
+Прогін 4/8: двигун 35, 1.31 с; оракул: published/published/failure_recorded
+Прогін 5/8: двигун 42, 1.28 с; оракул: published/published/failure_recorded
+Прогін 6/8: двигун 68, 1.29 с; оракул: published/published/failure_recorded
+Прогін 7/8: двигун 76, 1.26 с; оракул: published/published/failure_recorded
+Прогін 8/8: двигун 81, 1.24 с; оракул: published/published/failure_recorded
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp04_e2e_breakdown/raw.json
+
+
+
+===== 2026-12-01 13:48:20 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp04_e2e_breakdown.ts --network localhost (код 0) =====
+
+Прогін 1/8: двигун 20, 1.84 с; оракул: published/published/failure_recorded
+Прогін 2/8: двигун 31, 1.48 с; оракул: published/published/failure_recorded
+Прогін 3/8: двигун 34, 1.52 с; оракул: published/published/failure_recorded
+Прогін 4/8: двигун 35, 1.40 с; оракул: published/published/failure_recorded
+Прогін 5/8: двигун 42, 1.44 с; оракул: published/published/failure_recorded
+Прогін 6/8: двигун 68, 1.35 с; оракул: published/published/failure_recorded
+Прогін 7/8: двигун 76, 1.50 с; оракул: published/published/failure_recorded
+Прогін 8/8: двигун 81, 1.54 с; оракул: published/published/failure_recorded
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp04_e2e_breakdown/raw.json
+
+

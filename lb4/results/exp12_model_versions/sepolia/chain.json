@@ -1,0 +1,42 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "registry": "0x4969606090B24D73597fEb958226D5F9FDdb3fc7",
+  "collectedAt": "2026-12-01T17:28:12.142Z",
+  "allVersions": [
+    "0x8f40e12d354c7d6254c9e5c430da556c89abc8eff59b824bf8e6f1a0f879a45c",
+    "0x2c6bc39cc98bb9479c19de72335b097e842464060f661f07f362233c197404f9"
+  ],
+  "versions": [
+    {
+      "name": "RF-50",
+      "modelVersion": "0x2c6bc39cc98bb9479c19de72335b097e842464060f661f07f362233c197404f9",
+      "status": "Active",
+      "registeredAt": "2026-12-01T17:28:00.000Z",
+      "registrar": "0xA1B3DF43FA77b396a1eb266C33513602D02591DB",
+      "cardHashOnChain": "0x4b6f6e1d62bca041efc720dec6e181f35a523289241f6b8ad121fb0438e9ab14",
+      "cardHashLocal": "0x4b6f6e1d62bca041efc720dec6e181f35a523289241f6b8ad121fb0438e9ab14",
+      "dataHashOnChain": "0x0d69111cd6563a022b2361a5898ed1721ff8f10dc004f10c37bc614346dcc3d6",
+      "dataHashLocal": "0x0d69111cd6563a022b2361a5898ed1721ff8f10dc004f10c37bc614346dcc3d6",
+      "registeredInThisRun": true,
+      "registration": {
+        "txHash": "0xf5bdbff9fd3d374e7d0db56bd6aa281e47f632f34f381850247acdb094060676",
+        "blockNumber": 12251616,
+        "gasUsed": 483456
+      }
+    },
+    {
+      "name": "RF-100",
+      "modelVersion": "0x8f40e12d354c7d6254c9e5c430da556c89abc8eff59b824bf8e6f1a0f879a45c",
+      "status": "Active",
+      "registeredAt": "2026-11-26T12:54:36.000Z",
+      "registrar": "0xA1B3DF43FA77b396a1eb266C33513602D02591DB",
+      "cardHashOnChain": "0x31cd0f8d4dc36ae0f0b35c3da9a051e9b58ae34e9fc344ead4e99e0d2f7aa08b",
+      "cardHashLocal": "0x31cd0f8d4dc36ae0f0b35c3da9a051e9b58ae34e9fc344ead4e99e0d2f7aa08b",
+      "dataHashOnChain": "0x7f2a2f905e007b718aa5e05192c2595dad98ce7abc01d26b1aa8685d4e4bf3e5",
+      "dataHashLocal": "0x7f2a2f905e007b718aa5e05192c2595dad98ce7abc01d26b1aa8685d4e4bf3e5",
+      "registeredInThisRun": false,
+      "registration": null
+    }
+  ]
+}

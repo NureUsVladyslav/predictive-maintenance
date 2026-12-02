@@ -1,0 +1,63 @@
+{
+  "assumptions": {
+    "eth_usd": 1701.41,
+    "l1_gwei": {
+      "звичайна (0.197 gwei)": 0.197,
+      "підвищена (28.596 gwei)": 28.596
+    },
+    "l2_gwei_assumed": {
+      "L2 0.01 gwei (припущення)": 0.01,
+      "L2 0.1 gwei (припущення)": 0.1
+    },
+    "ops_per_day": 1000,
+    "scenarios_per_month": 100
+  },
+  "правила Osaka (локально)": {
+    "scenario_gas_median": 1134715,
+    "per_op_gas": {
+      "mintPassport": 173337,
+      "transferFrom": 40247,
+      "createAgreement": 106474,
+      "publishPrediction": 108624,
+      "fundOrder": 39015,
+      "acceptOrder": 38148,
+      "markDone": 59289,
+      "confirmWork": 160715,
+      "withdraw": 32422,
+      "recordFailure": 156927,
+      "publishPrediction(оновлення)": 54667
+    }
+  },
+  "правила Amsterdam (локально)": {
+    "scenario_gas_median": 3481133,
+    "per_op_gas": {
+      "mintPassport": 710557,
+      "transferFrom": 52667,
+      "createAgreement": 377934,
+      "publishPrediction": 373184,
+      "fundOrder": 50215,
+      "acceptOrder": 50148,
+      "markDone": 152009,
+      "confirmWork": 613115,
+      "withdraw": 41218,
+      "recordFailure": 526407,
+      "publishPrediction(оновлення)": 69567
+    }
+  },
+  "мережа Sepolia": {
+    "scenario_gas_median": 3316769,
+    "per_op_gas": {
+      "mintPassport": 604537,
+      "transferFrom": 60659,
+      "createAgreement": 370734,
+      "publishPrediction": 366884,
+      "fundOrder": 46615,
+      "acceptOrder": 46548,
+      "markDone": 148409,
+      "confirmWork": 602315,
+      "withdraw": 41800,
+      "recordFailure": 511107,
+      "publishPrediction(оновлення)": 63267
+    }
+  }
+}

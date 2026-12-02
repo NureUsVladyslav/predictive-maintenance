@@ -1,0 +1,424 @@
+{
+  "meta": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "bootstrap": 10000,
+    "nTestEngines": 100,
+    "alarmThreshold": 20,
+    "collected_at": "2026-12-01T11:03:16+00:00",
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.3",
+    "cpu_count": 8,
+    "node": "v22.20.0",
+    "ram_gb": 5.9,
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "matplotlib": "3.11.2",
+    "fastapi": "0.165.0",
+    "httpx": "0.28.1"
+  },
+  "reproduction_check": {
+    "baseline": {
+      "max_abs_diff_vs_csv": 1.4210854715202004e-14,
+      "rmse": 21.856631640313502,
+      "sha256": "3bf192ed555969493985195723f3aa000c9c9631fefc228496919ec90614b14f"
+    },
+    "rf": {
+      "max_abs_diff_vs_csv": 0.0,
+      "rmse": 13.592372703139535,
+      "sha256": "8f40e12d354c7d6254c9e5c430da556c89abc8eff59b824bf8e6f1a0f879a45c"
+    },
+    "lstm": {
+      "max_abs_diff_vs_csv": 0.0,
+      "rmse": 15.448269156465221,
+      "sha256": "ab4da3abdb74fb6525e732c0e451ddd9e70f76978c0fe261d46e613efc28c0c2"
+    }
+  },
+  "runs": [
+    {
+      "model": "baseline",
+      "seed": 42,
+      "train_seconds": 0.0,
+      "rmse": 21.8566316403135,
+      "mae": 17.60448422823545,
+      "nasa_score": 1307.16820811942,
+      "alarm_positives": 16,
+      "alarm_alarms": 6,
+      "alarm_tp": 6,
+      "alarm_fp": 0,
+      "alarm_fn": 10,
+      "alarm_recall": 0.375,
+      "alarm_precision": 1.0
+    },
+    {
+      "model": "rf",
+      "seed": 42,
+      "train_seconds": 7.474394700009725,
+      "rmse": 13.592372703139533,
+      "mae": 10.511279564557903,
+      "nasa_score": 265.5902383138864,
+      "alarm_positives": 16,
+      "alarm_alarms": 13,
+      "alarm_tp": 12,
+      "alarm_fp": 1,
+      "alarm_fn": 4,
+      "alarm_recall": 0.75,
+      "alarm_precision": 0.9230769230769231
+    },
+    {
+      "model": "lstm",
+      "seed": 42,
+      "train_seconds": 63.65269529999932,
+      "rmse": 15.448269156465221,
+      "mae": 11.4711270236969,
+      "nasa_score": 553.2388856758643,
+      "alarm_positives": 16,
+      "alarm_alarms": 11,
+      "alarm_tp": 11,
+      "alarm_fp": 0,
+      "alarm_fn": 5,
+      "alarm_recall": 0.6875,
+      "alarm_precision": 1.0
+    },
+    {
+      "model": "baseline",
+      "seed": 43,
+      "train_seconds": 0.0,
+      "rmse": 21.8566316403135,
+      "mae": 17.60448422823545,
+      "nasa_score": 1307.16820811942,
+      "alarm_positives": 16,
+      "alarm_alarms": 6,
+      "alarm_tp": 6,
+      "alarm_fp": 0,
+      "alarm_fn": 10,
+      "alarm_recall": 0.375,
+      "alarm_precision": 1.0
+    },
+    {
+      "model": "rf",
+      "seed": 43,
+      "train_seconds": 13.23104010001407,
+      "rmse": 13.827263922102961,
+      "mae": 10.67312306628757,
+      "nasa_score": 270.17913098582335,
+      "alarm_positives": 16,
+      "alarm_alarms": 12,
+      "alarm_tp": 11,
+      "alarm_fp": 1,
+      "alarm_fn": 5,
+      "alarm_recall": 0.6875,
+      "alarm_precision": 0.9166666666666666
+    },
+    {
+      "model": "lstm",
+      "seed": 43,
+      "train_seconds": 62.06369549999363,
+      "rmse": 14.518313225994437,
+      "mae": 10.743210697174073,
+      "nasa_score": 395.1910457529667,
+      "alarm_positives": 16,
+      "alarm_alarms": 13,
+      "alarm_tp": 11,
+      "alarm_fp": 2,
+      "alarm_fn": 5,
+      "alarm_recall": 0.6875,
+      "alarm_precision": 0.8461538461538461
+    },
+    {
+      "model": "baseline",
+      "seed": 44,
+      "train_seconds": 0.0,
+      "rmse": 21.8566316403135,
+      "mae": 17.60448422823545,
+      "nasa_score": 1307.16820811942,
+      "alarm_positives": 16,
+      "alarm_alarms": 6,
+      "alarm_tp": 6,
+      "alarm_fp": 0,
+      "alarm_fn": 10,
+      "alarm_recall": 0.375,
+      "alarm_precision": 1.0
+    },
+    {
+      "model": "rf",
+      "seed": 44,
+      "train_seconds": 11.021565900009591,
+      "rmse": 13.683575788985538,
+      "mae": 10.741851882245937,
+      "nasa_score": 267.71521889111773,
+      "alarm_positives": 16,
+      "alarm_alarms": 12,
+      "alarm_tp": 11,
+      "alarm_fp": 1,
+      "alarm_fn": 5,
+      "alarm_recall": 0.6875,
+      "alarm_precision": 0.9166666666666666
+    },
+    {
+      "model": "lstm",
+      "seed": 44,
+      "train_seconds": 124.75725529999181,
+      "rmse": 14.870806734621233,
+      "mae": 10.956587619781494,
+      "nasa_score": 390.10884069423673,
+      "alarm_positives": 16,
+      "alarm_alarms": 12,
+      "alarm_tp": 12,
+      "alarm_fp": 0,
+      "alarm_fn": 4,
+      "alarm_recall": 0.75,
+      "alarm_precision": 1.0
+    },
+    {
+      "model": "baseline",
+      "seed": 45,
+      "train_seconds": 0.0,
+      "rmse": 21.8566316403135,
+      "mae": 17.60448422823545,
+      "nasa_score": 1307.16820811942,
+      "alarm_positives": 16,
+      "alarm_alarms": 6,
+      "alarm_tp": 6,
+      "alarm_fp": 0,
+      "alarm_fn": 10,
+      "alarm_recall": 0.375,
+      "alarm_precision": 1.0
+    },
+    {
+      "model": "rf",
+      "seed": 45,
+      "train_seconds": 10.877453799999785,
+      "rmse": 13.422051707072324,
+      "mae": 10.477584021407237,
+      "nasa_score": 257.4286418693452,
+      "alarm_positives": 16,
+      "alarm_alarms": 12,
+      "alarm_tp": 11,
+      "alarm_fp": 1,
+      "alarm_fn": 5,
+      "alarm_recall": 0.6875,
+      "alarm_precision": 0.9166666666666666
+    },
+    {
+      "model": "lstm",
+      "seed": 45,
+      "train_seconds": 57.56205510000291,
+      "rmse": 15.867435815399903,
+      "mae": 11.203463010787964,
+      "nasa_score": 661.6887341488687,
+      "alarm_positives": 16,
+      "alarm_alarms": 15,
+      "alarm_tp": 14,
+      "alarm_fp": 1,
+      "alarm_fn": 2,
+      "alarm_recall": 0.875,
+      "alarm_precision": 0.9333333333333333
+    },
+    {
+      "model": "baseline",
+      "seed": 46,
+      "train_seconds": 0.0,
+      "rmse": 21.8566316403135,
+      "mae": 17.60448422823545,
+      "nasa_score": 1307.16820811942,
+      "alarm_positives": 16,
+      "alarm_alarms": 6,
+      "alarm_tp": 6,
+      "alarm_fp": 0,
+      "alarm_fn": 10,
+      "alarm_recall": 0.375,
+      "alarm_precision": 1.0
+    },
+    {
+      "model": "rf",
+      "seed": 46,
+      "train_seconds": 9.857428700008313,
+      "rmse": 13.488857794476964,
+      "mae": 10.469950078206457,
+      "nasa_score": 254.45171982597358,
+      "alarm_positives": 16,
+      "alarm_alarms": 12,
+      "alarm_tp": 11,
+      "alarm_fp": 1,
+      "alarm_fn": 5,
+      "alarm_recall": 0.6875,
+      "alarm_precision": 0.9166666666666666
+    },
+    {
+      "model": "lstm",
+      "seed": 46,
+      "train_seconds": 53.32480869999563,
+      "rmse": 15.160535001318218,
+      "mae": 11.597013869285583,
+      "nasa_score": 425.8231016393086,
+      "alarm_positives": 16,
+      "alarm_alarms": 15,
+      "alarm_tp": 13,
+      "alarm_fp": 2,
+      "alarm_fn": 3,
+      "alarm_recall": 0.8125,
+      "alarm_precision": 0.8666666666666667
+    }
+  ],
+  "tests": {
+    "42": {
+      "rf_vs_baseline": {
+        "mean_diff_rmse": -8.264258937173965,
+        "ci95": [
+          -11.294752400370392,
+          -5.425148357527736
+        ],
+        "p_two_sided_boot": 0.0,
+        "wilcoxon_abs_err_p": 2.0510662172105414e-06
+      },
+      "lstm_vs_baseline": {
+        "mean_diff_rmse": -6.408362483848277,
+        "ci95": [
+          -9.876541167589703,
+          -3.195462574507816
+        ],
+        "p_two_sided_boot": 0.0002,
+        "wilcoxon_abs_err_p": 0.0001546544125148066
+      },
+      "rf_vs_lstm": {
+        "mean_diff_rmse": -1.8558964533256876,
+        "ci95": [
+          -3.813743649400524,
+          -0.04336084508332103
+        ],
+        "p_two_sided_boot": 0.044,
+        "wilcoxon_abs_err_p": 0.2608721129080632
+      }
+    },
+    "43": {
+      "rf_vs_baseline": {
+        "mean_diff_rmse": -8.029367718210537,
+        "ci95": [
+          -11.040157730958043,
+          -5.188779477811007
+        ],
+        "p_two_sided_boot": 0.0,
+        "wilcoxon_abs_err_p": 4.968927191066459e-06
+      },
+      "lstm_vs_baseline": {
+        "mean_diff_rmse": -7.338318414319062,
+        "ci95": [
+          -10.487288317787469,
+          -4.519305294159492
+        ],
+        "p_two_sided_boot": 0.0,
+        "wilcoxon_abs_err_p": 4.417534783093087e-06
+      },
+      "rf_vs_lstm": {
+        "mean_diff_rmse": -0.6910493038914751,
+        "ci95": [
+          -2.323561725832149,
+          0.9260942835127552
+        ],
+        "p_two_sided_boot": 0.421,
+        "wilcoxon_abs_err_p": 0.956127949633218
+      }
+    },
+    "44": {
+      "rf_vs_baseline": {
+        "mean_diff_rmse": -8.17305585132796,
+        "ci95": [
+          -11.172374895280713,
+          -5.378869967587911
+        ],
+        "p_two_sided_boot": 0.0,
+        "wilcoxon_abs_err_p": 5.571587179671876e-06
+      },
+      "lstm_vs_baseline": {
+        "mean_diff_rmse": -6.985824905692265,
+        "ci95": [
+          -10.124769447809827,
+          -4.055137264062981
+        ],
+        "p_two_sided_boot": 0.0,
+        "wilcoxon_abs_err_p": 6.08496042222808e-06
+      },
+      "rf_vs_lstm": {
+        "mean_diff_rmse": -1.1872309456356955,
+        "ci95": [
+          -2.857947994110601,
+          0.3447076130790837
+        ],
+        "p_two_sided_boot": 0.1398,
+        "wilcoxon_abs_err_p": 0.9451754865571346
+      }
+    },
+    "45": {
+      "rf_vs_baseline": {
+        "mean_diff_rmse": -8.434579933241174,
+        "ci95": [
+          -11.452638520461429,
+          -5.588619406536279
+        ],
+        "p_two_sided_boot": 0.0,
+        "wilcoxon_abs_err_p": 3.2320821098517744e-06
+      },
+      "lstm_vs_baseline": {
+        "mean_diff_rmse": -5.989195824913596,
+        "ci95": [
+          -9.537941446021508,
+          -2.7164652424471916
+        ],
+        "p_two_sided_boot": 0.0002,
+        "wilcoxon_abs_err_p": 2.9022602202601825e-05
+      },
+      "rf_vs_lstm": {
+        "mean_diff_rmse": -2.4453841083275787,
+        "ci95": [
+          -4.802918360422685,
+          -0.29612312746371666
+        ],
+        "p_two_sided_boot": 0.022,
+        "wilcoxon_abs_err_p": 0.8338723094405576
+      }
+    },
+    "46": {
+      "rf_vs_baseline": {
+        "mean_diff_rmse": -8.367773845836535,
+        "ci95": [
+          -11.405973564453282,
+          -5.524834810982209
+        ],
+        "p_two_sided_boot": 0.0,
+        "wilcoxon_abs_err_p": 2.513066861915294e-06
+      },
+      "lstm_vs_baseline": {
+        "mean_diff_rmse": -6.6960966389952805,
+        "ci95": [
+          -9.902824198970892,
+          -3.6781210568264586
+        ],
+        "p_two_sided_boot": 0.0,
+        "wilcoxon_abs_err_p": 8.6163675071477e-05
+      },
+      "rf_vs_lstm": {
+        "mean_diff_rmse": -1.6716772068412542,
+        "ci95": [
+          -3.210306192018753,
+          -0.10010367284592073
+        ],
+        "p_two_sided_boot": 0.0368,
+        "wilcoxon_abs_err_p": 0.14205948812602384
+      }
+    }
+  },
+  "gain_vs_baseline": {
+    "rf": 0.3776340011117857,
+    "lstm": 0.3057909271447936
+  },
+  "nfr3_required_gain": 0.1
+}

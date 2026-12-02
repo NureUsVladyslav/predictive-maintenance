@@ -1,0 +1,42 @@
+
+===== 2026-12-01 12:35:15 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/stack-setup.ts --network localhost (код 0) =====
+
+Розгорнуто: EquipmentPassport, MaintenanceOrders, WarrantyAgreement, ModelRegistry; паспортів: 0; файл C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\runtime\deployment.json
+
+
+
+===== 2026-12-01 12:37:10 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/stack-setup.ts --network localhost (код 0) =====
+
+Розгорнуто: EquipmentPassport, MaintenanceOrders, WarrantyAgreement, ModelRegistry; паспортів: 1; файл C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\runtime\deployment.json
+
+
+
+===== 2026-12-01 12:54:53 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/stack-setup.ts --network localhost (код 0) =====
+
+Розгорнуто: EquipmentPassport, MaintenanceOrders, WarrantyAgreement, ModelRegistry; паспортів: 0; файл C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\runtime\deployment.json
+
+
+
+===== 2026-12-01 13:23:06 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/stack-setup.ts --network localhost (код 0) =====
+
+Розгорнуто: EquipmentPassport, MaintenanceOrders, WarrantyAgreement, ModelRegistry; паспортів: 1; файл C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\runtime\deployment.json
+
+
+
+===== 2026-12-01 13:24:10 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/stack-setup.ts --network localhost (код 0) =====
+
+Розгорнуто: EquipmentPassport, MaintenanceOrders, WarrantyAgreement, ModelRegistry; паспортів: 1; файл C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\runtime\deployment.json
+
+
+
+===== 2026-12-01 13:47:32 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/stack-setup.ts --network localhost (код 0) =====
+
+Розгорнуто: EquipmentPassport, MaintenanceOrders, WarrantyAgreement, ModelRegistry; паспортів: 0; файл C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\runtime\deployment.json
+
+
+
+===== 2026-12-01 13:52:34 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/stack-setup.ts --network localhost (код 0) =====
+
+Розгорнуто: EquipmentPassport, MaintenanceOrders, WarrantyAgreement, ModelRegistry; паспортів: 0; файл C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\runtime\deployment.json
+
+

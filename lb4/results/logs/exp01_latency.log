@@ -1,0 +1,357 @@
+
+===== 2026-12-01 12:35:29 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network localhost (код 0) =====
+
+A: 50 транзакцій publishPrediction
+B: сценарій 1/10: 0.44 с, транзакцій 13
+B: сценарій 2/10: 0.40 с, транзакцій 13
+B: сценарій 3/10: 0.28 с, транзакцій 13
+B: сценарій 4/10: 0.32 с, транзакцій 13
+B: сценарій 5/10: 0.28 с, транзакцій 13
+B: сценарій 6/10: 0.26 с, транзакцій 13
+B: сценарій 7/10: 0.28 с, транзакцій 13
+B: сценарій 8/10: 0.27 с, транзакцій 13
+B: сценарій 9/10: 0.25 с, транзакцій 13
+B: сценарій 10/10: 0.27 с, транзакцій 13
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp01_latency\localhost/raw.json
+
+
+
+===== 2026-12-01 12:35:38 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network amsterdam (код 0) =====
+
+A: 50 транзакцій publishPrediction
+B: сценарій 1/10: 0.08 с, транзакцій 13
+B: сценарій 2/10: 0.08 с, транзакцій 13
+B: сценарій 3/10: 0.10 с, транзакцій 13
+B: сценарій 4/10: 0.07 с, транзакцій 13
+B: сценарій 5/10: 0.07 с, транзакцій 13
+B: сценарій 6/10: 0.07 с, транзакцій 13
+B: сценарій 7/10: 0.08 с, транзакцій 13
+B: сценарій 8/10: 0.07 с, транзакцій 13
+B: сценарій 9/10: 0.08 с, транзакцій 13
+B: сценарій 10/10: 0.11 с, транзакцій 13
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp01_latency\inprocess-amsterdam/raw.json
+
+Warning: you have configured the "amsterdam" hardfork, which is experimental and not yet finalized, so its behavior may change or be incomplete. The latest stable hardfork is "osaka". Keep Hardhat up to date to track changes to "amsterdam" and to pick up its stable version once it activates on mainnet.
+
+
+
+===== 2026-12-01 13:52:46 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network localhost (код 0) =====
+
+A: 50 транзакцій publishPrediction
+B: сценарій 1/10: 0.28 с, транзакцій 13
+B: сценарій 2/10: 0.26 с, транзакцій 13
+B: сценарій 3/10: 0.27 с, транзакцій 13
+B: сценарій 4/10: 0.26 с, транзакцій 13
+B: сценарій 5/10: 0.28 с, транзакцій 13
+B: сценарій 6/10: 0.28 с, транзакцій 13
+B: сценарій 7/10: 0.25 с, транзакцій 13
+B: сценарій 8/10: 0.26 с, транзакцій 13
+B: сценарій 9/10: 0.30 с, транзакцій 13
+B: сценарій 10/10: 0.30 с, транзакцій 13
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp01_latency\localhost/raw.json
+
+
+
+===== 2026-12-01 13:52:56 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network amsterdam (код 0) =====
+
+A: 50 транзакцій publishPrediction
+B: сценарій 1/10: 0.11 с, транзакцій 13
+B: сценарій 2/10: 0.10 с, транзакцій 13
+B: сценарій 3/10: 0.09 с, транзакцій 13
+B: сценарій 4/10: 0.09 с, транзакцій 13
+B: сценарій 5/10: 0.15 с, транзакцій 13
+B: сценарій 6/10: 0.08 с, транзакцій 13
+B: сценарій 7/10: 0.07 с, транзакцій 13
+B: сценарій 8/10: 0.07 с, транзакцій 13
+B: сценарій 9/10: 0.07 с, транзакцій 13
+B: сценарій 10/10: 0.07 с, транзакцій 13
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp01_latency\inprocess-amsterdam/raw.json
+
+Warning: you have configured the "amsterdam" hardfork, which is experimental and not yet finalized, so its behavior may change or be incomplete. The latest stable hardfork is "osaka". Keep Hardhat up to date to track changes to "amsterdam" and to pick up its stable version once it activates on mainnet.
+
+
+
+===== 2026-12-01 13:53:41 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network sepolia (код 1) =====
+
+
+An unexpected error occurred:
+
+ProviderError: in-flight transaction limit reached for delegated accounts
+    at HttpProvider.request (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\hardhat\src\internal\builtin-plugins\network-manager\http-provider.ts:144:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async HardhatEthersProvider.send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\hardhat-ethers-provider\hardhat-ethers-provider.ts:119:12)
+    at async HardhatEthersSigner.#sendUncheckedTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:315:12)
+    at async HardhatEthersSigner.sendTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:182:18)
+    at async send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:313:20)
+    at async Proxy.transferFrom (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:352:16)
+    at async TimedRecorder.send (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\lib\system.ts:53:22)
+    at async mintAndTransfer (C:\Users\home\Documents\predictive-maintenance-passport\scripts\lib\system.ts:228:3)
+    at async <anonymous> (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\exp01_latency.ts:54:21) {
+  code: -32000,
+  data: undefined
+}
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+
+
+===== 2026-12-01 14:17:23 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network sepolia (код 1) =====
+
+
+An unexpected error occurred:
+
+ProviderError: insufficient funds for gas * price + value: have 84806 want 1515000000
+    at HttpProvider.request (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\hardhat\src\internal\builtin-plugins\network-manager\http-provider.ts:144:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async HardhatEthersProvider.send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\hardhat-ethers-provider\hardhat-ethers-provider.ts:119:12)
+    at async HardhatEthersSigner.#sendUncheckedTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:315:12)
+    at async HardhatEthersSigner.sendTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:182:18)
+    at async send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:313:20)
+    at async Proxy.publishPrediction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:352:16)
+    at async TimedRecorder.send (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\lib\system.ts:53:22)
+    at async <anonymous> (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\exp01_latency.ts:57:3) {
+  code: -32003,
+  data: undefined
+}
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+
+
+===== 2026-12-01 14:24:12 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network sepolia (код 1) =====
+
+
+An unexpected error occurred:
+
+ProviderError: insufficient funds for gas * price + value: have 84806 want 15000000
+    at HttpProvider.request (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\hardhat\src\internal\builtin-plugins\network-manager\http-provider.ts:144:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async HardhatEthersProvider.send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\hardhat-ethers-provider\hardhat-ethers-provider.ts:119:12)
+    at async HardhatEthersSigner.#sendUncheckedTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:315:12)
+    at async HardhatEthersSigner.sendTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:182:18)
+    at async send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:313:20)
+    at async Proxy.publishPrediction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:352:16)
+    at async TimedRecorder.send (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\lib\system.ts:53:22)
+    at async <anonymous> (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\exp01_latency.ts:57:3) {
+  code: -32003,
+  data: undefined
+}
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+
+
+===== 2026-12-01 14:30:24 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network sepolia (код 1) =====
+
+
+An unexpected error occurred:
+
+ProviderError: insufficient funds for gas * price + value: have 84806 want 15000000
+    at HttpProvider.request (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\hardhat\src\internal\builtin-plugins\network-manager\http-provider.ts:144:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async HardhatEthersProvider.send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\hardhat-ethers-provider\hardhat-ethers-provider.ts:119:12)
+    at async HardhatEthersSigner.#sendUncheckedTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:315:12)
+    at async HardhatEthersSigner.sendTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:182:18)
+    at async send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:313:20)
+    at async Proxy.publishPrediction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:352:16)
+    at async TimedRecorder.send (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\lib\system.ts:53:22)
+    at async <anonymous> (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\exp01_latency.ts:57:3) {
+  code: -32003,
+  data: undefined
+}
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+
+
+===== 2026-12-01 14:36:12 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network sepolia (код 1) =====
+
+
+An unexpected error occurred:
+
+ProviderError: insufficient funds for gas * price + value: balance 84806, tx cost 1515000000, overshot 1514915194
+    at HttpProvider.request (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\hardhat\src\internal\builtin-plugins\network-manager\http-provider.ts:144:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async HardhatEthersProvider.send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\hardhat-ethers-provider\hardhat-ethers-provider.ts:119:12)
+    at async HardhatEthersSigner.#sendUncheckedTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:315:12)
+    at async HardhatEthersSigner.sendTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:182:18)
+    at async send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:313:20)
+    at async Proxy.publishPrediction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:352:16)
+    at async TimedRecorder.send (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\lib\system.ts:53:22)
+    at async <anonymous> (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\exp01_latency.ts:57:3) {
+  code: -32000,
+  data: undefined
+}
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+
+
+===== 2026-12-01 15:13:00 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network sepolia (код 1) =====
+
+A: 100 транзакцій publishPrediction
+
+An unexpected error occurred:
+
+ProviderError: in-flight transaction limit reached for delegated accounts
+    at HttpProvider.request (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\hardhat\src\internal\builtin-plugins\network-manager\http-provider.ts:144:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async HardhatEthersProvider.send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\hardhat-ethers-provider\hardhat-ethers-provider.ts:119:12)
+    at async HardhatEthersSigner.#sendUncheckedTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:315:12)
+    at async HardhatEthersSigner.sendTransaction (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\@nomicfoundation\hardhat-ethers\src\internal\signers\signers.ts:182:18)
+    at async send (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:313:20)
+    at async Proxy.markDone (C:\Users\home\Documents\predictive-maintenance-passport\node_modules\ethers\src.ts\contract\contract.ts:352:16)
+    at async TimedRecorder.send (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\lib\system.ts:53:22)
+    at async runMainScenario (C:\Users\home\Documents\predictive-maintenance-passport\scripts\lib\scenario.ts:96:3)
+    at async <anonymous> (C:\Users\home\Documents\predictive-maintenance-passport\lb4\scripts\exp01_latency.ts:66:3) {
+  code: -32000,
+  data: undefined
+}
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+
+
+===== 2026-12-01 15:38:48 C:\Program Files\nodejs\npx.CMD hardhat run lb4/scripts/exp01_latency.ts --network sepolia =====
+
+  транзакція №1: mintPassport, 5092 мс, блок 12250546
+  транзакція №2: transferFrom, 14419 мс, блок 12250548
+  транзакція №3: publishPrediction, 14822 мс, блок 12250550
+  транзакція №4: publishPrediction, 15547 мс, блок 12250552
+  транзакція №5: publishPrediction, 14104 мс, блок 12250554
+  транзакція №6: publishPrediction, 15409 мс, блок 12250556
+  транзакція №7: publishPrediction, 13460 мс, блок 12250558
+  транзакція №8: publishPrediction, 12904 мс, блок 12250560
+  транзакція №9: publishPrediction, 13525 мс, блок 12250562
+  транзакція №10: publishPrediction, 12771 мс, блок 12250564
+  транзакція №11: publishPrediction, 15756 мс, блок 12250566
+  транзакція №12: publishPrediction, 15534 мс, блок 12250567
+  транзакція №13: publishPrediction, 14826 мс, блок 12250569
+  транзакція №14: publishPrediction, 11862 мс, блок 12250571
+  транзакція №15: publishPrediction, 14313 мс, блок 12250573
+  транзакція №16: publishPrediction, 29470 мс, блок 12250576
+  транзакція №17: publishPrediction, 14284 мс, блок 12250578
+  транзакція №18: publishPrediction, 14813 мс, блок 12250580
+  транзакція №19: publishPrediction, 24322 мс, блок 12250582
+  транзакція №20: publishPrediction, 15746 мс, блок 12250584
+  транзакція №21: publishPrediction, 11041 мс, блок 12250586
+  транзакція №22: publishPrediction, 14115 мс, блок 12250588
+  транзакція №23: publishPrediction, 14727 мс, блок 12250590
+  транзакція №24: publishPrediction, 13595 мс, блок 12250592
+  транзакція №25: publishPrediction, 12262 мс, блок 12250594
+  транзакція №26: publishPrediction, 5303 мс, блок 12250595
+  транзакція №27: publishPrediction, 4160 мс, блок 12250596
+  транзакція №28: publishPrediction, 14718 мс, блок 12250598
+  транзакція №29: publishPrediction, 12783 мс, блок 12250600
+  транзакція №30: publishPrediction, 2721 мс, блок 12250601
+  транзакція №31: publishPrediction, 2717 мс, блок 12250602
+  транзакція №32: publishPrediction, 4664 мс, блок 12250603
+  транзакція №33: publishPrediction, 28617 мс, блок 12250606
+  транзакція №34: publishPrediction, 9609 мс, блок 12250608
+  транзакція №35: publishPrediction, 19740 мс, блок 12250609
+  транзакція №36: publishPrediction, 12373 мс, блок 12250611
+  транзакція №37: publishPrediction, 22302 мс, блок 12250613
+  транзакція №38: publishPrediction, 4077 мс, блок 12250614
+  транзакція №39: publishPrediction, 13589 мс, блок 12250616
+  транзакція №40: publishPrediction, 15444 мс, блок 12250618
+  транзакція №41: publishPrediction, 10522 мс, блок 12250620
+  транзакція №42: publishPrediction, 5299 мс, блок 12250621
+  транзакція №43: publishPrediction, 9502 мс, блок 12250623
+  транзакція №44: publishPrediction, 11517 мс, блок 12250625
+  транзакція №45: publishPrediction, 13696 мс, блок 12250627
+  транзакція №46: publishPrediction, 16050 мс, блок 12250629
+  транзакція №47: publishPrediction, 13732 мс, блок 12250631
+  транзакція №48: publishPrediction, 3663 мс, блок 12250632
+  транзакція №49: publishPrediction, 14211 мс, блок 12250634
+  транзакція №50: publishPrediction, 14180 мс, блок 12250636
+  транзакція №51: publishPrediction, 9979 мс, блок 12250638
+  транзакція №52: publishPrediction, 14721 мс, блок 12250640
+  транзакція №53: publishPrediction, 15744 мс, блок 12250642
+  транзакція №54: publishPrediction, 14618 мс, блок 12250644
+  транзакція №55: publishPrediction, 27317 мс, блок 12250647
+  транзакція №56: publishPrediction, 16465 мс, блок 12250649
+  транзакція №57: publishPrediction, 14015 мс, блок 12250651
+  транзакція №58: publishPrediction, 13286 мс, блок 12250653
+  транзакція №59: publishPrediction, 15437 мс, блок 12250655
+  транзакція №60: publishPrediction, 27009 мс, блок 12250658
+  транзакція №61: publishPrediction, 14011 мс, блок 12250660
+  транзакція №62: publishPrediction, 3689 мс, блок 12250661
+  транзакція №63: publishPrediction, 13496 мс, блок 12250663
+  транзакція №64: publishPrediction, 14194 мс, блок 12250665
+  транзакція №65: publishPrediction, 13168 мс, блок 12250667
+  транзакція №66: publishPrediction, 1617 мс, блок 12250668
+  транзакція №67: publishPrediction, 4796 мс, блок 12250669
+  транзакція №68: publishPrediction, 29576 мс, блок 12250671
+  транзакція №69: publishPrediction, 13395 мс, блок 12250673
+  транзакція №70: publishPrediction, 14287 мс, блок 12250675
+  транзакція №71: publishPrediction, 15965 мс, блок 12250676
+  транзакція №72: publishPrediction, 13907 мс, блок 12250678
+  транзакція №73: publishPrediction, 35614 мс, блок 12250682
+  транзакція №74: publishPrediction, 15508 мс, блок 12250683
+  транзакція №75: publishPrediction, 14754 мс, блок 12250685
+  транзакція №76: publishPrediction, 23435 мс, блок 12250688
+  транзакція №77: publishPrediction, 13702 мс, блок 12250690
+  транзакція №78: publishPrediction, 16058 мс, блок 12250692
+  транзакція №79: publishPrediction, 13478 мс, блок 12250694
+  транзакція №80: publishPrediction, 24120 мс, блок 12250696
+  транзакція №81: publishPrediction, 3561 мс, блок 12250697
+  транзакція №82: publishPrediction, 1901 мс, блок 12250698
+  транзакція №83: publishPrediction, 15740 мс, блок 12250700
+  транзакція №84: publishPrediction, 9468 мс, блок 12250702
+  транзакція №85: publishPrediction, 2851 мс, блок 12250703
+  транзакція №86: publishPrediction, 2892 мс, блок 12250704
+  транзакція №87: publishPrediction, 14722 мс, блок 12250706
+  транзакція №88: publishPrediction, 2951 мс, блок 12250707
+  транзакція №89: publishPrediction, 14419 мс, блок 12250709
+  транзакція №90: publishPrediction, 15539 мс, блок 12250711
+  транзакція №91: publishPrediction, 2200 мс, блок 12250712
+  транзакція №92: publishPrediction, 3569 мс, блок 12250713
+  транзакція №93: publishPrediction, 13493 мс, блок 12250715
+  транзакція №94: publishPrediction, 14293 мс, блок 12250717
+  транзакція №95: publishPrediction, 24718 мс, блок 12250719
+  транзакція №96: publishPrediction, 15545 мс, блок 12250720
+  транзакція №97: publishPrediction, 13083 мс, блок 12250722
+  транзакція №98: publishPrediction, 16423 мс, блок 12250724
+  транзакція №99: publishPrediction, 14522 мс, блок 12250726
+  транзакція №100: publishPrediction, 12986 мс, блок 12250728
+  транзакція №101: publishPrediction, 13598 мс, блок 12250730
+  транзакція №102: publishPrediction, 2636 мс, блок 12250731
+A: 100 транзакцій publishPrediction
+  транзакція №103: mintPassport, 26102 мс, блок 12250734
+  транзакція №104: transferFrom, 9436 мс, блок 12250735
+  вузол: попередня транзакція акаунта ще в пулі, повтор відправки №1 через 3 с
+  транзакція №105: createAgreement, 20110 мс, блок 12250738
+  транзакція №106: publishPrediction, 14210 мс, блок 12250740
+  транзакція №107: publishPrediction, 12269 мс, блок 12250742
+  транзакція №108: publishPrediction, 25265 мс, блок 12250744
+  транзакція №109: fundOrder, 15666 мс, блок 12250746
+  транзакція №110: acceptOrder, 10533 мс, блок 12250748
+  транзакція №111: markDone, 11237 мс, блок 12250750
+  транзакція №112: confirmWork, 3749 мс, блок 12250751
+  транзакція №113: withdraw, 3460 мс, блок 12250752
+  транзакція №114: recordFailure, 50814 мс, блок 12250756
+  транзакція №115: withdraw, 11878 мс, блок 12250758
+B: сценарій 1/3: 355.52 с, транзакцій 13
+  транзакція №116: mintPassport, 18951 мс, блок 12250761
+  транзакція №117: transferFrom, 9297 мс, блок 12250763
+  транзакція №118: createAgreement, 14627 мс, блок 12250765
+  транзакція №119: publishPrediction, 4176 мс, блок 12250766
+  транзакція №120: publishPrediction, 14925 мс, блок 12250768
+  транзакція №121: publishPrediction, 2199 мс, блок 12250769
+  транзакція №122: fundOrder, 26932 мс, блок 12250772
+  транзакція №123: acceptOrder, 14727 мс, блок 12250774
+  транзакція №124: markDone, 14293 мс, блок 12250776
+  транзакція №125: confirmWork, 3047 мс, блок 12250777
+  транзакція №126: withdraw, 16264 мс, блок 12250779
+  транзакція №127: recordFailure, 12367 мс, блок 12250781
+  транзакція №128: withdraw, 16159 мс, блок 12250783
+B: сценарій 2/3: 295.02 с, транзакцій 13
+  транзакція №129: mintPassport, 11466 мс, блок 12250785
+  транзакція №130: transferFrom, 15304 мс, блок 12250787
+  транзакція №131: createAgreement, 4069 мс, блок 12250788
+  транзакція №132: publishPrediction, 2795 мс, блок 12250789
+  транзакція №133: publishPrediction, 15545 мс, блок 12250791
+  транзакція №134: publishPrediction, 25992 мс, блок 12250793
+  транзакція №135: fundOrder, 27443 мс, блок 12250796
+  транзакція №136: acceptOrder, 11439 мс, блок 12250798
+  транзакція №137: markDone, 13187 мс, блок 12250800
+  транзакція №138: confirmWork, 25364 мс, блок 12250802
+  транзакція №139: withdraw, 14317 мс, блок 12250804
+  транзакція №140: recordFailure, 15546 мс, блок 12250806
+  транзакція №141: withdraw, 2133 мс, блок 12250807
+B: сценарій 3/3: 310.48 с, транзакцій 13
+Збережено: C:\Users\home\Documents\predictive-maintenance-passport\lb4\results\exp01_latency\sepolia/raw.json
