@@ -62,8 +62,19 @@ export class KuboFileStore implements FileStore {
   }
 }
 
-/** Якщо задано IPFS_API_URL (наприклад, http://127.0.0.1:5001) — IPFS, інакше локальний каталог offchain-storage/. */
+/**
+ * Якщо задано IPFS_API_URL (наприклад, http://127.0.0.1:5001) — IPFS, інакше локальний каталог offchain-storage/.
+ * З IPFS нові файли зберігаються у вузлі Kubo, а файли, збережені раніше в локальному каталозі
+ * (ідентифікатор local-<sha256>, на них уже посилаються записи в ланцюгу), і далі читаються з offchain-storage/.
+ */
 export function createStore(): FileStore {
   const api = process.env.IPFS_API_URL;
-  return api ? new KuboFileStore(api) : new LocalFileStore();
+  if (!api) return new LocalFileStore();
+  const kubo = new KuboFileStore(api);
+  const local = new LocalFileStore();
+  return {
+    kind: "ipfs",
+    put: (data) => kubo.put(data),
+    get: (id) => (id.startsWith("local-") ? local.get(id) : kubo.get(id)),
+  };
 }

@@ -5,13 +5,13 @@
   "files": [
     {
       "kind": "documentation",
-      "id": "local-6f2877124987a8aa90ac4ce97a300c63a4c27c9e009020bd2f72ed9b785f8eb2",
-      "hash": "0x6f2877124987a8aa90ac4ce97a300c63a4c27c9e009020bd2f72ed9b785f8eb2"
+      "id": "local-2b1428abee7bc12e037c6157c18fb0669b0dcb522a1c300cef5521b2cb52b0e0",
+      "hash": "0x2b1428abee7bc12e037c6157c18fb0669b0dcb522a1c300cef5521b2cb52b0e0"
     },
     {
       "kind": "repair-report",
-      "id": "local-55b11e7bbb42ff8448baccdc325ae4c35428d85c5aebe7806a250178808450ab",
-      "hash": "0x55b11e7bbb42ff8448baccdc325ae4c35428d85c5aebe7806a250178808450ab"
+      "id": "local-b96921532a8d5884208b7c1f01ef07fdf255b80c796d4aa77d7ab75604c60b14",
+      "hash": "0xb96921532a8d5884208b7c1f01ef07fdf255b80c796d4aa77d7ab75604c60b14"
     },
     {
       "kind": "prediction-input",
@@ -25,7 +25,7 @@
       "step": "Виробник випускає паспорт",
       "method": "mintPassport",
       "gasUsed": "190425",
-      "txHash": "0xf0d2bfca4ee000ef42915a7f1174cc0cb4e8b443d56bf4fc6dbf6483c8f60754"
+      "txHash": "0x7ff403fa94e7349d3743dfd56c11fc095470e9aa1e7442e56d06c2130682eeb0"
     },
     {
       "step": "Виробник передає паспорт власнику",
@@ -73,7 +73,7 @@
       "step": "Підрядник здає роботу",
       "method": "markDone",
       "gasUsed": "59289",
-      "txHash": "0x45197a844a0c4b718162f8f166791b84009cbf1e77cf5d158de6f205ea557fc0"
+      "txHash": "0xec33f3042f28fc22bbe013f426a92a52d4195e18bea23d5d7065f8ee52458f97"
     },
     {
       "step": "Власник підтверджує роботу",
